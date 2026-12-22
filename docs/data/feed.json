@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T15:12+00:00",
+"updated": "2026-12-22T16:09+00:00",
 "editions": [
 {
 "date": "2026-12-22",
@@ -15,11 +15,11 @@
 "0vH2F5fSEbI"
 ],
 "read": [
-"x:2135104183485501802",
+"x:2135163825662177436",
 "https://www.a16z.news/p/charts-of-the-break-peering-into",
-"x:2133656801111679125",
+"x:2135104183485501802",
 "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/",
-"x:2124719968499777546",
+"x:2135097185549070631",
 "guide:deterministic-and-non-deterministic-instructions"
 ],
 "watch": [
@@ -56,6 +56,28 @@
 "img": "https://i.ytimg.com/vi/EgWnOHcr_XQ/maxres2.jpg",
 "added": "2026-12-22",
 "edition": "2026-12-22"
+},
+{
+"id": "x:2135163825662177436",
+"kind": "x",
+"who": "Anthropic",
+"handle": "AnthropicAI",
+"text": "We recently piloted a speed limit on AI self-improvement. For 14 days, a new internal frontier model could be used for safety and other work, but not for building more capable models.\n\nWe’re sharing what we learned to inform other labs and policymakers.",
+"date": "2026-12-22",
+"url": "https://x.com/AnthropicAI/status/2135163825662177436",
+"added": "2026-12-22",
+"edition": "2026-12-22"
+},
+{
+"id": "6XL5RtYNyTc",
+"kind": "video",
+"who": "a16z",
+"title": "Gemini’s Post-Training VP and API Lead on How Google Accelerated Its AI Breakthroughs",
+"date": "2026-12-22",
+"url": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/6XL5RtYNyTc/maxres2.jpg",
+"added": "2026-12-22"
 },
 {
 "id": "Z_z-rsegGl0",
@@ -122,6 +144,17 @@
 "text": "We’re giving you up to 2x usage in Claude Code til Jan 3. Build something fun with Opus 5.6 and Sonnet 5.6 over the break!",
 "date": "2026-12-21",
 "url": "https://x.com/bcherny/status/2135104183485501802",
+"added": "2026-12-22",
+"edition": "2026-12-22"
+},
+{
+"id": "x:2135097185549070631",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.",
+"date": "2026-12-21",
+"url": "https://x.com/claudeai/status/2135097185549070631",
 "added": "2026-12-22",
 "edition": "2026-12-22"
 },
@@ -266,6 +299,16 @@
 "edition": "2026-12-22"
 },
 {
+"id": "x:2133993223169380440",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "Only 6% of US households are paying for AI\n\nSpend per 100 households is $178 per month, up from $67 in January\n\nCharts of the Week:",
+"date": "2026-12-18",
+"url": "https://x.com/a16z/status/2133993223169380440",
+"added": "2026-12-22"
+},
+{
 "id": "3lLpaKWWtYQ",
 "kind": "video",
 "who": "a16z",
@@ -347,8 +390,17 @@
 "text": "Claude Code on desktop can now answer your messages while it's still working.\n\nAsk how it's going or add a request, and Claude replies quickly without interrupting the task.\n\nRolling out now, make sure to update the app.",
 "date": "2026-12-17",
 "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
-"added": "2026-12-22",
-"edition": "2026-12-22"
+"added": "2026-12-22"
+},
+{
+"id": "x:2133640119160598638",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself.\n\nWe wrote up examples, and how we decide which artifacts to keep:",
+"date": "2026-12-17",
+"url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+"added": "2026-12-22"
 },
 {
 "id": "j2OwxOGwadU",
@@ -574,6 +626,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2132984863087059173",
+"kind": "x",
+"who": "Anthropic",
+"handle": "AnthropicAI",
+"text": "New from the Anthropic Economic Index: how has AI changed work so far?\n\nIn the US, AI seems to be raising productivity. Workers in industries exposed to AI (such as software or banking) have become 20% more productive since 2022. By contrast, other, less-exposed industries have…",
+"date": "2026-12-15",
+"url": "https://x.com/AnthropicAI/status/2132984863087059173",
+"added": "2026-12-22"
+},
+{
 "id": "UD5QSH03xqE",
 "kind": "short",
 "who": "a16z",
@@ -667,6 +729,36 @@
 "date": "2026-12-14",
 "url": "https://www.youtube.com/shorts/q8YutiAs964",
 "img": "https://i.ytimg.com/vi_webp/q8YutiAs964/oar2.webp",
+"added": "2026-12-22"
+},
+{
+"id": "x:2132202069406994826",
+"kind": "x",
+"who": "Thariq",
+"handle": "trq212",
+"text": "I think the best way to build complex new projects with agents is to:\n\n- write a detailed spec, ask the model to interview you\n- make interactive html mockups that cover the core flows, design, etc (iterate until it feels good)\n- give the agent that context and break down the…",
+"date": "2026-12-13",
+"url": "https://x.com/trq212/status/2132202069406994826",
+"added": "2026-12-22"
+},
+{
+"id": "x:2132135972896936425",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled\n\nSince April:\n- Tokens used up ~10x\n- Token spend up ~3x\n- Price per token down ~70%\n\nMeanwhile, most of the GPUs that serve those tokens got more expensive to rent:\n- H200 ~2.2x\n-…",
+"date": "2026-12-13",
+"url": "https://x.com/a16z/status/2132135972896936425",
+"added": "2026-12-22"
+},
+{
+"id": "x:2132154382817112368",
+"kind": "x",
+"who": "Garry Tan",
+"handle": "garrytan",
+"text": "The labs are creating general intelligence which is awesome and an incredible gift. \n\nGBrain is free open source AI retrieval designed for you to accumulate specific intelligence. Yours. Just for you. is the hosted option",
+"date": "2026-12-13",
+"url": "https://x.com/garrytan/status/2132154382817112368",
 "added": "2026-12-22"
 },
 {
@@ -928,6 +1020,26 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2131075842063425869",
+"kind": "x",
+"who": "Alexandr Wang",
+"handle": "alexandr_wang",
+"text": "the Brain & AI team at MSL has been cooking 🍳\n\nwe're announcing Brain Perception Decoder\n\nwe are able to faithfully reconstruct what people see based purely off of MRI scans while watching\n\nthis is a true breakthrough. we are entering a golden age of neuroscience powered by AI",
+"date": "2026-12-10",
+"url": "https://x.com/alexandr_wang/status/2131075842063425869",
+"added": "2026-12-22"
+},
+{
+"id": "x:2131090969177334183",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+"date": "2026-12-10",
+"url": "https://x.com/claudeai/status/2131090969177334183",
+"added": "2026-12-22"
+},
+{
 "id": "https://www.a16z.news/p/a-historic-victory-for-american-reindustrializat",
 "kind": "post",
 "who": "a16z",
@@ -955,6 +1067,16 @@
 "text": "The right answer can be a difference between $10M and $100M of annual revenue",
 "date": "2026-12-09",
 "url": "https://www.a16z.news/p/whose-revenue-is-it-tokens-credits",
+"added": "2026-12-22"
+},
+{
+"id": "x:2130803209757458886",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "From June to October we merged 7x as many changes across Claude Code and our apps, while our revert rate fell by two thirds.\n\nWe wrote up how we decide which PRs still need a human review, and how we test that against a year of real incidents and reverts.",
+"date": "2026-12-09",
+"url": "https://x.com/ClaudeDevs/status/2130803209757458886",
 "added": "2026-12-22"
 },
 {
@@ -1239,8 +1361,7 @@
 "text": "To be clear, much of what I said has been said by the leaders of other labs. What I *am* saying is this path is not inevitable.\n\nI am saying leaders and leadership matter more than ever, and that’s why I’m proud of the work that Mark and I have done at Meta to put safety as a top…",
 "date": "2026-11-23",
 "url": "https://x.com/alexandr_wang/status/2124719968499777546",
-"added": "2026-12-22",
-"edition": "2026-12-22"
+"added": "2026-12-22"
 },
 {
 "id": "zqzk43bSdDI",
