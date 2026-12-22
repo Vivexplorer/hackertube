@@ -1,0 +1,10 @@
+design/refs/
+.DS_Store
+__pycache__/
+node_modules/
+design/
+DIRECTION.md
+DESIGN-METHOD.md
+CLAUDE.md
+scripts/ui-tune.html
+scripts/appstore_shots.py

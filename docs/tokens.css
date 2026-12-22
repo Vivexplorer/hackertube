@@ -1,0 +1,21 @@
+/* Every color, size and space on the site comes from here. */
+@font-face { font-family: "Frank Ruhl Libre"; src: url(fonts/frank-ruhl-libre.woff2) format("woff2"); font-weight: 300 900; font-display: swap; }
+@font-face { font-family: "Schibsted Grotesk"; src: url(fonts/schibsted-grotesk.woff2) format("woff2"); font-weight: 400 900; font-display: swap; }
+:root {
+  --density: 1; --gap: 64px; --type-scale: 1;
+
+  --paper: #fbf8ea; --paper-2: #f3eeda; --rule: #ddd7c1; --unlit: #8a8570; --quiet: #636050; --ink-2: #45432f; --ink: #23221b; --accent: #1d5c63;
+  --color-surface: var(--paper); --color-raised: var(--paper-2); --color-line: var(--rule); --color-ink: var(--ink); --color-soft: var(--ink-2); --color-quiet: var(--quiet);
+  --color-unlit: var(--unlit); --color-accent: var(--accent); --color-on-picture: var(--paper); --color-shade: rgb(35 34 27 / .86);
+
+  --serif: "Frank Ruhl Libre", "Iowan Old Style", Georgia, serif;
+  --sans: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --t-small: calc(.875rem * var(--type-scale)); --t-base: calc(1rem * var(--type-scale)); --t-read: calc(1.1875rem * var(--type-scale));
+  --t-title: calc(1.25rem * var(--type-scale)); --t-section: calc(1.625rem * var(--type-scale)); --t-name: calc(2.125rem * var(--type-scale)); --t-lead: calc(2.25rem * var(--type-scale));
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+  --row: calc(24px * var(--density));
+  --side: 20px; --wide: 1120px; --r1: 4px; --r2: 8px;
+  --ease: cubic-bezier(.23, 1, .32, 1); --fast: 160ms; --slow: 240ms;
+}
+@media (min-width: 900px) { :root { --side: 48px; --gap: 88px; --t-lead: calc(3.25rem * var(--type-scale)); --t-section: calc(2rem * var(--type-scale)); --t-name: calc(3rem * var(--type-scale)); } }
