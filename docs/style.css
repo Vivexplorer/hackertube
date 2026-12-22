@@ -74,7 +74,7 @@ section > h2 { margin-bottom: var(--s3); }
 .tray .meta { font-size: .8125rem; margin-top: auto; padding-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 .end { text-align: center; padding: var(--gap) 0 var(--s6); }
-.end p + p { color: var(--color-quiet); margin-top: var(--s2); }
+.end p + p { color: var(--color-quiet); margin-top: var(--s4); }
 .say-end { font: 600 var(--t-section)/1.2 var(--serif); letter-spacing: -.015em; }
 .text-link { color: var(--color-accent); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .pick { display: flex; flex-wrap: wrap; gap: 0 var(--s5); margin: var(--s2) 0 var(--s2); }

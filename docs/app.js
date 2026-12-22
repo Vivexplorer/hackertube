@@ -7,6 +7,7 @@
   const today = new Date(new Date().toDateString());
   // "New" means added since the last day you were here.
   const visits = store.get('visits', []), dayKey = new Date().toLocaleDateString('en-CA');
+  const opened = store.get('opened', visits[0] === dayKey ? dayKey : ''); // date of the last edition shown the way it was made
   if (visits[0] !== dayKey) { visits.unshift(dayKey); store.set('visits', visits.slice(0, 2)); }
   const since = visits[1] || '';
   let items = [], byId = new Map(), editions = [], people = [], stopPeople = () => {};
@@ -84,20 +85,44 @@
     button.setAttribute('aria-expanded', 'true');
   }
 
+  // Every refresh deals the same catalog in a new order. New things come first, things already watched or just shown come last,
+  // and people take turns, so someone with hundreds of videos does not crowd out the rest.
+  const shuffle = L => { const a = [...L]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  let justShown = new Set(store.get('shown', [])), mix = null, decks = {};
+  function deal(L) {
+    const rank = i => isNew(i) ? 0 : seen.has(i.id) || justShown.has(i.id) ? 2 : 1;
+    return [0, 1, 2].flatMap(r => {
+      const by = new Map(), out = []; shuffle(L.filter(i => rank(i) === r)).forEach(i => by.has(i.who) ? by.get(i.who).push(i) : by.set(i.who, [i]));
+      while (by.size) for (const p of shuffle([...by.keys()])) { out.push(by.get(p).pop()); if (!by.get(p).length) by.delete(p); }
+      return out;
+    });
+  }
+  function remix() {
+    const used = new Set(), take = (L, k, skip) => {
+      const d = deal(L.filter(i => !used.has(i.id) && i.who !== skip)), fresh = d.filter(isNew).slice(0, Math.ceil(k / 2)), out = [...fresh, ...d.filter(i => !isNew(i))].slice(0, k);
+      out.forEach(i => used.add(i.id)); return out;
+    };
+    const full = items.filter(i => i.kind === 'video' && i.img && (i.sec ? i.sec >= 240 : days(i.date) < 60)), [lead] = take(full.filter(i => i.img.includes('maxres2')), 1);
+    const x = take(items.filter(i => i.kind === 'x'), 3), posts = take(items.filter(i => i.kind === 'post' && i.text), 2), tip = take(items.filter(i => i.kind === 'guide'), 1), ids = L => L.map(i => i.id);
+    decks = {}; mix = { date: editions[0].date, lead: lead.id, shorts: ids(take(items.filter(i => i.kind === 'short' && i.img), 8)), read: ids([x[0], posts[0], x[1], posts[1], x[2], ...tip].filter(Boolean)), watch: ids(take(full, 6, lead.who)) };
+    justShown = new Set([...used, ...justShown].slice(0, 66)); store.set('shown', [...justShown]); // about three refreshes
+  }
+  const deck = (k, L) => decks[k] ??= deal(L);
+
   const long = d => local(d).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' });
   const views = {
     ''(date) {
-      const e = editions.find(x => x.date === date) || editions[0], pick = L => L.map(x => byId.get(x)).filter(Boolean), lead = byId.get(e.lead), older = editions[editions.indexOf(e) + 1];
+      const e = editions.find(x => x.date === date) || mix || editions[0], pick = L => L.map(x => byId.get(x)).filter(Boolean), lead = byId.get(e.lead), older = editions[(e === mix ? 0 : editions.indexOf(e)) + 1];
       return `<h1 class="date">${long(e.date)}</h1>
         <article class="${cls(lead, 'lead')}" data-id="${esc(lead.id)}">${pic(lead, '', true)}<div><h2 class="t"><a class="open" ${link(lead)}>${esc(lead.title)}</a></h2>${who(lead)}<div class="foot">${meta(lead)}${keep(lead)}</div></div></article>
         <section><h2>Shorts</h2>${strip(pick(e.shorts))}</section>
         <div class="two"><section><h2>Read</h2><ul class="list">${pick(e.read).map(i => row(i)).join('')}</ul></section>
         <section><h2>Watch</h2><ul class="list">${pick(e.watch).map(i => row(i)).join('')}</ul></section></div>
         ${everyone('Everyone')}
-        <div class="end"><p class="say-end">That is everything for ${e === editions[0] ? 'today' : long(e.date).split(',')[0]}.</p>${older ? `<p><a class="text-link" href="#/edition/${older.date}">Read ${long(older.date)}</a></p>` : ''}</div>`;
+        <div class="end"><p class="say-end">${e === mix ? 'That is this mix.' : `That is everything for ${e === editions[0] ? 'today' : long(e.date).split(',')[0]}.`}</p>${date ? '' : '<p><button class="go" type="button" data-remix>Show me another mix</button></p>'}${e === mix ? `<p><a class="text-link" href="#/edition/${e.date}">See the edition for ${long(e.date)}</a></p>` : ''}${older ? `<p><a class="text-link" href="#/edition/${older.date}">Read ${long(older.date)}</a></p>` : ''}</div>`;
     },
-    watch(k) { return page('Watch', [['', 'Everything'], ['long', 'Long'], ['short', 'Shorts']], k, items.filter(i => plays(i) && (!k || (k === 'short') === (i.kind === 'short')))); },
-    read(k) { return page('Read', [['', 'Everything'], ['x', 'X posts'], ['post', 'Articles'], ['guide', 'Guide']], k, items.filter(i => !plays(i) && (!k || i.kind === k))); },
+    watch(k = '') { return page('Watch', [['', 'Everything'], ['long', 'Long'], ['short', 'Shorts']], k, deck('watch' + k, items.filter(i => plays(i) && (!k || (k === 'short') === (i.kind === 'short'))))); },
+    read(k = '') { return page('Read', [['', 'Everything'], ['x', 'X posts'], ['post', 'Articles'], ['guide', 'Guide']], k, deck('read' + k, items.filter(i => !plays(i) && (!k || i.kind === k)))); },
     people() { return everyone('People').replace(/h2>/g, 'h1>').replace('class="everyone"', 'class="everyone" style="margin-top:0"'); },
     person(p, k) {
       const all = items.filter(i => i.who === p), tabs = [['video', 'Long'], ['short', 'Shorts'], ['x', 'X posts'], ['post', 'Articles']].filter(([x]) => all.some(i => i.kind === x));
@@ -126,7 +151,7 @@
       const mine = lists.find(l => l.id === listId && l.ids.includes(id)), person = !mine && from.hash.startsWith('#/person/') && i.who;
       if (mine) ctx = listId;
       seen.add(id); store.set('seen', [...seen].slice(-3000));
-      const s = i.kind === 'short', e = editions.find(x => (s ? x.shorts : [x.lead, ...x.watch]).includes(id)) || editions[0], L = mine ? videosOf(mine) : person ? items.filter(x => x.who === person && x.kind === i.kind) : (s ? e.shorts : [e.lead, ...e.watch]).map(x => byId.get(x)).filter(Boolean), at = L.indexOf(i), next = L[at + 1], prev = L[at - 1];
+      const s = i.kind === 'short', e = [mix, ...editions].filter(Boolean).find(x => (s ? x.shorts : [x.lead, ...x.watch]).includes(id)) || mix || editions[0], L = mine ? videosOf(mine) : person ? items.filter(x => x.who === person && x.kind === i.kind) : (s ? e.shorts : [e.lead, ...e.watch]).map(x => byId.get(x)).filter(Boolean), at = L.indexOf(i), next = L[at + 1], prev = L[at - 1];
       const after = mine || person ? L.slice(at + 1, at + 5) : L.filter(x => x !== i).slice(0, 4), back = mine ? { hash: '#/list/' + mine.id, title: mine.name } : from, step = x => `href="#/play/${esc(x.id)}${mine ? '/' + esc(mine.id) : ''}"`;
       return `<a class="back" href="${esc(back.hash)}">Back to ${esc(back.title)}</a><article class="stage${s ? ' short' : ''}" data-id="${esc(id)}"><div class="player"><iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&rel=0&playsinline=1" title="${esc(i.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
         <h1>${esc(i.title)}</h1>${who(i)}<div class="foot">${meta(i)}<a class="text-link meta" href="${esc(i.url)}" target="_blank" rel="noopener">Open on YouTube</a>${keep(i)}</div>
@@ -184,6 +209,7 @@
     if (hit('[data-delete]')) { undo = deleted = { list: l, at: lists.indexOf(l) }; lists = lists.filter(x => x !== l); saveLists(); location.hash = '#/kept'; return; }
     if (hit('[data-undo]')) { lists.splice(deleted.at, 0, deleted.list); saveLists(); return show(); }
     if (hit('[data-take]')) { const [, , name, ids] = location.hash.split('/'); location.hash = '#/list/' + makeList(decodeURIComponent(name), decodeURIComponent(ids).split(',').filter(x => byId.has(x))).id; return; }
+    if (hit('[data-remix]')) { remix(); delete spots['']; delete spots['#/']; current = null; show(); return main.focus({ preventScroll: true }); }
     if (hit('.more')) { const next = rest.splice(0, STEP), ul = main.querySelector('[data-more]'), at = ul.children.length; ul.insertAdjacentHTML('beforeend', next.map(i => row(i, ul.dataset.tag)).join('')); depth[location.hash] = ul.children.length; ul.children[at].querySelector('.open').focus({ preventScroll: true }); if (!rest.length) hit('.more').remove(); return; }
     const o = hit('.open[target]'); if (o) { seen.add(id); store.set('seen', [...seen].slice(-3000)); o.closest('[data-id]').classList.add('seen'); }
   });
@@ -200,6 +226,8 @@
 
   fetch('data/feed.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => {
     items = d.items; editions = d.editions; byId = new Map(items.map(i => [i.id, i])); people = [...new Set(items.filter(i => i.kind !== 'guide').map(i => i.who))]; if (items.some(i => i.kind === 'guide')) people.push('Best practices guide');
+    // A new edition is shown once the way it was made. Every refresh after that is a new mix.
+    if (editions[0].date > opened) { const e = editions[0]; store.set('opened', e.date); store.set('shown', [e.lead, ...e.shorts, ...e.read, ...e.watch]); } else { store.set('opened', opened); remix(); }
     show();
   }).catch(() => { main.innerHTML = '<h1 class="t" style="font-size:var(--t-section)">The edition did not load</h1><p class="wait">Check your connection, then <a class="text-link" href="" onclick="location.reload();return false">try again</a>.</p>'; });
 })();
