@@ -7,7 +7,6 @@
   const today = new Date(new Date().toDateString());
   // "New" means added since the last day you were here.
   const visits = store.get('visits', []), dayKey = new Date().toLocaleDateString('en-CA');
-  const opened = store.get('opened', visits[0] === dayKey ? dayKey : ''); // date of the last edition shown the way it was made
   if (visits[0] !== dayKey) { visits.unshift(dayKey); store.set('visits', visits.slice(0, 2)); }
   const since = visits[1] || '';
   let items = [], byId = new Map(), editions = [], people = [], stopPeople = () => {};
@@ -226,8 +225,7 @@
 
   fetch('data/feed.json', { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => {
     items = d.items; editions = d.editions; byId = new Map(items.map(i => [i.id, i])); people = [...new Set(items.filter(i => i.kind !== 'guide').map(i => i.who))]; if (items.some(i => i.kind === 'guide')) people.push('Best practices guide');
-    // A new edition is shown once the way it was made. Every refresh after that is a new mix.
-    if (editions[0].date > opened) { const e = editions[0]; store.set('opened', e.date); store.set('shown', [e.lead, ...e.shorts, ...e.read, ...e.watch]); } else { store.set('opened', opened); remix(); }
+    remix(); // every load, so a refresh always looks different; the edition as made is linked at the end of the page
     show();
   }).catch(() => { main.innerHTML = '<h1 class="t" style="font-size:var(--t-section)">The edition did not load</h1><p class="wait">Check your connection, then <a class="text-link" href="" onclick="location.reload();return false">try again</a>.</p>'; });
 })();
