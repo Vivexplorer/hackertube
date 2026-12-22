@@ -191,7 +191,8 @@ def compose(items, today, lead_id=None):
         if i['kind'] in ('x', 'post'): last[i['who']] = max(last.get(i['who'], ''), shown(i))
     turn = lambda i: (shown(i), last.get(i['who'], ''), age(i))
 
-    videos = [i for i in items if i['kind'] == 'video' and (i.get('sec') or 0) >= 240 and i.get('img')]
+    # YouTube hides lengths from cloud servers, so an unknown length (0) still counts as a full video.
+    videos = [i for i in items if i['kind'] == 'video' and not 0 < (i.get('sec') or 0) < 240 and i.get('img')]
     lead = next((i for i in videos if i['id'] == lead_id), None)
     if lead:
         taken.add(lead['id'])
