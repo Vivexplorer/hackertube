@@ -5,6 +5,7 @@
   python3 scripts/update.py --add URL [URL...]  add X posts or YouTube videos by link
   python3 scripts/update.py --add URL --who "Cat Wu" --title "..."   add any other link (Instagram, article)
   python3 scripts/update.py --best              also add each channel's most watched videos (needs yt-dlp)
+  python3 scripts/update.py --all "3Blue1Brown"   add everything a YouTube channel ever posted (needs yt-dlp)
   python3 scripts/update.py --lead ID           choose today's big pick by its id
   python3 scripts/update.py --redo              make today's edition again
 Reads data/sources.json, writes docs/data/feed.json. Items are only ever added, never removed.
@@ -73,10 +74,12 @@ def youtube(who, channel):
 def video_details(i):
     """Length, date and a picture from inside the video instead of the uploaded thumbnail."""
     vid = i['id']
-    if i['kind'] == 'video' and not (i.get('sec') and i.get('date')):
+    if not i.get('date') or (i['kind'] == 'video' and not i.get('sec')):
         page = get('https://www.youtube.com/watch?v=' + vid, quiet=True)
-        i['sec'] = i.get('sec') or int(first(r'"lengthSeconds":"(\d+)"', page) or 0)
-        i['date'] = i.get('date') or first(r'"(?:uploadDate|publishDate)":"(\d{4}-\d\d-\d\d)', page)
+        if i['kind'] == 'video':
+            i['sec'] = i.get('sec') or int(first(r'"lengthSeconds":"(\d+)"', page) or 0)
+        i['date'] = i.get('date') or first(r'"(?:uploadDate|publishDate)":"(\d{4}-\d\d-\d\d)', page) or i.pop('about', '')
+    i.pop('about', None)
     names = ['vi_webp/{}/oar2.webp', 'vi/{}/oar2.jpg', 'vi/{}/hq2.jpg'] if i['kind'] == 'short' else ['vi/{}/maxres2.jpg', 'vi/{}/hq2.jpg', 'vi/{}/hqdefault.jpg']
     for name in names:
         url = 'https://i.ytimg.com/' + name.format(vid)
@@ -171,6 +174,26 @@ def best(who, channel):
     return [{'id': v['id'], 'kind': 'video', 'who': who, 'title': v['title'], 'sec': int(v['duration']), 'date': '', 'best': True, 'url': 'https://www.youtube.com/watch?v=' + v['id']} for v in vids]
 
 
+def everything(who, channel):
+    """Every video, Short and past live stream on a channel."""
+    if not shutil.which('yt-dlp'):
+        sys.exit('--all needs yt-dlp. Install it with: brew install yt-dlp')
+    out = []
+    for tab in ('videos', 'shorts', 'streams'):
+        r = subprocess.run(['yt-dlp', '--socket-timeout', '15', '--flat-playlist', '--extractor-args', 'youtubetab:approximate_date', '-j', f'https://www.youtube.com/channel/{channel}/{tab}'], capture_output=True, text=True, timeout=120)
+        if r.returncode and 'does not have a' not in r.stderr:
+            problems.append(f'{who} {tab}: {r.stderr.strip()[-160:]}')
+        for v in map(json.loads, r.stdout.splitlines()):
+            if v.get('live_status') in ('is_upcoming', 'is_live'):
+                continue
+            short, at = tab == 'shorts', v.get('timestamp')
+            i = {'id': v['id'], 'kind': 'short' if short else 'video', 'who': who, 'title': v['title'], 'date': '', 'archive': True, 'about': dt.date.fromtimestamp(at).isoformat() if at else '',
+                 'url': 'https://www.youtube.com/' + ('shorts/' if short else 'watch?v=') + v['id']}
+            if v.get('duration') and not short: i['sec'] = int(v['duration'])
+            out.append(i)
+    return out
+
+
 def compose(items, today, lead_id=None):
     """One edition: a big pick, shorts, things to read, things to watch. Nothing repeats from an earlier edition until everything has been shown."""
     shown = lambda i: i.get('edition', '')
@@ -222,13 +245,17 @@ def main():
     global EDITIONS
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--add', nargs='+', default=[], metavar='URL'); ap.add_argument('--who', default=''); ap.add_argument('--title', default='')
-    ap.add_argument('--best', action='store_true'); ap.add_argument('--lead'); ap.add_argument('--redo', action='store_true')
+    ap.add_argument('--best', action='store_true'); ap.add_argument('--all', metavar='NAME'); ap.add_argument('--lead'); ap.add_argument('--redo', action='store_true')
     a = ap.parse_args()
+    if a.all and a.all not in SRC['youtube']:
+        sys.exit(f'{a.all} is not under youtube in data/sources.json')
     feed = json.load(open(FEED, encoding='utf-8')) if os.path.exists(FEED) else {'items': [], 'editions': []}
     have, EDITIONS, today = {i['id']: i for i in feed['items']}, feed['editions'], dt.date.today().isoformat()
     with ThreadPoolExecutor(8) as p:
         if a.add:
             found = [i for i in p.map(lambda u: add_link(u, a.who, a.title), a.add) if i]
+        elif a.all:
+            found = everything(a.all, SRC['youtube'][a.all])
         else:
             jobs = [p.submit(youtube, *s) for s in SRC['youtube'].items()] + [p.submit(blog, *s) for s in SRC['blogs'].items()] + [p.submit(engineering), p.submit(guide)]
             if a.best:
@@ -247,7 +274,7 @@ def main():
         for i, r in zip(eng, p.map(article_text, eng)):
             if not r: new.pop(i['id'])
     for i in new.values():
-        i['added'] = today
+        i['added'] = i['date'] if i.pop('archive', None) else today  # old videos are not "New"
     items = list(have.values()) + list(new.values())
     items.sort(key=lambda i: i['date'], reverse=True)
     done = EDITIONS and EDITIONS[0]['date'] == today
@@ -255,7 +282,7 @@ def main():
         sys.exit('Nothing was found and there is no earlier feed. Check the connection and try again.')
     if a.lead and a.lead not in {i['id'] for i in items}:
         sys.exit(f'No item has the id {a.lead}')
-    if not a.add and (not done or a.redo or a.lead):
+    if not (a.add or a.all) and (not done or a.redo or a.lead):
         if done:
             EDITIONS.pop(0)
             for i in items:

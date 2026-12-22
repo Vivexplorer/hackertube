@@ -94,12 +94,30 @@ section > h2 { margin-bottom: var(--s3); }
 .step { display: flex; justify-content: space-between; gap: var(--s4); margin-top: var(--s5); }
 .wait { min-height: 70vh; color: var(--color-quiet); }
 
+/* Saved and playlists. The chooser opens in the page, under the video it belongs to. */
+.word { display: none; }
+.first { margin-top: var(--s5); }
+.head h1 { font-size: var(--t-section); line-height: 1.15; }
+.acts { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s5); margin: var(--s4) 0 var(--s3); }
+.acts .text-link, .note .text-link, .choose .text-link { min-height: 44px; }
+.hint { color: var(--color-quiet); max-width: 60ch; margin-bottom: var(--s3); }
+.note { margin-top: var(--s3); }
+.choose { position: relative; z-index: 1; grid-column: 1 / -1; background: var(--color-raised); border-radius: var(--r2); padding: var(--s4); margin-top: var(--s3); animation: arrive var(--slow) var(--ease); }
+.video > .choose { margin-top: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
+.chip { min-height: 44px; max-width: 100%; padding: 0 var(--s4); border: 1px solid var(--color-unlit); border-radius: var(--r2); background: var(--color-surface); font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chip[aria-pressed=true] { background: var(--color-accent); border-color: var(--color-accent); color: var(--color-surface); font-weight: 700; }
+.new-list { display: flex; gap: var(--s2); margin: var(--s3) 0; max-width: 420px; }
+.new-list input, .link { flex: 1; min-width: 0; min-height: 44px; padding: 0 var(--s3); font: inherit; color: inherit; background: var(--color-surface); border: 1px solid var(--color-unlit); border-radius: var(--r2); }
+.new-list input::placeholder { color: var(--color-quiet); opacity: 1; }
+
 @media (hover: hover) {
   .item:hover .t, .item:hover .say, .names a:hover { text-decoration: underline; text-decoration-color: var(--color-accent); text-decoration-thickness: 1px; text-underline-offset: 4px; }
   .who:hover, .keep:hover, .top nav a:hover, .pick a:hover, .back:hover { color: var(--color-accent); }
   .go:hover { background: var(--color-accent); }
 }
 @media (min-width: 900px) {
+  .word { display: inline; margin-left: 6px; }
   main { padding-top: var(--s6); }
   .lead { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: var(--s7); align-items: end; }
   .lead .t { margin-top: 0; }
@@ -116,4 +134,4 @@ section > h2 { margin-bottom: var(--s3); }
   .tray .quote span { -webkit-line-clamp: 8; }
   .stage:not(.short) { max-width: 900px; }
 }
-@media (prefers-reduced-motion: reduce) { .names a, .keep, .go { transition: none; } .tray ul { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .names a, .keep, .go { transition: none; } .tray ul, .choose { animation: none; } }

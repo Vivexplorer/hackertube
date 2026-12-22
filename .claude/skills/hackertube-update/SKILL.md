@@ -21,3 +21,5 @@ Work from the project root. `data/sources.json` is the list of people. `docs/dat
 **Instagram:** there is no free way to list someone's posts. Add only links the owner gives: `--add <url> --who "<name>" --title "<what it is>"`.
 
 **Adding a person:** put them in `data/sources.json`. A YouTube channel id is the `externalId` in the source of their channel page.
+
+**A whole channel:** `python3 scripts/update.py --all "<name>"` adds everything a YouTube channel ever posted, with real dates, and leaves the edition alone. Only when the owner asks. Run it on their own computer: it needs `yt-dlp`, and YouTube refuses cloud servers. Already done for 3Blue1Brown; the daily run adds their new videos.

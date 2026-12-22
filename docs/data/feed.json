@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T16:09+00:00",
+"updated": "2026-12-22T16:52+00:00",
 "editions": [
 {
 "date": "2026-12-22",
@@ -2035,6 +2035,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "GlYgs6v2YfU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
+"date": "2026-07-16",
+"url": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
+"sec": 2031,
+"img": "https://i.ytimg.com/vi/GlYgs6v2YfU/maxres2.jpg",
+"added": "2026-07-16"
+},
+{
 "id": "x:2075804235191714160",
 "kind": "x",
 "who": "Naval",
@@ -2116,6 +2127,36 @@
 "added": "2026-12-22"
 },
 {
+"id": "wGffBCfrAsE",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "100 random chords, how many intersections?",
+"date": "2026-06-16",
+"url": "https://www.youtube.com/shorts/wGffBCfrAsE",
+"img": "https://i.ytimg.com/vi_webp/wGffBCfrAsE/oar2.webp",
+"added": "2026-06-16"
+},
+{
+"id": "-7etvZSBxlk",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Measuring the entropy of English",
+"date": "2026-06-12",
+"url": "https://www.youtube.com/shorts/-7etvZSBxlk",
+"img": "https://i.ytimg.com/vi_webp/-7etvZSBxlk/oar2.webp",
+"added": "2026-06-12"
+},
+{
+"id": "7L_eTem1SQ4",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "What's the perfect encoding? How do you know?",
+"date": "2026-06-10",
+"url": "https://www.youtube.com/shorts/7L_eTem1SQ4",
+"img": "https://i.ytimg.com/vi_webp/7L_eTem1SQ4/oar2.webp",
+"added": "2026-06-10"
+},
+{
 "id": "x-P119dx8xM",
 "kind": "short",
 "who": "Naval",
@@ -2155,6 +2196,17 @@
 "date": "2026-06-07",
 "url": "https://3blue1brown.substack.com/p/reinventing-entropy",
 "added": "2026-12-22"
+},
+{
+"id": "l6DKRf-fAAM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How to invent entropy | Compression is Intelligence, part 1",
+"date": "2026-06-07",
+"url": "https://www.youtube.com/watch?v=l6DKRf-fAAM",
+"sec": 1883,
+"img": "https://i.ytimg.com/vi/l6DKRf-fAAM/maxres2.jpg",
+"added": "2026-06-07"
 },
 {
 "id": "x:2061907337154367865",
@@ -2256,6 +2308,16 @@
 "url": "https://www.youtube.com/shorts/jf-xA0zprZs",
 "img": "https://i.ytimg.com/vi_webp/jf-xA0zprZs/oar2.webp",
 "added": "2026-12-22"
+},
+{
+"id": "ZHXt0-_gSj4",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Tie random ends: How many loops?",
+"date": "2026-05-21",
+"url": "https://www.youtube.com/shorts/ZHXt0-_gSj4",
+"img": "https://i.ytimg.com/vi_webp/ZHXt0-_gSj4/oar2.webp",
+"added": "2026-05-21"
 },
 {
 "id": "WOx6n0PCs1A",
@@ -2462,6 +2524,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "QLu_ZsRc_G0",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Covering 10 points, a surprisingly tricky puzzle.",
+"date": "2026-04-16",
+"url": "https://www.youtube.com/shorts/QLu_ZsRc_G0",
+"img": "https://i.ytimg.com/vi_webp/QLu_ZsRc_G0/oar2.webp",
+"added": "2026-04-16"
+},
+{
 "id": "S_oN3vlzpMw",
 "kind": "video",
 "who": "Greg Isenberg",
@@ -2514,6 +2586,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "Y7ImxZ_YhJk",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Escher's most mind-bending piece",
+"date": "2026-03-27",
+"url": "https://www.youtube.com/shorts/Y7ImxZ_YhJk",
+"img": "https://i.ytimg.com/vi_webp/Y7ImxZ_YhJk/oar2.webp",
+"added": "2026-03-27"
+},
+{
 "id": "https://www.anthropic.com/engineering/claude-code-auto-mode",
 "kind": "post",
 "who": "Anthropic",
@@ -2522,6 +2604,16 @@
 "url": "https://www.anthropic.com/engineering/claude-code-auto-mode",
 "text": "Claude Code users approve 93% of permission prompts. See how auto mode uses classifiers to cut approval fatigue while keeping developers safe.",
 "added": "2026-12-22"
+},
+{
+"id": "4h5BEALuh44",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The subset sum puzzle",
+"date": "2026-03-25",
+"url": "https://www.youtube.com/shorts/4h5BEALuh44",
+"img": "https://i.ytimg.com/vi_webp/4h5BEALuh44/oar2.webp",
+"added": "2026-03-25"
 },
 {
 "id": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
@@ -2534,6 +2626,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "ldxFjLJ3rVY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How (and why) to take a logarithm of an image",
+"date": "2026-03-22",
+"url": "https://www.youtube.com/watch?v=ldxFjLJ3rVY",
+"sec": 2692,
+"img": "https://i.ytimg.com/vi/ldxFjLJ3rVY/maxres2.jpg",
+"added": "2026-03-22"
+},
+{
 "id": "x:2035173492447224237",
 "kind": "x",
 "who": "Andrej Karpathy",
@@ -2542,6 +2645,16 @@
 "date": "2026-03-21",
 "url": "https://x.com/karpathy/status/2035173492447224237",
 "added": "2026-12-22"
+},
+{
+"id": "Qoes9bTJtn0",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Bacteria Grid Puzzle Solution",
+"date": "2026-03-21",
+"url": "https://www.youtube.com/shorts/Qoes9bTJtn0",
+"img": "https://i.ytimg.com/vi_webp/Qoes9bTJtn0/oar2.webp",
+"added": "2026-03-21"
 },
 {
 "id": "x:2031702075307176248",
@@ -2582,6 +2695,17 @@
 "date": "2026-02-27",
 "url": "https://x.com/trq212/status/2027463795355095314",
 "added": "2026-12-22"
+},
+{
+"id": "fsLh-NYhOoU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The most beautiful formula not enough people understand",
+"date": "2026-02-27",
+"url": "https://www.youtube.com/watch?v=fsLh-NYhOoU",
+"sec": 3624,
+"img": "https://i.ytimg.com/vi/fsLh-NYhOoU/maxres2.jpg",
+"added": "2026-02-27"
 },
 {
 "id": "x:2026731645169185220",
@@ -2626,6 +2750,26 @@
 "added": "2026-12-22"
 },
 {
+"id": "d0ai33oqqDE",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The lattice bacteria puzzle",
+"date": "2026-02-17",
+"url": "https://www.youtube.com/shorts/d0ai33oqqDE",
+"img": "https://i.ytimg.com/vi_webp/d0ai33oqqDE/oar2.webp",
+"added": "2026-02-17"
+},
+{
+"id": "7gG91SZwBoE",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Solution to the ladybug clock puzzle",
+"date": "2026-02-16",
+"url": "https://www.youtube.com/shorts/7gG91SZwBoE",
+"img": "https://i.ytimg.com/vi_webp/7gG91SZwBoE/oar2.webp",
+"added": "2026-02-16"
+},
+{
 "id": "https://steipete.me/posts/2026/openclaw/",
 "kind": "post",
 "who": "Peter Steinberger",
@@ -2666,6 +2810,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "BHdbsHFs2P0",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why you can't comb a hairy ball, and why we care",
+"date": "2026-01-31",
+"url": "https://www.youtube.com/watch?v=BHdbsHFs2P0",
+"sec": 1780,
+"img": "https://i.ytimg.com/vi/BHdbsHFs2P0/maxres2.jpg",
+"added": "2026-01-31"
+},
+{
 "id": "ZVpVvGWy46Q",
 "kind": "video",
 "who": "Garry Tan",
@@ -2695,6 +2850,16 @@
 "url": "https://www.anthropic.com/engineering/AI-resistant-technical-evaluations",
 "text": "What we learned from three iterations of a performance engineering take-home that Claude keeps beating.",
 "added": "2026-12-22"
+},
+{
+"id": "t3jZ2xGOvYg",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The ladybug clock puzzle",
+"date": "2026-01-16",
+"url": "https://www.youtube.com/shorts/t3jZ2xGOvYg",
+"img": "https://i.ytimg.com/vi_webp/t3jZ2xGOvYg/oar2.webp",
+"added": "2026-01-16"
 },
 {
 "id": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
@@ -2873,6 +3038,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "FE-hM1kRK4Y",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why Laplace transforms are so useful",
+"date": "2025-11-05",
+"url": "https://www.youtube.com/watch?v=FE-hM1kRK4Y",
+"sec": 1385,
+"img": "https://i.ytimg.com/vi/FE-hM1kRK4Y/maxres2.jpg",
+"added": "2025-11-05"
+},
+{
 "id": "https://www.anthropic.com/engineering/code-execution-with-mcp",
 "kind": "post",
 "who": "Anthropic",
@@ -2913,6 +3089,38 @@
 "added": "2026-12-22"
 },
 {
+"id": "j0wJBEZdwLs",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is a Laplace Transform?",
+"date": "2025-10-12",
+"url": "https://www.youtube.com/watch?v=j0wJBEZdwLs",
+"sec": 2081,
+"img": "https://i.ytimg.com/vi/j0wJBEZdwLs/maxres2.jpg",
+"added": "2025-10-12"
+},
+{
+"id": "bnjKwiUg-kw",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The dynamics of e^(πi)",
+"date": "2025-10-12",
+"url": "https://www.youtube.com/shorts/bnjKwiUg-kw",
+"img": "https://i.ytimg.com/vi_webp/bnjKwiUg-kw/oar2.webp",
+"added": "2025-10-12"
+},
+{
+"id": "-j8PzkZ70Lg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The Physics of Euler's Formula | Laplace Transform Prelude",
+"date": "2025-10-05",
+"url": "https://www.youtube.com/watch?v=-j8PzkZ70Lg",
+"sec": 1669,
+"img": "https://i.ytimg.com/vi/-j8PzkZ70Lg/maxres2.jpg",
+"added": "2025-10-05"
+},
+{
 "id": "https://karpathy.bearblog.dev/animals-vs-ghosts/",
 "kind": "post",
 "who": "Andrej Karpathy",
@@ -2941,6 +3149,17 @@
 "url": "https://www.anthropic.com/engineering/enabling-claude-code-to-work-more-autonomously",
 "text": "Claude Code upgrades include a native VS Code extension, terminal UX updates, and checkpoints for autonomous development.",
 "added": "2026-12-22"
+},
+{
+"id": "M-MgQC6z3VU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What was Euclid really doing? | Guest video by Ben Syversen",
+"date": "2025-09-18",
+"url": "https://www.youtube.com/watch?v=M-MgQC6z3VU",
+"sec": 2009,
+"img": "https://i.ytimg.com/vi/M-MgQC6z3VU/maxres2.jpg",
+"added": "2025-09-18"
 },
 {
 "id": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues",
@@ -2984,6 +3203,27 @@
 "added": "2026-12-22"
 },
 {
+"id": "_BrFKp-U8GI",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Exploration & Epiphany | Guest video by Paul Dancstep",
+"date": "2025-09-07",
+"url": "https://www.youtube.com/watch?v=_BrFKp-U8GI",
+"sec": 3132,
+"img": "https://i.ytimg.com/vi/_BrFKp-U8GI/maxres2.jpg",
+"added": "2025-09-07"
+},
+{
+"id": "1lZpowy21Gc",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Incomplete open cubes",
+"date": "2025-09-07",
+"url": "https://www.youtube.com/shorts/1lZpowy21Gc",
+"img": "https://i.ytimg.com/vi_webp/1lZpowy21Gc/oar2.webp",
+"added": "2025-09-07"
+},
+{
 "id": "https://steipete.me/posts/2025/live-coding-session-building-arena/",
 "kind": "post",
 "who": "Peter Steinberger",
@@ -2992,6 +3232,17 @@
 "date": "2025-09-06",
 "url": "https://steipete.me/posts/2025/live-coding-session-building-arena/",
 "added": "2026-12-22"
+},
+{
+"id": "itRV2jEtV8Q",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Simulating and understanding phase change | Guest video by Vilas Winstein",
+"date": "2025-08-28",
+"url": "https://www.youtube.com/watch?v=itRV2jEtV8Q",
+"sec": 2463,
+"img": "https://i.ytimg.com/vi/itRV2jEtV8Q/maxres2.jpg",
+"added": "2025-08-28"
 },
 {
 "id": "https://steipete.me/posts/2025/optimal-ai-development-workflow/",
@@ -3014,6 +3265,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "j5h9dBtWZXM",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How AI connects text and images",
+"date": "2025-08-21",
+"url": "https://www.youtube.com/shorts/j5h9dBtWZXM",
+"img": "https://i.ytimg.com/vi_webp/j5h9dBtWZXM/oar2.webp",
+"added": "2025-08-21"
+},
+{
 "id": "https://steipete.me/posts/just-one-more-prompt/",
 "kind": "post",
 "who": "Peter Steinberger",
@@ -3022,6 +3283,17 @@
 "date": "2025-08-19",
 "url": "https://steipete.me/posts/just-one-more-prompt/",
 "added": "2026-12-22"
+},
+{
+"id": "4NlrfOl0l8U",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The AI that solved IMO Geometry Problems | Guest video by @Aleph 0",
+"date": "2025-08-17",
+"url": "https://www.youtube.com/watch?v=4NlrfOl0l8U",
+"sec": 811,
+"img": "https://i.ytimg.com/vi/4NlrfOl0l8U/maxres2.jpg",
+"added": "2025-08-17"
 },
 {
 "id": "https://steipete.me/posts/2025/poltergeist-ghost-keeps-builds-fresh/",
@@ -3087,6 +3359,17 @@
 "url": "https://www.youtube.com/watch?v=gv0WHhKelSE",
 "img": "https://i.ytimg.com/vi/gv0WHhKelSE/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "iv-5mZ_9CPY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But how do AI images and videos actually work? | Guest video by Welch Labs",
+"date": "2025-07-25",
+"url": "https://www.youtube.com/watch?v=iv-5mZ_9CPY",
+"sec": 2240,
+"img": "https://i.ytimg.com/vi/iv-5mZ_9CPY/maxres2.jpg",
+"added": "2025-07-25"
 },
 {
 "id": "B93mNF2hxF0",
@@ -3244,6 +3527,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "Dlsa9EBKDGI",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Where my explanation of Grover’s algorithm failed",
+"date": "2025-05-04",
+"url": "https://www.youtube.com/watch?v=Dlsa9EBKDGI",
+"sec": 983,
+"img": "https://i.ytimg.com/vi/Dlsa9EBKDGI/maxres2.jpg",
+"added": "2025-05-04"
+},
+{
 "id": "DdqAMrtQGRw",
 "kind": "video",
 "who": "Garry Tan",
@@ -3255,6 +3549,27 @@
 "added": "2026-12-22"
 },
 {
+"id": "RQWpF2Gb-gU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is quantum computing?  (Grover's Algorithm)",
+"date": "2025-04-30",
+"url": "https://www.youtube.com/watch?v=RQWpF2Gb-gU",
+"sec": 2214,
+"img": "https://i.ytimg.com/vi/RQWpF2Gb-gU/maxres2.jpg",
+"added": "2025-04-30"
+},
+{
+"id": "XX8mjBXBqz8",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Testing your intuition for quantum computing",
+"date": "2025-04-30",
+"url": "https://www.youtube.com/shorts/XX8mjBXBqz8",
+"img": "https://i.ytimg.com/vi_webp/XX8mjBXBqz8/oar2.webp",
+"added": "2025-04-30"
+},
+{
 "id": "https://karpathy.bearblog.dev/vibe-coding-menugen/",
 "kind": "post",
 "who": "Andrej Karpathy",
@@ -3263,6 +3578,16 @@
 "date": "2025-04-27",
 "url": "https://karpathy.bearblog.dev/vibe-coding-menugen/",
 "added": "2026-12-22"
+},
+{
+"id": "aQwEJKWATlE",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How to measure nearby galaxies",
+"date": "2025-04-20",
+"url": "https://www.youtube.com/shorts/aQwEJKWATlE",
+"img": "https://i.ytimg.com/vi_webp/aQwEJKWATlE/oar2.webp",
+"added": "2025-04-20"
 },
 {
 "id": "x:1913354716001739173",
@@ -3285,6 +3610,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "aw-8BhCilj0",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Measuring the distance to Venus without radar",
+"date": "2025-04-08",
+"url": "https://www.youtube.com/shorts/aw-8BhCilj0",
+"img": "https://i.ytimg.com/vi_webp/aw-8BhCilj0/oar2.webp",
+"added": "2025-04-08"
+},
+{
 "id": "https://karpathy.bearblog.dev/power-to-the-people/",
 "kind": "post",
 "who": "Andrej Karpathy",
@@ -3293,6 +3628,57 @@
 "date": "2025-04-07",
 "url": "https://karpathy.bearblog.dev/power-to-the-people/",
 "added": "2026-12-22"
+},
+{
+"id": "M6LUPYsjods",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Measuring the speed of light using Jupiter's moons",
+"date": "2025-04-07",
+"url": "https://www.youtube.com/shorts/M6LUPYsjods",
+"img": "https://i.ytimg.com/vi_webp/M6LUPYsjods/oar2.webp",
+"added": "2025-04-07"
+},
+{
+"id": "mHya9J9pkq4",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The tragic tale of Guillaume Le Gentil",
+"date": "2025-03-27",
+"url": "https://www.youtube.com/shorts/mHya9J9pkq4",
+"img": "https://i.ytimg.com/vi_webp/mHya9J9pkq4/oar2.webp",
+"added": "2025-03-27"
+},
+{
+"id": "C8baNzpnZ7o",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Zooming out by powers of 10",
+"date": "2025-03-26",
+"url": "https://www.youtube.com/shorts/C8baNzpnZ7o",
+"img": "https://i.ytimg.com/vi_webp/C8baNzpnZ7o/oar2.webp",
+"added": "2025-03-26"
+},
+{
+"id": "6dTyOl1fmDo",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why colliding blocks compute pi",
+"date": "2025-03-13",
+"url": "https://www.youtube.com/watch?v=6dTyOl1fmDo",
+"sec": 1567,
+"img": "https://i.ytimg.com/vi/6dTyOl1fmDo/maxres2.jpg",
+"added": "2025-03-13"
+},
+{
+"id": "TZAC0WFemvE",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "When being beautifully wrong leads to discovery",
+"date": "2025-02-28",
+"url": "https://www.youtube.com/shorts/TZAC0WFemvE",
+"img": "https://i.ytimg.com/vi_webp/TZAC0WFemvE/oar2.webp",
+"added": "2025-02-28"
 },
 {
 "id": "EWvNQjAaOHw",
@@ -3305,6 +3691,78 @@
 "best": true,
 "img": "https://i.ytimg.com/vi/EWvNQjAaOHw/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "YP1mMXRCnaI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Why the ancient Greeks rejected heliocentrism",
+"date": "2025-02-27",
+"url": "https://www.youtube.com/shorts/YP1mMXRCnaI",
+"img": "https://i.ytimg.com/vi_webp/YP1mMXRCnaI/oar2.webp",
+"added": "2025-02-27"
+},
+{
+"id": "gzbFNnTCkqQ",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How to estimate the distance to the sun",
+"date": "2025-02-26",
+"url": "https://www.youtube.com/shorts/gzbFNnTCkqQ",
+"img": "https://i.ytimg.com/vi_webp/gzbFNnTCkqQ/oar2.webp",
+"added": "2025-02-26"
+},
+{
+"id": "drmphB3rdHY",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How Aristarchus deduced the distance to the moon",
+"date": "2025-02-25",
+"url": "https://www.youtube.com/shorts/drmphB3rdHY",
+"img": "https://i.ytimg.com/vi_webp/drmphB3rdHY/oar2.webp",
+"added": "2025-02-25"
+},
+{
+"id": "hFMaT9oRbs4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Terence Tao continuing history’s cleverest cosmological measurements",
+"date": "2025-02-23",
+"url": "https://www.youtube.com/watch?v=hFMaT9oRbs4",
+"sec": 1535,
+"img": "https://i.ytimg.com/vi/hFMaT9oRbs4/maxres2.jpg",
+"added": "2025-02-23"
+},
+{
+"id": "9s0srZneJ38",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How Earth's size was computed by Eratosthenes",
+"date": "2025-02-12",
+"url": "https://www.youtube.com/shorts/9s0srZneJ38",
+"img": "https://i.ytimg.com/vi_webp/9s0srZneJ38/oar2.webp",
+"added": "2025-02-12"
+},
+{
+"id": "YdOXS_9_P4U",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Terence Tao on the cosmic distance ladder",
+"date": "2025-02-08",
+"url": "https://www.youtube.com/watch?v=YdOXS_9_P4U",
+"sec": 1713,
+"img": "https://i.ytimg.com/vi/YdOXS_9_P4U/maxres2.jpg",
+"added": "2025-02-08"
+},
+{
+"id": "uT4-WVa-YfU",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Measuring the earth with Terence Tao",
+"date": "2025-02-08",
+"url": "https://www.youtube.com/shorts/uT4-WVa-YfU",
+"img": "https://i.ytimg.com/vi_webp/uT4-WVa-YfU/oar2.webp",
+"added": "2025-02-08"
 },
 {
 "id": "7xTGNNLPyMI",
@@ -3329,6 +3787,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "K-pGGb0f3tc",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The topology of two-note chords",
+"date": "2025-01-30",
+"url": "https://www.youtube.com/shorts/K-pGGb0f3tc",
+"img": "https://i.ytimg.com/vi_webp/K-pGGb0f3tc/oar2.webp",
+"added": "2025-01-30"
+},
+{
 "id": "https://www.anthropic.com/engineering/swe-bench-sonnet",
 "kind": "post",
 "who": "Anthropic",
@@ -3339,6 +3807,57 @@
 "added": "2026-12-22"
 },
 {
+"id": "0TdBP9m4R74",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The barber pole optical mystery",
+"date": "2025-01-06",
+"url": "https://www.youtube.com/shorts/0TdBP9m4R74",
+"img": "https://i.ytimg.com/vi_webp/0TdBP9m4R74/oar2.webp",
+"added": "2025-01-06"
+},
+{
+"id": "zxOK2vKVfQM",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Monge's Theorem",
+"date": "2024-12-29",
+"url": "https://www.youtube.com/shorts/zxOK2vKVfQM",
+"img": "https://i.ytimg.com/vi_webp/zxOK2vKVfQM/oar2.webp",
+"added": "2024-12-29"
+},
+{
+"id": "DgMhayP2NPU",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Thinking through double slits",
+"date": "2024-12-26",
+"url": "https://www.youtube.com/shorts/DgMhayP2NPU",
+"img": "https://i.ytimg.com/vi_webp/DgMhayP2NPU/oar2.webp",
+"added": "2024-12-26"
+},
+{
+"id": "IQqtsm-bBRU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "This open problem taught me what topology is",
+"date": "2024-12-24",
+"url": "https://www.youtube.com/watch?v=IQqtsm-bBRU",
+"sec": 1646,
+"img": "https://i.ytimg.com/vi/IQqtsm-bBRU/maxres2.jpg",
+"added": "2024-12-24"
+},
+{
+"id": "LuVUnd0C07U",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The inscribed square problem",
+"date": "2024-12-24",
+"url": "https://www.youtube.com/shorts/LuVUnd0C07U",
+"img": "https://i.ytimg.com/vi_webp/LuVUnd0C07U/oar2.webp",
+"added": "2024-12-24"
+},
+{
 "id": "https://www.anthropic.com/engineering/building-effective-agents",
 "kind": "post",
 "who": "Anthropic",
@@ -3347,6 +3866,16 @@
 "url": "https://www.anthropic.com/engineering/building-effective-agents",
 "text": "Practical guidance from Anthropic on building reliable AI agents, from simple composable patterns to fully autonomous systems.",
 "added": "2026-12-22"
+},
+{
+"id": "y9BK--OxZpY",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The meaning within the Mandelbrot set",
+"date": "2024-11-24",
+"url": "https://www.youtube.com/shorts/y9BK--OxZpY",
+"img": "https://i.ytimg.com/vi_webp/y9BK--OxZpY/oar2.webp",
+"added": "2024-11-24"
 },
 {
 "id": "LPZh9BOjkQs",
@@ -3361,6 +3890,139 @@
 "added": "2026-12-22"
 },
 {
+"id": "qSn8dVI9V5I",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The scale of training LLMs",
+"date": "2024-11-20",
+"url": "https://www.youtube.com/shorts/qSn8dVI9V5I",
+"img": "https://i.ytimg.com/vi_webp/qSn8dVI9V5I/oar2.webp",
+"added": "2024-11-20"
+},
+{
+"id": "nAT-MCsJeik",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "This puzzle is trickier than it seems",
+"date": "2024-11-19",
+"url": "https://www.youtube.com/shorts/nAT-MCsJeik",
+"img": "https://i.ytimg.com/vi_webp/nAT-MCsJeik/oar2.webp",
+"added": "2024-11-19"
+},
+{
+"id": "EPDZTLavmcg",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Sphere surface area proof sketch",
+"date": "2024-11-17",
+"url": "https://www.youtube.com/shorts/EPDZTLavmcg",
+"img": "https://i.ytimg.com/vi_webp/EPDZTLavmcg/oar2.webp",
+"added": "2024-11-17"
+},
+{
+"id": "LOulCFdVOGY",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Newton’s Fractal is beautiful",
+"date": "2024-11-16",
+"url": "https://www.youtube.com/shorts/LOulCFdVOGY",
+"img": "https://i.ytimg.com/vi_webp/LOulCFdVOGY/oar2.webp",
+"added": "2024-11-16"
+},
+{
+"id": "JNVZK4ofW-Y",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The Triangle Of Power",
+"date": "2024-11-15",
+"url": "https://www.youtube.com/shorts/JNVZK4ofW-Y",
+"img": "https://i.ytimg.com/vi_webp/JNVZK4ofW-Y/oar2.webp",
+"added": "2024-11-15"
+},
+{
+"id": "0W243LGSJFU",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The twirling tiles puzzle",
+"date": "2024-11-13",
+"url": "https://www.youtube.com/shorts/0W243LGSJFU",
+"img": "https://i.ytimg.com/vi_webp/0W243LGSJFU/oar2.webp",
+"added": "2024-11-13"
+},
+{
+"id": "Pny70rNPJLk",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "A bizarre probability fact",
+"date": "2024-11-12",
+"url": "https://www.youtube.com/shorts/Pny70rNPJLk",
+"img": "https://i.ytimg.com/vi_webp/Pny70rNPJLk/oar2.webp",
+"added": "2024-11-12"
+},
+{
+"id": "piJkuavhV50",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Solving problems by adding a dimension",
+"date": "2024-11-08",
+"url": "https://www.youtube.com/watch?v=piJkuavhV50",
+"sec": 1782,
+"img": "https://i.ytimg.com/vi/piJkuavhV50/maxres2.jpg",
+"added": "2024-11-08"
+},
+{
+"id": "KHEtJUlpqcg",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "LLMs are next-word predictors",
+"date": "2024-11-04",
+"url": "https://www.youtube.com/shorts/KHEtJUlpqcg",
+"img": "https://i.ytimg.com/vi_webp/KHEtJUlpqcg/oar2.webp",
+"added": "2024-11-04"
+},
+{
+"id": "rbu7Zu5X1zI",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How I animate 3Blue1Brown | A Manim demo with Ben Sparks",
+"date": "2024-10-12",
+"url": "https://www.youtube.com/watch?v=rbu7Zu5X1zI",
+"sec": 3221,
+"img": "https://i.ytimg.com/vi/rbu7Zu5X1zI/maxres2.jpg",
+"added": "2024-10-12"
+},
+{
+"id": "W3-kpRz-e1Q",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Hologram preview",
+"date": "2024-10-11",
+"url": "https://www.youtube.com/shorts/W3-kpRz-e1Q",
+"img": "https://i.ytimg.com/vi_webp/W3-kpRz-e1Q/oar2.webp",
+"added": "2024-10-11"
+},
+{
+"id": "EmKQsSDlaa4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How are holograms possible?",
+"date": "2024-10-05",
+"url": "https://www.youtube.com/watch?v=EmKQsSDlaa4",
+"sec": 2784,
+"img": "https://i.ytimg.com/vi/EmKQsSDlaa4/maxres2.jpg",
+"added": "2024-10-05"
+},
+{
+"id": "DnjATyPuFFk",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Holograms are wild (full video linked above)",
+"date": "2024-10-05",
+"url": "https://www.youtube.com/shorts/DnjATyPuFFk",
+"img": "https://i.ytimg.com/vi_webp/DnjATyPuFFk/oar2.webp",
+"added": "2024-10-05"
+},
+{
 "id": "0eJSO5CiCzE",
 "kind": "short",
 "who": "Pieter Levels",
@@ -3369,6 +4031,17 @@
 "url": "https://www.youtube.com/shorts/0eJSO5CiCzE",
 "img": "https://i.ytimg.com/vi_webp/0eJSO5CiCzE/oar2.webp",
 "added": "2026-12-22"
+},
+{
+"id": "9-Jl0dxWQs8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How might LLMs store facts | Deep Learning Chapter 7",
+"date": "2024-08-31",
+"url": "https://www.youtube.com/watch?v=9-Jl0dxWQs8",
+"sec": 1363,
+"img": "https://i.ytimg.com/vi/9-Jl0dxWQs8/maxres2.jpg",
+"added": "2024-08-31"
 },
 {
 "id": "l8pRSuU81PU",
@@ -3380,6 +4053,58 @@
 "sec": 14486,
 "img": "https://i.ytimg.com/vi/l8pRSuU81PU/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "rjVY7HXN6qA",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "In the vector space of all advice...",
+"date": "2024-05-22",
+"url": "https://www.youtube.com/shorts/rjVY7HXN6qA",
+"img": "https://i.ytimg.com/vi_webp/rjVY7HXN6qA/oar2.webp",
+"added": "2024-05-22"
+},
+{
+"id": "W3I3kAg2J7w",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What \"Follow Your Dreams\" Misses | Harvey Mudd Commencement Speech 2024",
+"date": "2024-05-18",
+"url": "https://www.youtube.com/watch?v=W3I3kAg2J7w",
+"sec": 930,
+"img": "https://i.ytimg.com/vi/W3I3kAg2J7w/maxres2.jpg",
+"added": "2024-05-18"
+},
+{
+"id": "XsLK3tPy9SI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Temperature in LLMs",
+"date": "2024-04-28",
+"url": "https://www.youtube.com/shorts/XsLK3tPy9SI",
+"img": "https://i.ytimg.com/vi_webp/XsLK3tPy9SI/oar2.webp",
+"added": "2024-04-28"
+},
+{
+"id": "FJtFZwbvkI4",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How word vectors encode meaning",
+"date": "2024-04-11",
+"url": "https://www.youtube.com/shorts/FJtFZwbvkI4",
+"img": "https://i.ytimg.com/vi_webp/FJtFZwbvkI4/oar2.webp",
+"added": "2024-04-11"
+},
+{
+"id": "eMlx5fFNoYc",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Attention in transformers, step-by-step | Deep Learning Chapter 6",
+"date": "2024-04-07",
+"url": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+"sec": 1570,
+"img": "https://i.ytimg.com/vi/eMlx5fFNoYc/maxres2.jpg",
+"added": "2024-04-07"
 },
 {
 "id": "CdCmYqih3YQ",
@@ -3416,6 +4141,368 @@
 "added": "2026-12-22"
 },
 {
+"id": "81QNyDnYtg0",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Simulating the electric field and a moving charge",
+"date": "2024-01-25",
+"url": "https://www.youtube.com/shorts/81QNyDnYtg0",
+"img": "https://i.ytimg.com/vi_webp/81QNyDnYtg0/oar2.webp",
+"added": "2024-01-25"
+},
+{
+"id": "-ikRg-OfFHc",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "A challenging puzzle about subset sums",
+"date": "2024-01-21",
+"url": "https://www.youtube.com/shorts/-ikRg-OfFHc",
+"img": "https://i.ytimg.com/vi_webp/-ikRg-OfFHc/oar2.webp",
+"added": "2024-01-21"
+},
+{
+"id": "-3jPW_TGATI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Ellipses have multiple definitions, how are these the same?",
+"date": "2024-01-19",
+"url": "https://www.youtube.com/shorts/-3jPW_TGATI",
+"img": "https://i.ytimg.com/vi_webp/-3jPW_TGATI/oar2.webp",
+"added": "2024-01-19"
+},
+{
+"id": "w-CXIqIjfRI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Three levels of understanding Bayes' theorem",
+"date": "2024-01-16",
+"url": "https://www.youtube.com/shorts/w-CXIqIjfRI",
+"img": "https://i.ytimg.com/vi_webp/w-CXIqIjfRI/oar2.webp",
+"added": "2024-01-16"
+},
+{
+"id": "xIMlJUwB1m8",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The medical test paradox (well \"paradox\")",
+"date": "2024-01-14",
+"url": "https://www.youtube.com/shorts/xIMlJUwB1m8",
+"img": "https://i.ytimg.com/vi_webp/xIMlJUwB1m8/oar2.webp",
+"added": "2024-01-14"
+},
+{
+"id": "IstyL9vnybg",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Positioned as the hardest question on a Putnam exam  (#6, 1992)",
+"date": "2024-01-11",
+"url": "https://www.youtube.com/shorts/IstyL9vnybg",
+"img": "https://i.ytimg.com/vi_webp/IstyL9vnybg/oar2.webp",
+"added": "2024-01-11"
+},
+{
+"id": "DWnb2UUlqd0",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Why does light slowing imply a bend? (Beyond the tank/car analogy)",
+"date": "2024-01-10",
+"url": "https://www.youtube.com/shorts/DWnb2UUlqd0",
+"img": "https://i.ytimg.com/vi_webp/DWnb2UUlqd0/oar2.webp",
+"added": "2024-01-10"
+},
+{
+"id": "U3O1nzSojnc",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The cube shadow puzzle",
+"date": "2024-01-09",
+"url": "https://www.youtube.com/shorts/U3O1nzSojnc",
+"img": "https://i.ytimg.com/vi_webp/U3O1nzSojnc/oar2.webp",
+"added": "2024-01-09"
+},
+{
+"id": "XIW-2ykgVPI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "What does it mean that light \"slows down\" in glass?",
+"date": "2024-01-07",
+"url": "https://www.youtube.com/shorts/XIW-2ykgVPI",
+"img": "https://i.ytimg.com/vi_webp/XIW-2ykgVPI/oar2.webp",
+"added": "2024-01-07"
+},
+{
+"id": "vItzPPpNXEs",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Why do we call them \"scalars\"?",
+"date": "2024-01-05",
+"url": "https://www.youtube.com/shorts/vItzPPpNXEs",
+"img": "https://i.ytimg.com/vi_webp/vItzPPpNXEs/oar2.webp",
+"added": "2024-01-05"
+},
+{
+"id": "teYL0Er4c3g",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "A beautiful international math olympiad problem",
+"date": "2024-01-02",
+"url": "https://www.youtube.com/shorts/teYL0Er4c3g",
+"img": "https://i.ytimg.com/vi_webp/teYL0Er4c3g/oar2.webp",
+"added": "2024-01-02"
+},
+{
+"id": "BTryyW7gqg4",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Definition of a \"bit\", in information theory",
+"date": "2024-01-01",
+"url": "https://www.youtube.com/shorts/BTryyW7gqg4",
+"img": "https://i.ytimg.com/vi_webp/BTryyW7gqg4/oar2.webp",
+"added": "2024-01-01"
+},
+{
+"id": "kpG7I2MOcnI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The Newton art puzzle",
+"date": "2023-12-29",
+"url": "https://www.youtube.com/shorts/kpG7I2MOcnI",
+"img": "https://i.ytimg.com/vi_webp/kpG7I2MOcnI/oar2.webp",
+"added": "2023-12-29"
+},
+{
+"id": "3KbiJ-z0j44",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "What is a group?",
+"date": "2023-12-27",
+"url": "https://www.youtube.com/shorts/3KbiJ-z0j44",
+"img": "https://i.ytimg.com/vi_webp/3KbiJ-z0j44/oar2.webp",
+"added": "2023-12-27"
+},
+{
+"id": "R1e7aHBKLnM",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How to derive a formula for π",
+"date": "2023-12-25",
+"url": "https://www.youtube.com/shorts/R1e7aHBKLnM",
+"img": "https://i.ytimg.com/vi_webp/R1e7aHBKLnM/oar2.webp",
+"added": "2023-12-25"
+},
+{
+"id": "tjIOqIr80ns",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The limit of limiting arguments",
+"date": "2023-12-22",
+"url": "https://www.youtube.com/shorts/tjIOqIr80ns",
+"img": "https://i.ytimg.com/vi_webp/tjIOqIr80ns/oar2.webp",
+"added": "2023-12-22"
+},
+{
+"id": "W1gW1dHRsOw",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "For anyone who might not know how links in shorts work",
+"date": "2023-12-20",
+"url": "https://www.youtube.com/shorts/W1gW1dHRsOw",
+"img": "https://i.ytimg.com/vi_webp/W1gW1dHRsOw/oar2.webp",
+"added": "2023-12-20"
+},
+{
+"id": "p9i3cYMQtBY",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Infinite Lighthouses and π",
+"date": "2023-12-20",
+"url": "https://www.youtube.com/shorts/p9i3cYMQtBY",
+"img": "https://i.ytimg.com/vi_webp/p9i3cYMQtBY/oar2.webp",
+"added": "2023-12-20"
+},
+{
+"id": "X4jpqCu-wlA",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Can you even imagine 2^256?",
+"date": "2023-12-15",
+"url": "https://www.youtube.com/shorts/X4jpqCu-wlA",
+"img": "https://i.ytimg.com/vi_webp/X4jpqCu-wlA/oar2.webp",
+"added": "2023-12-15"
+},
+{
+"id": "GOSezO0CHss",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Order from chaos",
+"date": "2023-12-14",
+"url": "https://www.youtube.com/shorts/GOSezO0CHss",
+"img": "https://i.ytimg.com/vi_webp/GOSezO0CHss/oar2.webp",
+"added": "2023-12-14"
+},
+{
+"id": "TaopSi3Ucfc",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "A short on shorts",
+"date": "2023-12-12",
+"url": "https://www.youtube.com/shorts/TaopSi3Ucfc",
+"img": "https://i.ytimg.com/vi_webp/TaopSi3Ucfc/oar2.webp",
+"added": "2023-12-12"
+},
+{
+"id": "BIbHGfdjc_g",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "A pretty way to add weighted dice",
+"date": "2023-12-11",
+"url": "https://www.youtube.com/shorts/BIbHGfdjc_g",
+"img": "https://i.ytimg.com/vi_webp/BIbHGfdjc_g/oar2.webp",
+"added": "2023-12-11"
+},
+{
+"id": "4xWpQe3G9qI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "A simple image convolution",
+"date": "2023-12-11",
+"url": "https://www.youtube.com/shorts/4xWpQe3G9qI",
+"img": "https://i.ytimg.com/vi_webp/4xWpQe3G9qI/oar2.webp",
+"added": "2023-12-11"
+},
+{
+"id": "VS9yOhwtVDY",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "These integrals all equal π, until...",
+"date": "2023-12-10",
+"url": "https://www.youtube.com/shorts/VS9yOhwtVDY",
+"img": "https://i.ytimg.com/vi_webp/VS9yOhwtVDY/oar2.webp",
+"added": "2023-12-10"
+},
+{
+"id": "Cm-zmm0nANo",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The split necklace puzzle (with a surprise topological solution)",
+"date": "2023-12-10",
+"url": "https://www.youtube.com/shorts/Cm-zmm0nANo",
+"img": "https://i.ytimg.com/vi_webp/Cm-zmm0nANo/oar2.webp",
+"added": "2023-12-10"
+},
+{
+"id": "yZMw2rOKYwE",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Error correction is incredible",
+"date": "2023-12-09",
+"url": "https://www.youtube.com/shorts/yZMw2rOKYwE",
+"img": "https://i.ytimg.com/vi_webp/yZMw2rOKYwE/oar2.webp",
+"added": "2023-12-09"
+},
+{
+"id": "NQFIU5Exjuo",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The chessboard and coins puzzle",
+"date": "2023-12-09",
+"url": "https://www.youtube.com/shorts/NQFIU5Exjuo",
+"img": "https://i.ytimg.com/vi_webp/NQFIU5Exjuo/oar2.webp",
+"added": "2023-12-09"
+},
+{
+"id": "h2V3r7oBeMI",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Prime spirals",
+"date": "2023-12-08",
+"url": "https://www.youtube.com/shorts/h2V3r7oBeMI",
+"img": "https://i.ytimg.com/vi_webp/h2V3r7oBeMI/oar2.webp",
+"added": "2023-12-08"
+},
+{
+"id": "31xm81m0iYs",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "The barber pole effect",
+"date": "2023-12-08",
+"url": "https://www.youtube.com/shorts/31xm81m0iYs",
+"img": "https://i.ytimg.com/vi_webp/31xm81m0iYs/oar2.webp",
+"added": "2023-12-08"
+},
+{
+"id": "nXIHYB0Gp70",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Fourier series",
+"date": "2023-12-07",
+"url": "https://www.youtube.com/shorts/nXIHYB0Gp70",
+"img": "https://i.ytimg.com/vi_webp/nXIHYB0Gp70/oar2.webp",
+"added": "2023-12-07"
+},
+{
+"id": "1tLvj_HSjPk",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Seeing with sound",
+"date": "2023-12-07",
+"url": "https://www.youtube.com/shorts/1tLvj_HSjPk",
+"img": "https://i.ytimg.com/vi_webp/1tLvj_HSjPk/oar2.webp",
+"added": "2023-12-07"
+},
+{
+"id": "GSIuXqgPsnY",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "How prisms work (full video linked above)",
+"date": "2023-12-06",
+"url": "https://www.youtube.com/shorts/GSIuXqgPsnY",
+"img": "https://i.ytimg.com/vi_webp/GSIuXqgPsnY/oar2.webp",
+"added": "2023-12-06"
+},
+{
+"id": "VFbyGEZLMZw",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "Don't let it fool you!",
+"date": "2023-12-06",
+"url": "https://www.youtube.com/shorts/VFbyGEZLMZw",
+"img": "https://i.ytimg.com/vi_webp/VFbyGEZLMZw/oar2.webp",
+"added": "2023-12-06"
+},
+{
+"id": "P11ykXwx4-k",
+"kind": "short",
+"who": "3Blue1Brown",
+"title": "I'm still astounded this is true",
+"date": "2023-12-06",
+"url": "https://www.youtube.com/shorts/P11ykXwx4-k",
+"img": "https://i.ytimg.com/vi_webp/P11ykXwx4-k/oar2.webp",
+"added": "2023-12-06"
+},
+{
+"id": "Cz4Q4QOuoo8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Answering viewer questions about refraction",
+"date": "2023-12-03",
+"url": "https://www.youtube.com/watch?v=Cz4Q4QOuoo8",
+"sec": 805,
+"img": "https://i.ytimg.com/vi/Cz4Q4QOuoo8/maxres2.jpg",
+"added": "2023-12-03"
+},
+{
+"id": "KTzGBJPuJwM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But why would light \"slow down\"? | Visualizing Feynman's lecture on the refractive index",
+"date": "2023-11-30",
+"url": "https://www.youtube.com/watch?v=KTzGBJPuJwM",
+"sec": 1714,
+"img": "https://i.ytimg.com/vi/KTzGBJPuJwM/maxres2.jpg",
+"added": "2023-11-30"
+},
+{
 "id": "gca7IzlkQa0",
 "kind": "short",
 "who": "Pieter Levels",
@@ -3447,6 +4534,105 @@
 "best": true,
 "img": "https://i.ytimg.com/vi/zjkBMFhNj_g/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "6a1fLEToyvU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "25 Math explainers you may enjoy | SoME3 results",
+"date": "2023-10-07",
+"url": "https://www.youtube.com/watch?v=6a1fLEToyvU",
+"sec": 1332,
+"img": "https://i.ytimg.com/vi/6a1fLEToyvU/maxres2.jpg",
+"added": "2023-10-07"
+},
+{
+"id": "aXRTczANuIs",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How wiggling charges give rise to light",
+"date": "2023-09-01",
+"url": "https://www.youtube.com/watch?v=aXRTczANuIs",
+"sec": 1293,
+"img": "https://i.ytimg.com/vi/aXRTczANuIs/maxres2.jpg",
+"added": "2023-09-01"
+},
+{
+"id": "QCX62YJCmGk",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "This tests your understanding of light | The barber pole effect",
+"date": "2023-09-01",
+"url": "https://www.youtube.com/watch?v=QCX62YJCmGk",
+"sec": 597,
+"img": "https://i.ytimg.com/vi/QCX62YJCmGk/maxres2.jpg",
+"added": "2023-09-01"
+},
+{
+"id": "d_qvLDhkg00",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "A pretty reason why Gaussian + Gaussian = Gaussian",
+"date": "2023-07-11",
+"url": "https://www.youtube.com/watch?v=d_qvLDhkg00",
+"sec": 796,
+"img": "https://i.ytimg.com/vi/d_qvLDhkg00/maxres2.jpg",
+"added": "2023-07-11"
+},
+{
+"id": "YtkIWDE36qU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "This pattern breaks, but for a good reason | Moser's circle problem",
+"date": "2023-07-01",
+"url": "https://www.youtube.com/watch?v=YtkIWDE36qU",
+"sec": 973,
+"img": "https://i.ytimg.com/vi/YtkIWDE36qU/maxres2.jpg",
+"added": "2023-07-01"
+},
+{
+"id": "NOCsdhzo6Jg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How They Fool Ya (live) | Math parody of Hallelujah",
+"date": "2023-06-28",
+"url": "https://www.youtube.com/watch?v=NOCsdhzo6Jg",
+"sec": 240,
+"img": "https://i.ytimg.com/vi/NOCsdhzo6Jg/maxres2.jpg",
+"added": "2023-06-28"
+},
+{
+"id": "IaSGqQa5O-M",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Convolutions | Why X+Y in probability is a beautiful mess",
+"date": "2023-06-27",
+"url": "https://www.youtube.com/watch?v=IaSGqQa5O-M",
+"sec": 1645,
+"img": "https://i.ytimg.com/vi/IaSGqQa5O-M/maxres2.jpg",
+"added": "2023-06-27"
+},
+{
+"id": "cy8r7WSuT1I",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why π is in the normal distribution (beyond integral tricks)",
+"date": "2023-04-02",
+"url": "https://www.youtube.com/watch?v=cy8r7WSuT1I",
+"sec": 1486,
+"img": "https://i.ytimg.com/vi/cy8r7WSuT1I/maxres2.jpg",
+"added": "2023-04-02"
+},
+{
+"id": "zeJD6dqJ5lo",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is the Central Limit Theorem?",
+"date": "2023-03-14",
+"url": "https://www.youtube.com/watch?v=zeJD6dqJ5lo",
+"sec": 1875,
+"img": "https://i.ytimg.com/vi/zeJD6dqJ5lo/maxres2.jpg",
+"added": "2023-03-14"
 },
 {
 "id": "YyxepLfH1ZU",
@@ -3484,6 +4670,28 @@
 "added": "2026-12-22"
 },
 {
+"id": "KuXjwB4LzSA",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is a convolution?",
+"date": "2022-11-18",
+"url": "https://www.youtube.com/watch?v=KuXjwB4LzSA",
+"sec": 1381,
+"img": "https://i.ytimg.com/vi/KuXjwB4LzSA/maxres2.jpg",
+"added": "2022-11-18"
+},
+{
+"id": "851U557j6HE",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Researchers thought this was a bug (Borwein integrals)",
+"date": "2022-11-04",
+"url": "https://www.youtube.com/watch?v=851U557j6HE",
+"sec": 1046,
+"img": "https://i.ytimg.com/vi/851U557j6HE/maxres2.jpg",
+"added": "2022-11-04"
+},
+{
 "id": "LioyyxLgfXQ",
 "kind": "video",
 "who": "Garry Tan",
@@ -3516,6 +4724,17 @@
 "sec": 6957,
 "img": "https://i.ytimg.com/vi/P6sfmUTpUmc/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "cDofhN-RJqg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What makes a great math explanation? | SoME2 results",
+"date": "2022-10-01",
+"url": "https://www.youtube.com/watch?v=cDofhN-RJqg",
+"sec": 1021,
+"img": "https://i.ytimg.com/vi/cDofhN-RJqg/maxres2.jpg",
+"added": "2022-10-01"
 },
 {
 "id": "Rb3QHKjOWqQ",
@@ -3597,6 +4816,28 @@
 "added": "2026-12-22"
 },
 {
+"id": "VYQVlVoWoPY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How to lie using visual proofs",
+"date": "2022-07-03",
+"url": "https://www.youtube.com/watch?v=VYQVlVoWoPY",
+"sec": 1129,
+"img": "https://i.ytimg.com/vi/VYQVlVoWoPY/maxres2.jpg",
+"added": "2022-07-03"
+},
+{
+"id": "bOXCLR3Wric",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Olympiad level counting  (Generating functions)",
+"date": "2022-05-23",
+"url": "https://www.youtube.com/watch?v=bOXCLR3Wric",
+"sec": 2076,
+"img": "https://i.ytimg.com/vi/bOXCLR3Wric/maxres2.jpg",
+"added": "2022-05-23"
+},
+{
 "id": "euzoOkBUzsQ",
 "kind": "video",
 "who": "Naval",
@@ -3621,6 +4862,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "fRed0Xmc2Wg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Oh, wait, actually the best Wordle opener is not “crane”…",
+"date": "2022-02-13",
+"url": "https://www.youtube.com/watch?v=fRed0Xmc2Wg",
+"sec": 653,
+"img": "https://i.ytimg.com/vi/fRed0Xmc2Wg/maxres2.jpg",
+"added": "2022-02-13"
+},
+{
 "id": "v68zYyaEmEA",
 "kind": "video",
 "who": "3Blue1Brown",
@@ -3633,6 +4885,50 @@
 "added": "2026-12-22"
 },
 {
+"id": "ltLUadnCyi0",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "A tale of two problem solvers | Average cube shadow area",
+"date": "2021-12-20",
+"url": "https://www.youtube.com/watch?v=ltLUadnCyi0",
+"sec": 2406,
+"img": "https://i.ytimg.com/vi/ltLUadnCyi0/maxres2.jpg",
+"added": "2021-12-20"
+},
+{
+"id": "F3Qixy-r_rQ",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "2021 Summer of Math Exposition results",
+"date": "2021-10-23",
+"url": "https://www.youtube.com/watch?v=F3Qixy-r_rQ",
+"sec": 760,
+"img": "https://i.ytimg.com/vi/F3Qixy-r_rQ/maxres2.jpg",
+"added": "2021-10-23"
+},
+{
+"id": "LqbZpur38nw",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Beyond the Mandelbrot set, an intro to holomorphic dynamics",
+"date": "2021-10-16",
+"url": "https://www.youtube.com/watch?v=LqbZpur38nw",
+"sec": 1656,
+"img": "https://i.ytimg.com/vi/LqbZpur38nw/maxres2.jpg",
+"added": "2021-10-16"
+},
+{
+"id": "-RdOwhmqP5s",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Newton’s fractal (which Newton knew nothing about)",
+"date": "2021-10-12",
+"url": "https://www.youtube.com/watch?v=-RdOwhmqP5s",
+"sec": 1566,
+"img": "https://i.ytimg.com/vi/-RdOwhmqP5s/maxres2.jpg",
+"added": "2021-10-12"
+},
+{
 "id": "9Fq15k9QPv8",
 "kind": "video",
 "who": "Garry Tan",
@@ -3643,6 +4939,17 @@
 "url": "https://www.youtube.com/watch?v=9Fq15k9QPv8",
 "img": "https://i.ytimg.com/vi/9Fq15k9QPv8/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "ojjzXyQCzso",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Make math videos! | Summer of Math Exposition announcement",
+"date": "2021-07-16",
+"url": "https://www.youtube.com/watch?v=ojjzXyQCzso",
+"sec": 1461,
+"img": "https://i.ytimg.com/vi/ojjzXyQCzso/maxres2.jpg",
+"added": "2021-07-16"
 },
 {
 "id": "jEmJIA0pEf0",
@@ -3667,6 +4974,28 @@
 "url": "https://www.youtube.com/watch?v=Q0hV48aeFzk",
 "img": "https://i.ytimg.com/vi/Q0hV48aeFzk/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "e50Bj7jn9IQ",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "A quick trick for computing eigenvalues | Chapter 15, Essence of linear algebra",
+"date": "2021-05-07",
+"url": "https://www.youtube.com/watch?v=e50Bj7jn9IQ",
+"sec": 793,
+"img": "https://i.ytimg.com/vi/e50Bj7jn9IQ/maxres2.jpg",
+"added": "2021-05-07"
+},
+{
+"id": "O85OWBJ2ayo",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How (and why) to raise e to the power of a matrix | DE6",
+"date": "2021-04-01",
+"url": "https://www.youtube.com/watch?v=O85OWBJ2ayo",
+"sec": 1627,
+"img": "https://i.ytimg.com/vi/O85OWBJ2ayo/maxres2.jpg",
+"added": "2021-04-01"
 },
 {
 "id": "HiK0ztFJsm4",
@@ -3714,6 +5043,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "lG4VkPoG3ko",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The medical test paradox, and redesigning Bayes' rule",
+"date": "2020-12-22",
+"url": "https://www.youtube.com/watch?v=lG4VkPoG3ko",
+"sec": 1274,
+"img": "https://i.ytimg.com/vi/lG4VkPoG3ko/maxres2.jpg",
+"added": "2020-12-22"
+},
+{
 "id": "09onST5h084",
 "kind": "video",
 "who": "Pieter Levels",
@@ -3723,6 +5063,259 @@
 "sec": 2352,
 "img": "https://i.ytimg.com/vi/09onST5h084/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "b3NxrZOu_CE",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Hamming codes part 2: The one-line implementation",
+"date": "2020-09-04",
+"url": "https://www.youtube.com/watch?v=b3NxrZOu_CE",
+"sec": 1010,
+"img": "https://i.ytimg.com/vi/b3NxrZOu_CE/maxres2.jpg",
+"added": "2020-09-04"
+},
+{
+"id": "X8jsijhllIA",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what are Hamming codes? The origin of error correction",
+"date": "2020-09-04",
+"url": "https://www.youtube.com/watch?v=X8jsijhllIA",
+"sec": 1205,
+"img": "https://i.ytimg.com/vi/X8jsijhllIA/maxres2.jpg",
+"added": "2020-09-04"
+},
+{
+"id": "mH0oCDa74tE",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Group theory, abstraction, and the 196,883-dimensional monster",
+"date": "2020-08-19",
+"url": "https://www.youtube.com/watch?v=mH0oCDa74tE",
+"sec": 1318,
+"img": "https://i.ytimg.com/vi/mH0oCDa74tE/maxres2.jpg",
+"added": "2020-08-19"
+},
+{
+"id": "wTJI_WuZSwE",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The impossible chessboard puzzle",
+"date": "2020-07-05",
+"url": "https://www.youtube.com/watch?v=wTJI_WuZSwE",
+"sec": 1122,
+"img": "https://i.ytimg.com/vi/wTJI_WuZSwE/maxres2.jpg",
+"added": "2020-07-05"
+},
+{
+"id": "QvuQH4_05LI",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Tips to be a better problem solver [Last live lecture] | Ep. 10 Lockdown live math",
+"date": "2020-05-22",
+"url": "https://www.youtube.com/watch?v=QvuQH4_05LI",
+"sec": 4100,
+"img": "https://i.ytimg.com/vi/QvuQH4_05LI/maxres2.jpg",
+"added": "2020-05-22"
+},
+{
+"id": "pq9LcwC7CoY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Intuition for i to the power i | Ep. 9 Lockdown live math",
+"date": "2020-05-15",
+"url": "https://www.youtube.com/watch?v=pq9LcwC7CoY",
+"sec": 4418,
+"img": "https://i.ytimg.com/vi/pq9LcwC7CoY/maxres2.jpg",
+"added": "2020-05-15"
+},
+{
+"id": "D__UaR5MQao",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The DP-3T algorithm for contact tracing (with Nicky Case)",
+"date": "2020-05-14",
+"url": "https://www.youtube.com/watch?v=D__UaR5MQao",
+"sec": 264,
+"img": "https://i.ytimg.com/vi/D__UaR5MQao/maxres2.jpg",
+"added": "2020-05-14"
+},
+{
+"id": "elQVZLLiod4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The power tower puzzle | Ep. 8 Lockdown live math",
+"date": "2020-05-12",
+"url": "https://www.youtube.com/watch?v=elQVZLLiod4",
+"sec": 3230,
+"img": "https://i.ytimg.com/vi/elQVZLLiod4/maxres2.jpg",
+"added": "2020-05-12"
+},
+{
+"id": "4PDoT7jtxmw",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What makes the natural log \"natural\"? | Ep. 7 Lockdown live math",
+"date": "2020-05-08",
+"url": "https://www.youtube.com/watch?v=4PDoT7jtxmw",
+"sec": 4494,
+"img": "https://i.ytimg.com/vi/4PDoT7jtxmw/maxres2.jpg",
+"added": "2020-05-08"
+},
+{
+"id": "cEvgcoyZvB4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Logarithm Fundamentals | Ep. 6 Lockdown live math",
+"date": "2020-05-05",
+"url": "https://www.youtube.com/watch?v=cEvgcoyZvB4",
+"sec": 5662,
+"img": "https://i.ytimg.com/vi/cEvgcoyZvB4/maxres2.jpg",
+"added": "2020-05-05"
+},
+{
+"id": "IAEASE5GjdI",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Imaginary interest rates | Ep. 5 Lockdown live math",
+"date": "2020-05-01",
+"url": "https://www.youtube.com/watch?v=IAEASE5GjdI",
+"sec": 3787,
+"img": "https://i.ytimg.com/vi/IAEASE5GjdI/maxres2.jpg",
+"added": "2020-05-01"
+},
+{
+"id": "ZxYOEwM6Wbk",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What is Euler's formula actually saying? | Ep. 4 Lockdown live math",
+"date": "2020-04-28",
+"url": "https://www.youtube.com/watch?v=ZxYOEwM6Wbk",
+"sec": 3076,
+"img": "https://i.ytimg.com/vi/ZxYOEwM6Wbk/maxres2.jpg",
+"added": "2020-04-28"
+},
+{
+"id": "5PcpBw5Hbwo",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Complex number fundamentals | Ep. 3 Lockdown live math",
+"date": "2020-04-24",
+"url": "https://www.youtube.com/watch?v=5PcpBw5Hbwo",
+"sec": 4931,
+"img": "https://i.ytimg.com/vi/5PcpBw5Hbwo/maxres2.jpg",
+"added": "2020-04-24"
+},
+{
+"id": "yBw67Fb31Cs",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Trigonometry fundamentals | Ep. 2 Lockdown live math",
+"date": "2020-04-21",
+"url": "https://www.youtube.com/watch?v=yBw67Fb31Cs",
+"sec": 4397,
+"img": "https://i.ytimg.com/vi/yBw67Fb31Cs/maxres2.jpg",
+"added": "2020-04-21"
+},
+{
+"id": "MHXO86wKeDY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The simpler quadratic formula | Ep. 1 Lockdown live math",
+"date": "2020-04-17",
+"url": "https://www.youtube.com/watch?v=MHXO86wKeDY",
+"sec": 3131,
+"img": "https://i.ytimg.com/vi/MHXO86wKeDY/maxres2.jpg",
+"added": "2020-04-17"
+},
+{
+"id": "ppWPuXsnf1Q",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Lockdown math announcement",
+"date": "2020-04-16",
+"url": "https://www.youtube.com/watch?v=ppWPuXsnf1Q",
+"sec": 133,
+"img": "https://i.ytimg.com/vi/ppWPuXsnf1Q/maxres2.jpg",
+"added": "2020-04-16"
+},
+{
+"id": "ZA4JkHKZM50",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why “probability of 0” does not mean “impossible” | Probabilities of probabilities, part 2",
+"date": "2020-04-12",
+"url": "https://www.youtube.com/watch?v=ZA4JkHKZM50",
+"sec": 601,
+"img": "https://i.ytimg.com/vi/ZA4JkHKZM50/maxres2.jpg",
+"added": "2020-04-12"
+},
+{
+"id": "gxAaO2rsdIs",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Simulating an epidemic",
+"date": "2020-03-27",
+"url": "https://www.youtube.com/watch?v=gxAaO2rsdIs",
+"sec": 1392,
+"img": "https://i.ytimg.com/vi/gxAaO2rsdIs/maxres2.jpg",
+"added": "2020-03-27"
+},
+{
+"id": "8idr1WZ1A7Q",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Binomial distributions | Probabilities of probabilities, part 1",
+"date": "2020-03-15",
+"url": "https://www.youtube.com/watch?v=8idr1WZ1A7Q",
+"sec": 754,
+"img": "https://i.ytimg.com/vi/8idr1WZ1A7Q/maxres2.jpg",
+"added": "2020-03-15"
+},
+{
+"id": "Kas0tIxDvrg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Exponential growth and epidemics",
+"date": "2020-03-08",
+"url": "https://www.youtube.com/watch?v=Kas0tIxDvrg",
+"sec": 537,
+"img": "https://i.ytimg.com/vi/Kas0tIxDvrg/maxres2.jpg",
+"added": "2020-03-08"
+},
+{
+"id": "U_85TaXbeIo",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The quick proof of Bayes' theorem",
+"date": "2019-12-22",
+"url": "https://www.youtube.com/watch?v=U_85TaXbeIo",
+"sec": 228,
+"img": "https://i.ytimg.com/vi/U_85TaXbeIo/maxres2.jpg",
+"added": "2019-12-22"
+},
+{
+"id": "HZGCoVF3YvM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Bayes theorem, the geometry of changing beliefs",
+"date": "2019-12-22",
+"url": "https://www.youtube.com/watch?v=HZGCoVF3YvM",
+"sec": 911,
+"img": "https://i.ytimg.com/vi/HZGCoVF3YvM/maxres2.jpg",
+"added": "2019-12-22"
+},
+{
+"id": "Agbh95KyWxY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Q&A with Grant, windy walk edition",
+"date": "2019-11-22",
+"url": "https://www.youtube.com/watch?v=Agbh95KyWxY",
+"sec": 1146,
+"img": "https://i.ytimg.com/vi/Agbh95KyWxY/maxres2.jpg",
+"added": "2019-11-22"
 },
 {
 "id": "V671t9voT64",
@@ -3748,6 +5341,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "M64HUIJFTZM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The unexpectedly hard windmill question (2011 IMO, P2)",
+"date": "2019-08-04",
+"url": "https://www.youtube.com/watch?v=M64HUIJFTZM",
+"sec": 963,
+"img": "https://i.ytimg.com/vi/M64HUIJFTZM/maxres2.jpg",
+"added": "2019-08-04"
+},
+{
 "id": "gIc-J2jGP4A",
 "kind": "video",
 "who": "Pieter Levels",
@@ -3757,6 +5361,28 @@
 "sec": 85,
 "img": "https://i.ytimg.com/vi/gIc-J2jGP4A/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "v0YEaeIClKY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "e^(iπ) in 3.14 minutes, using dynamics | DE5",
+"date": "2019-07-07",
+"url": "https://www.youtube.com/watch?v=v0YEaeIClKY",
+"sec": 248,
+"img": "https://i.ytimg.com/vi/v0YEaeIClKY/maxres2.jpg",
+"added": "2019-07-07"
+},
+{
+"id": "-qgreAUpPwM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Pure Fourier series animation montage",
+"date": "2019-07-02",
+"url": "https://www.youtube.com/watch?v=-qgreAUpPwM",
+"sec": 749,
+"img": "https://i.ytimg.com/vi/-qgreAUpPwM/maxres2.jpg",
+"added": "2019-07-02"
 },
 {
 "id": "r6sGWTCMz2k",
@@ -3771,6 +5397,72 @@
 "added": "2026-12-22"
 },
 {
+"id": "ToIXSwZ1pJU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Solving the heat equation | DE3",
+"date": "2019-06-16",
+"url": "https://www.youtube.com/watch?v=ToIXSwZ1pJU",
+"sec": 853,
+"img": "https://i.ytimg.com/vi/ToIXSwZ1pJU/maxres2.jpg",
+"added": "2019-06-16"
+},
+{
+"id": "ly4S0oi3Yz8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is a partial differential equation?  | DE2",
+"date": "2019-04-21",
+"url": "https://www.youtube.com/watch?v=ly4S0oi3Yz8",
+"sec": 1059,
+"img": "https://i.ytimg.com/vi/ly4S0oi3Yz8/maxres2.jpg",
+"added": "2019-04-21"
+},
+{
+"id": "p_di4Zn4wz4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Differential equations, a tourist's guide | DE1",
+"date": "2019-03-31",
+"url": "https://www.youtube.com/watch?v=p_di4Zn4wz4",
+"sec": 1636,
+"img": "https://i.ytimg.com/vi/p_di4Zn4wz4/maxres2.jpg",
+"added": "2019-03-31"
+},
+{
+"id": "jBsC34PxzoM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Cramer's rule, explained geometrically | Chapter 12, Essence of linear algebra",
+"date": "2019-03-16",
+"url": "https://www.youtube.com/watch?v=jBsC34PxzoM",
+"sec": 732,
+"img": "https://i.ytimg.com/vi/jBsC34PxzoM/maxres2.jpg",
+"added": "2019-03-16"
+},
+{
+"id": "brU5yLm9DZM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How colliding blocks act like a beam of light...to compute pi.",
+"date": "2019-02-03",
+"url": "https://www.youtube.com/watch?v=brU5yLm9DZM",
+"sec": 881,
+"img": "https://i.ytimg.com/vi/brU5yLm9DZM/maxres2.jpg",
+"added": "2019-02-03"
+},
+{
+"id": "HEfHFsfGXjs",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The most unexpected answer to a counting puzzle",
+"date": "2019-01-13",
+"url": "https://www.youtube.com/watch?v=HEfHFsfGXjs",
+"sec": 313,
+"img": "https://i.ytimg.com/vi/HEfHFsfGXjs/maxres2.jpg",
+"added": "2019-01-13"
+},
+{
 "id": "2uOnFoUQy8E",
 "kind": "video",
 "who": "Pieter Levels",
@@ -3780,6 +5472,182 @@
 "sec": 0,
 "img": "https://i.ytimg.com/vi/2uOnFoUQy8E/hqdefault.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "GNcFjFmqEc8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But why is a sphere's surface area four times its shadow?",
+"date": "2018-12-02",
+"url": "https://www.youtube.com/watch?v=GNcFjFmqEc8",
+"sec": 951,
+"img": "https://i.ytimg.com/vi/GNcFjFmqEc8/maxres2.jpg",
+"added": "2018-12-02"
+},
+{
+"id": "yuVqxCSsE7c",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Using topology for discrete problems | The Borsuk-Ulam theorem and stolen necklaces",
+"date": "2018-11-18",
+"url": "https://www.youtube.com/watch?v=yuVqxCSsE7c",
+"sec": 1162,
+"img": "https://i.ytimg.com/vi/yuVqxCSsE7c/maxres2.jpg",
+"added": "2018-11-18"
+},
+{
+"id": "_UoTTq651dE",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why 5/3 is a fundamental constant for turbulence",
+"date": "2018-11-07",
+"url": "https://www.youtube.com/watch?v=_UoTTq651dE",
+"sec": 688,
+"img": "https://i.ytimg.com/vi/_UoTTq651dE/maxres2.jpg",
+"added": "2018-11-07"
+},
+{
+"id": "zjMuIxRvygQ",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Quaternions and 3d rotation, explained interactively",
+"date": "2018-10-26",
+"url": "https://www.youtube.com/watch?v=zjMuIxRvygQ",
+"sec": 359,
+"img": "https://i.ytimg.com/vi/zjMuIxRvygQ/maxres2.jpg",
+"added": "2018-10-26"
+},
+{
+"id": "d4EgbgTm0Bg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Visualizing the 4d numbers Quaternions",
+"date": "2018-09-06",
+"url": "https://www.youtube.com/watch?v=d4EgbgTm0Bg",
+"sec": 1911,
+"img": "https://i.ytimg.com/vi/d4EgbgTm0Bg/maxres2.jpg",
+"added": "2018-09-06"
+},
+{
+"id": "Qe6o9j4IjTo",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Q&A with Grant Sanderson (3blue1brown)",
+"date": "2018-08-24",
+"url": "https://www.youtube.com/watch?v=Qe6o9j4IjTo",
+"sec": 621,
+"img": "https://i.ytimg.com/vi/Qe6o9j4IjTo/hq2.jpg",
+"added": "2018-08-24"
+},
+{
+"id": "pQa_tWZmlGs",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why slicing a cone gives an ellipse (beautiful proof)",
+"date": "2018-08-01",
+"url": "https://www.youtube.com/watch?v=pQa_tWZmlGs",
+"sec": 772,
+"img": "https://i.ytimg.com/vi/pQa_tWZmlGs/maxres2.jpg",
+"added": "2018-08-01"
+},
+{
+"id": "VcgJro0sTiM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Other math channels you'd enjoy",
+"date": "2018-06-27",
+"url": "https://www.youtube.com/watch?v=VcgJro0sTiM",
+"sec": 489,
+"img": "https://i.ytimg.com/vi/VcgJro0sTiM/maxres2.jpg",
+"added": "2018-06-27"
+},
+{
+"id": "rB83DpBJQsE",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Divergence and curl:  The language of Maxwell's equations, fluid flow, and more",
+"date": "2018-06-21",
+"url": "https://www.youtube.com/watch?v=rB83DpBJQsE",
+"sec": 942,
+"img": "https://i.ytimg.com/vi/rB83DpBJQsE/maxres2.jpg",
+"added": "2018-06-21"
+},
+{
+"id": "CfW845LNObM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The other way to visualize derivatives | Chapter 12, Essence of calculus",
+"date": "2018-05-19",
+"url": "https://www.youtube.com/watch?v=CfW845LNObM",
+"sec": 866,
+"img": "https://i.ytimg.com/vi/CfW845LNObM/maxres2.jpg",
+"added": "2018-05-19"
+},
+{
+"id": "8GPy_UMV-08",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The Wallis product for pi, proved geometrically",
+"date": "2018-04-20",
+"url": "https://www.youtube.com/watch?v=8GPy_UMV-08",
+"sec": 1527,
+"img": "https://i.ytimg.com/vi/8GPy_UMV-08/maxres2.jpg",
+"added": "2018-04-20"
+},
+{
+"id": "b7FxPsqfkOY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Winding numbers and domain coloring",
+"date": "2018-03-24",
+"url": "https://www.youtube.com/watch?v=b7FxPsqfkOY",
+"sec": 1390,
+"img": "https://i.ytimg.com/vi/b7FxPsqfkOY/maxres2.jpg",
+"added": "2018-03-24"
+},
+{
+"id": "bcPTiiiYDs8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How pi was almost 6.283185...",
+"date": "2018-03-14",
+"url": "https://www.youtube.com/watch?v=bcPTiiiYDs8",
+"sec": 353,
+"img": "https://i.ytimg.com/vi/bcPTiiiYDs8/maxres2.jpg",
+"added": "2018-03-14"
+},
+{
+"id": "d-o3eB9sfls",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why is pi here?  And why is it squared?  A geometric answer to the Basel problem",
+"date": "2018-03-02",
+"url": "https://www.youtube.com/watch?v=d-o3eB9sfls",
+"sec": 1028,
+"img": "https://i.ytimg.com/vi/d-o3eB9sfls/maxres2.jpg",
+"added": "2018-03-02"
+},
+{
+"id": "MBnnXbOM5S4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The more general uncertainty principle, regarding Fourier transforms",
+"date": "2018-02-24",
+"url": "https://www.youtube.com/watch?v=MBnnXbOM5S4",
+"sec": 1087,
+"img": "https://i.ytimg.com/vi/MBnnXbOM5S4/maxres2.jpg",
+"added": "2018-02-24"
+},
+{
+"id": "spUNpyF58BY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is the Fourier Transform?  A visual introduction.",
+"date": "2018-01-26",
+"url": "https://www.youtube.com/watch?v=spUNpyF58BY",
+"sec": 1182,
+"img": "https://i.ytimg.com/vi/spUNpyF58BY/maxres2.jpg",
+"added": "2018-01-26"
 },
 {
 "id": "6reLWfFNer0",
@@ -3794,6 +5662,105 @@
 "added": "2026-12-22"
 },
 {
+"id": "VvCytJvd4H0",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Why this puzzle is impossible",
+"date": "2017-12-23",
+"url": "https://www.youtube.com/watch?v=VvCytJvd4H0",
+"sec": 1177,
+"img": "https://i.ytimg.com/vi/VvCytJvd4H0/maxres2.jpg",
+"added": "2017-12-23"
+},
+{
+"id": "liL66CApESk",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Q&A #2 + Net Neutrality Nuance",
+"date": "2017-12-14",
+"url": "https://www.youtube.com/watch?v=liL66CApESk",
+"sec": 245,
+"img": "https://i.ytimg.com/vi/liL66CApESk/maxres2.jpg",
+"added": "2017-12-14"
+},
+{
+"id": "OkmNXy7er84",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The hardest problem on the hardest test",
+"date": "2017-12-08",
+"url": "https://www.youtube.com/watch?v=OkmNXy7er84",
+"sec": 675,
+"img": "https://i.ytimg.com/vi/OkmNXy7er84/maxres2.jpg",
+"added": "2017-12-08"
+},
+{
+"id": "tIeHLnjs5U8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Backpropagation calculus | Deep Learning Chapter 4",
+"date": "2017-11-03",
+"url": "https://www.youtube.com/watch?v=tIeHLnjs5U8",
+"sec": 618,
+"img": "https://i.ytimg.com/vi/tIeHLnjs5U8/maxres2.jpg",
+"added": "2017-11-03"
+},
+{
+"id": "Ilg3gGewQ5U",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Backpropagation, intuitively | Deep Learning Chapter 3",
+"date": "2017-11-03",
+"url": "https://www.youtube.com/watch?v=Ilg3gGewQ5U",
+"sec": 767,
+"img": "https://i.ytimg.com/vi/Ilg3gGewQ5U/maxres2.jpg",
+"added": "2017-11-03"
+},
+{
+"id": "IHZwWFHWa-w",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Gradient descent, how neural networks learn | Deep Learning Chapter 2",
+"date": "2017-10-16",
+"url": "https://www.youtube.com/watch?v=IHZwWFHWa-w",
+"sec": 1233,
+"img": "https://i.ytimg.com/vi/IHZwWFHWa-w/maxres2.jpg",
+"added": "2017-10-16"
+},
+{
+"id": "aircAruvnKk",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is a neural network? | Deep learning chapter 1",
+"date": "2017-10-05",
+"url": "https://www.youtube.com/watch?v=aircAruvnKk",
+"sec": 1120,
+"img": "https://i.ytimg.com/vi/aircAruvnKk/maxres2.jpg",
+"added": "2017-10-05"
+},
+{
+"id": "MzRCDLre1b4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Some light quantum mechanics (with minutephysics)",
+"date": "2017-09-13",
+"url": "https://www.youtube.com/watch?v=MzRCDLre1b4",
+"sec": 1342,
+"img": "https://i.ytimg.com/vi/MzRCDLre1b4/maxres2.jpg",
+"added": "2017-09-13"
+},
+{
+"id": "zwAD6dRSVyI",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Thinking outside the 10-dimensional box",
+"date": "2017-08-11",
+"url": "https://www.youtube.com/watch?v=zwAD6dRSVyI",
+"sec": 1513,
+"img": "https://i.ytimg.com/vi/zwAD6dRSVyI/maxres2.jpg",
+"added": "2017-08-11"
+},
+{
 "id": "8KzLj_rfsPo",
 "kind": "video",
 "who": "Pieter Levels",
@@ -3806,6 +5773,17 @@
 "added": "2026-12-22"
 },
 {
+"id": "3s7h2MHQtxc",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Hilbert's Curve: Is infinite math useful?",
+"date": "2017-07-21",
+"url": "https://www.youtube.com/watch?v=3s7h2MHQtxc",
+"sec": 1098,
+"img": "https://i.ytimg.com/vi/3s7h2MHQtxc/maxres2.jpg",
+"added": "2017-07-21"
+},
+{
 "id": "q--QUbZ_258",
 "kind": "video",
 "who": "Pieter Levels",
@@ -3816,6 +5794,534 @@
 "url": "https://www.youtube.com/watch?v=q--QUbZ_258",
 "img": "https://i.ytimg.com/vi/q--QUbZ_258/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "S9JGmA5_unY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How secure is 256 bit security?",
+"date": "2017-07-08",
+"url": "https://www.youtube.com/watch?v=S9JGmA5_unY",
+"sec": 306,
+"img": "https://i.ytimg.com/vi/S9JGmA5_unY/maxres2.jpg",
+"added": "2017-07-08"
+},
+{
+"id": "bBC-nXj3Ng4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But how does bitcoin actually work?",
+"date": "2017-07-07",
+"url": "https://www.youtube.com/watch?v=bBC-nXj3Ng4",
+"sec": 1516,
+"img": "https://i.ytimg.com/vi/bBC-nXj3Ng4/maxres2.jpg",
+"added": "2017-07-07"
+},
+{
+"id": "QJYmyhnaaek",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "All possible pythagorean triples, visualized",
+"date": "2017-05-26",
+"url": "https://www.youtube.com/watch?v=QJYmyhnaaek",
+"sec": 893,
+"img": "https://i.ytimg.com/vi/QJYmyhnaaek/maxres2.jpg",
+"added": "2017-05-26"
+},
+{
+"id": "NaL_Cb42WyY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Pi hiding in prime regularities",
+"date": "2017-05-19",
+"url": "https://www.youtube.com/watch?v=NaL_Cb42WyY",
+"sec": 1783,
+"img": "https://i.ytimg.com/vi/NaL_Cb42WyY/maxres2.jpg",
+"added": "2017-05-19"
+},
+{
+"id": "3d6DsjIBzJ4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Taylor series | Chapter 11, Essence of calculus",
+"date": "2017-05-07",
+"url": "https://www.youtube.com/watch?v=3d6DsjIBzJ4",
+"sec": 1340,
+"img": "https://i.ytimg.com/vi/3d6DsjIBzJ4/maxres2.jpg",
+"added": "2017-05-07"
+},
+{
+"id": "BLkz5LGWihw",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Higher order derivatives | Chapter 10, Essence of calculus",
+"date": "2017-05-07",
+"url": "https://www.youtube.com/watch?v=BLkz5LGWihw",
+"sec": 339,
+"img": "https://i.ytimg.com/vi/BLkz5LGWihw/maxres2.jpg",
+"added": "2017-05-07"
+},
+{
+"id": "FnJqaIESC2s",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What does area have to do with slope? | Chapter 9, Essence of calculus",
+"date": "2017-05-06",
+"url": "https://www.youtube.com/watch?v=FnJqaIESC2s",
+"sec": 759,
+"img": "https://i.ytimg.com/vi/FnJqaIESC2s/maxres2.jpg",
+"added": "2017-05-06"
+},
+{
+"id": "rfG8ce4nNh0",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Integration and the fundamental theorem of calculus | Chapter 8, Essence of calculus",
+"date": "2017-05-05",
+"url": "https://www.youtube.com/watch?v=rfG8ce4nNh0",
+"sec": 1246,
+"img": "https://i.ytimg.com/vi/rfG8ce4nNh0/maxres2.jpg",
+"added": "2017-05-05"
+},
+{
+"id": "kfF40MiS7zA",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Limits, L'Hôpital's rule, and epsilon delta definitions | Chapter 7, Essence of calculus",
+"date": "2017-05-04",
+"url": "https://www.youtube.com/watch?v=kfF40MiS7zA",
+"sec": 1107,
+"img": "https://i.ytimg.com/vi/kfF40MiS7zA/maxres2.jpg",
+"added": "2017-05-04"
+},
+{
+"id": "qb40J4N1fa4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Implicit differentiation, what's going on here? | Chapter 6, Essence of calculus",
+"date": "2017-05-03",
+"url": "https://www.youtube.com/watch?v=qb40J4N1fa4",
+"sec": 934,
+"img": "https://i.ytimg.com/vi/qb40J4N1fa4/maxres2.jpg",
+"added": "2017-05-03"
+},
+{
+"id": "m2MIpDrF7Es",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What's so special about Euler's number e? | Chapter 5, Essence of calculus",
+"date": "2017-05-02",
+"url": "https://www.youtube.com/watch?v=m2MIpDrF7Es",
+"sec": 830,
+"img": "https://i.ytimg.com/vi/m2MIpDrF7Es/maxres2.jpg",
+"added": "2017-05-02"
+},
+{
+"id": "YG15m2VwSjA",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Visualizing the chain rule and product rule | Chapter 4, Essence of calculus",
+"date": "2017-05-01",
+"url": "https://www.youtube.com/watch?v=YG15m2VwSjA",
+"sec": 956,
+"img": "https://i.ytimg.com/vi/YG15m2VwSjA/maxres2.jpg",
+"added": "2017-05-01"
+},
+{
+"id": "S0_qX4VJhMQ",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Derivative formulas through geometry | Chapter 3, Essence of calculus",
+"date": "2017-04-30",
+"url": "https://www.youtube.com/watch?v=S0_qX4VJhMQ",
+"sec": 1054,
+"img": "https://i.ytimg.com/vi/S0_qX4VJhMQ/maxres2.jpg",
+"added": "2017-04-30"
+},
+{
+"id": "9vKqVkMQHKk",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The paradox of the derivative | Chapter 2, Essence of calculus",
+"date": "2017-04-29",
+"url": "https://www.youtube.com/watch?v=9vKqVkMQHKk",
+"sec": 1010,
+"img": "https://i.ytimg.com/vi/9vKqVkMQHKk/maxres2.jpg",
+"added": "2017-04-29"
+},
+{
+"id": "WUvTyaaNkzM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The essence of calculus",
+"date": "2017-04-28",
+"url": "https://www.youtube.com/watch?v=WUvTyaaNkzM",
+"sec": 1025,
+"img": "https://i.ytimg.com/vi/WUvTyaaNkzM/maxres2.jpg",
+"added": "2017-04-28"
+},
+{
+"id": "mvmuCPvRoWQ",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Euler's formula with introductory group theory",
+"date": "2017-03-03",
+"url": "https://www.youtube.com/watch?v=mvmuCPvRoWQ",
+"sec": 1468,
+"img": "https://i.ytimg.com/vi/mvmuCPvRoWQ/maxres2.jpg",
+"added": "2017-03-03"
+},
+{
+"id": "gB9n2gHsHN4",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Fractals are typically not self-similar",
+"date": "2017-01-27",
+"url": "https://www.youtube.com/watch?v=gB9n2gHsHN4",
+"sec": 1195,
+"img": "https://i.ytimg.com/vi/gB9n2gHsHN4/maxres2.jpg",
+"added": "2017-01-27"
+},
+{
+"id": "IxNb1WG_Ido",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Tattoos on Math",
+"date": "2017-01-06",
+"url": "https://www.youtube.com/watch?v=IxNb1WG_Ido",
+"sec": 495,
+"img": "https://i.ytimg.com/vi/IxNb1WG_Ido/maxres2.jpg",
+"added": "2017-01-06"
+},
+{
+"id": "sD0NjbwqlYw",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "But what is the Riemann hypothesis? Visualizing the zeta function",
+"date": "2016-12-09",
+"url": "https://www.youtube.com/watch?v=sD0NjbwqlYw",
+"sec": 1331,
+"img": "https://i.ytimg.com/vi/sD0NjbwqlYw/maxres2.jpg",
+"added": "2016-12-09"
+},
+{
+"id": "bdMfjfT0lKk",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Binary, Hanoi, and Sierpinski, part 2",
+"date": "2016-11-25",
+"url": "https://www.youtube.com/watch?v=bdMfjfT0lKk",
+"sec": 820,
+"img": "https://i.ytimg.com/vi/bdMfjfT0lKk/maxres2.jpg",
+"added": "2016-11-25"
+},
+{
+"id": "2SUvWfNJSsM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Binary, Hanoi and Sierpinski, part 1",
+"date": "2016-11-25",
+"url": "https://www.youtube.com/watch?v=2SUvWfNJSsM",
+"sec": 839,
+"img": "https://i.ytimg.com/vi/2SUvWfNJSsM/maxres2.jpg",
+"added": "2016-11-25"
+},
+{
+"id": "R7p-nPg8t_g",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "3blue1brown channel trailer",
+"date": "2016-11-25",
+"url": "https://www.youtube.com/watch?v=R7p-nPg8t_g",
+"sec": 92,
+"img": "https://i.ytimg.com/vi/R7p-nPg8t_g/maxres2.jpg",
+"added": "2016-11-25"
+},
+{
+"id": "AmgkSdhK4K8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Who cares about topology?   (Old version)",
+"date": "2016-11-04",
+"url": "https://www.youtube.com/watch?v=AmgkSdhK4K8",
+"sec": 990,
+"img": "https://i.ytimg.com/vi/AmgkSdhK4K8/maxres2.jpg",
+"added": "2016-11-04"
+},
+{
+"id": "TgKwz5Ikpc8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Abstract vector spaces | Chapter 16, Essence of linear algebra",
+"date": "2016-09-24",
+"url": "https://www.youtube.com/watch?v=TgKwz5Ikpc8",
+"sec": 1006,
+"img": "https://i.ytimg.com/vi/TgKwz5Ikpc8/maxres2.jpg",
+"added": "2016-09-24"
+},
+{
+"id": "PFDu9oVAE-g",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Eigenvectors and eigenvalues | Chapter 14, Essence of linear algebra",
+"date": "2016-09-15",
+"url": "https://www.youtube.com/watch?v=PFDu9oVAE-g",
+"sec": 1036,
+"img": "https://i.ytimg.com/vi/PFDu9oVAE-g/maxres2.jpg",
+"added": "2016-09-15"
+},
+{
+"id": "P2LTAUO1TdA",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Change of basis | Chapter 13, Essence of linear algebra",
+"date": "2016-09-11",
+"url": "https://www.youtube.com/watch?v=P2LTAUO1TdA",
+"sec": 771,
+"img": "https://i.ytimg.com/vi/P2LTAUO1TdA/maxres2.jpg",
+"added": "2016-09-11"
+},
+{
+"id": "eu6i7WJeinw",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Cross products | Chapter 10, Essence of linear algebra",
+"date": "2016-08-31",
+"url": "https://www.youtube.com/watch?v=eu6i7WJeinw",
+"sec": 534,
+"img": "https://i.ytimg.com/vi/eu6i7WJeinw/maxres2.jpg",
+"added": "2016-08-31"
+},
+{
+"id": "BaM7OCEm3G0",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Cross products in the light of linear transformations | Chapter 11, Essence of linear algebra",
+"date": "2016-08-31",
+"url": "https://www.youtube.com/watch?v=BaM7OCEm3G0",
+"sec": 790,
+"img": "https://i.ytimg.com/vi/BaM7OCEm3G0/maxres2.jpg",
+"added": "2016-08-31"
+},
+{
+"id": "LyGKycYT2v0",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Dot products and duality | Chapter 9, Essence of linear algebra",
+"date": "2016-08-24",
+"url": "https://www.youtube.com/watch?v=LyGKycYT2v0",
+"sec": 852,
+"img": "https://i.ytimg.com/vi/LyGKycYT2v0/maxres2.jpg",
+"added": "2016-08-24"
+},
+{
+"id": "v8VSDg_WQlA",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Nonsquare matrices as transformations between dimensions | Chapter 8, Essence of linear algebra",
+"date": "2016-08-16",
+"url": "https://www.youtube.com/watch?v=v8VSDg_WQlA",
+"sec": 267,
+"img": "https://i.ytimg.com/vi/v8VSDg_WQlA/maxres2.jpg",
+"added": "2016-08-16"
+},
+{
+"id": "uQhTuRlWMxw",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Inverse matrices, column space and null space | Chapter 7, Essence of linear algebra",
+"date": "2016-08-15",
+"url": "https://www.youtube.com/watch?v=uQhTuRlWMxw",
+"sec": 729,
+"img": "https://i.ytimg.com/vi/uQhTuRlWMxw/maxres2.jpg",
+"added": "2016-08-15"
+},
+{
+"id": "Ip3X9LOh2dk",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The determinant | Chapter 6, Essence of linear algebra",
+"date": "2016-08-10",
+"url": "https://www.youtube.com/watch?v=Ip3X9LOh2dk",
+"sec": 603,
+"img": "https://i.ytimg.com/vi/Ip3X9LOh2dk/maxres2.jpg",
+"added": "2016-08-10"
+},
+{
+"id": "rHLEWRxRGiM",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Three-dimensional linear transformations | Chapter 5, Essence of linear algebra",
+"date": "2016-08-09",
+"url": "https://www.youtube.com/watch?v=rHLEWRxRGiM",
+"sec": 286,
+"img": "https://i.ytimg.com/vi/rHLEWRxRGiM/maxres2.jpg",
+"added": "2016-08-09"
+},
+{
+"id": "XkY2DOUCWMU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Matrix multiplication as composition | Chapter 4, Essence of linear algebra",
+"date": "2016-08-08",
+"url": "https://www.youtube.com/watch?v=XkY2DOUCWMU",
+"sec": 604,
+"img": "https://i.ytimg.com/vi/XkY2DOUCWMU/maxres2.jpg",
+"added": "2016-08-08"
+},
+{
+"id": "kYB8IZa5AuE",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Linear transformations and matrices | Chapter 3, Essence of linear algebra",
+"date": "2016-08-07",
+"url": "https://www.youtube.com/watch?v=kYB8IZa5AuE",
+"sec": 659,
+"img": "https://i.ytimg.com/vi/kYB8IZa5AuE/maxres2.jpg",
+"added": "2016-08-07"
+},
+{
+"id": "k7RM-ot2NWY",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Linear combinations, span, and basis vectors | Chapter 2, Essence of linear algebra",
+"date": "2016-08-06",
+"url": "https://www.youtube.com/watch?v=k7RM-ot2NWY",
+"sec": 599,
+"img": "https://i.ytimg.com/vi/k7RM-ot2NWY/maxres2.jpg",
+"added": "2016-08-06"
+},
+{
+"id": "fNk_zzaMoSs",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Vectors | Chapter 1, Essence of linear algebra",
+"date": "2016-08-05",
+"url": "https://www.youtube.com/watch?v=fNk_zzaMoSs",
+"sec": 592,
+"img": "https://i.ytimg.com/vi/fNk_zzaMoSs/maxres2.jpg",
+"added": "2016-08-05"
+},
+{
+"id": "kjBOesZCoqc",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Essence of linear algebra preview",
+"date": "2016-08-04",
+"url": "https://www.youtube.com/watch?v=kjBOesZCoqc",
+"sec": 309,
+"img": "https://i.ytimg.com/vi/kjBOesZCoqc/maxres2.jpg",
+"added": "2016-08-04"
+},
+{
+"id": "sULa9Lc4pck",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Triangle of Power",
+"date": "2016-06-25",
+"url": "https://www.youtube.com/watch?v=sULa9Lc4pck",
+"sec": 462,
+"img": "https://i.ytimg.com/vi/sULa9Lc4pck/maxres2.jpg",
+"added": "2016-06-25"
+},
+{
+"id": "Iq1a_KJTWJ8",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Snell's law proof using springs",
+"date": "2016-04-01",
+"url": "https://www.youtube.com/watch?v=Iq1a_KJTWJ8",
+"sec": 237,
+"img": "https://i.ytimg.com/vi/Iq1a_KJTWJ8/maxres2.jpg",
+"added": "2016-04-01"
+},
+{
+"id": "Cld0p3a43fU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "The Brachistochrone, with Steven Strogatz",
+"date": "2016-04-01",
+"url": "https://www.youtube.com/watch?v=Cld0p3a43fU",
+"sec": 962,
+"img": "https://i.ytimg.com/vi/Cld0p3a43fU/maxres2.jpg",
+"added": "2016-04-01"
+},
+{
+"id": "RU0wScIj36o",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Fractal charm: Space filling curves",
+"date": "2016-01-16",
+"url": "https://www.youtube.com/watch?v=RU0wScIj36o",
+"sec": 154,
+"img": "https://i.ytimg.com/vi/RU0wScIj36o/maxres2.jpg",
+"added": "2016-01-16"
+},
+{
+"id": "cyW5z-M2yzw",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Music And Measure Theory",
+"date": "2015-10-03",
+"url": "https://www.youtube.com/watch?v=cyW5z-M2yzw",
+"sec": 793,
+"img": "https://i.ytimg.com/vi/cyW5z-M2yzw/maxres2.jpg",
+"added": "2015-10-03"
+},
+{
+"id": "1SMmc9gQmHQ",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "How to count to 1000 on two hands",
+"date": "2015-09-18",
+"url": "https://www.youtube.com/watch?v=1SMmc9gQmHQ",
+"sec": 154,
+"img": "https://i.ytimg.com/vi/1SMmc9gQmHQ/maxres2.jpg",
+"added": "2015-09-18"
+},
+{
+"id": "XFDM1ip5HdU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "What does it feel like to invent math?",
+"date": "2015-08-13",
+"url": "https://www.youtube.com/watch?v=XFDM1ip5HdU",
+"sec": 908,
+"img": "https://i.ytimg.com/vi/XFDM1ip5HdU/maxres2.jpg",
+"added": "2015-08-13"
+},
+{
+"id": "-9OUyo8NFZg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Euler's Formula and Graph Duality",
+"date": "2015-06-20",
+"url": "https://www.youtube.com/watch?v=-9OUyo8NFZg",
+"sec": 447,
+"img": "https://i.ytimg.com/vi/-9OUyo8NFZg/maxres2.jpg",
+"added": "2015-06-20"
+},
+{
+"id": "zLzLxVeqdQg",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "Euler's Formula Poem",
+"date": "2015-03-04",
+"url": "https://www.youtube.com/watch?v=zLzLxVeqdQg",
+"sec": 64,
+"img": "https://i.ytimg.com/vi/zLzLxVeqdQg/maxres2.jpg",
+"added": "2015-03-04"
+},
+{
+"id": "F_0yfvm0UoU",
+"kind": "video",
+"who": "3Blue1Brown",
+"title": "e to the pi i, a nontraditional take (old version)",
+"date": "2015-03-04",
+"url": "https://www.youtube.com/watch?v=F_0yfvm0UoU",
+"sec": 374,
+"img": "https://i.ytimg.com/vi/F_0yfvm0UoU/maxres2.jpg",
+"added": "2015-03-04"
 },
 {
 "id": "guide:deterministic-and-non-deterministic-instructions",
