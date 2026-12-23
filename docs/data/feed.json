@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-22T16:52+00:00",
+"updated": "2026-12-23T12:07+00:00",
 "editions": [
+{
+"date": "2026-12-23",
+"lead": "6XL5RtYNyTc",
+"shorts": [
+"AoGPb2Ofdrw",
+"FD9kC7JXLj4",
+"QLEO98fUQZY",
+"b4smxP8kHJo",
+"2ajG3xHUcoU",
+"FRxrnyYaNuc",
+"_3gYwLZ-9Ms",
+"qLA1x2ytak8"
+],
+"read": [
+"x:2134024457635373324",
+"https://3blue1brown.substack.com/p/this-solution-defies-expectations",
+"x:2133624759003001014",
+"https://karpathy.bearblog.dev/hacker-tube/",
+"x:2132202069406994826",
+"guide:tell-claude-what-it-cant-see"
+],
+"watch": [
+"a3H2yuIFMCg",
+"d-M1mV0rUmc",
+"j2OwxOGwadU",
+"cg-hhrSNXtg",
+"-YMMRQ1qscI",
+"sXCKgEl9hBo"
+]
+},
 {
 "date": "2026-12-22",
 "lead": "pApih-JI1hE",
@@ -33,6 +63,17 @@
 }
 ],
 "items": [
+{
+"id": "AoGPb2Ofdrw",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Do you need to be technical to build an app?",
+"date": "2026-12-23",
+"url": "https://www.youtube.com/shorts/AoGPb2Ofdrw",
+"img": "https://i.ytimg.com/vi_webp/AoGPb2Ofdrw/oar2.webp",
+"added": "2026-12-23",
+"edition": "2026-12-23"
+},
 {
 "id": "pApih-JI1hE",
 "kind": "video",
@@ -77,7 +118,81 @@
 "url": "https://www.youtube.com/watch?v=6XL5RtYNyTc",
 "sec": 0,
 "img": "https://i.ytimg.com/vi/6XL5RtYNyTc/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
+},
+{
+"id": "a3H2yuIFMCg",
+"kind": "video",
+"who": "Claude",
+"title": "Why is AI moving so fast?",
+"date": "2026-12-22",
+"url": "https://www.youtube.com/watch?v=a3H2yuIFMCg",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/a3H2yuIFMCg/maxres2.jpg",
+"added": "2026-12-23",
+"edition": "2026-12-23"
+},
+{
+"id": "FD9kC7JXLj4",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Don't know how publish your project to GitHub just ask Claude to do it",
+"date": "2026-12-22",
+"url": "https://www.youtube.com/shorts/FD9kC7JXLj4",
+"img": "https://i.ytimg.com/vi_webp/FD9kC7JXLj4/oar2.webp",
+"added": "2026-12-23",
+"edition": "2026-12-23"
+},
+{
+"id": "SPEqYSJbp8s",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Want to use a GitHub repo but don't know how? just ask claude",
+"date": "2026-12-22",
+"url": "https://www.youtube.com/shorts/SPEqYSJbp8s",
+"img": "https://i.ytimg.com/vi_webp/SPEqYSJbp8s/oar2.webp",
+"added": "2026-12-23"
+},
+{
+"id": "grV8pLFMx3g",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Open Sourcing is great way to grow your app",
+"date": "2026-12-22",
+"url": "https://www.youtube.com/shorts/grV8pLFMx3g",
+"img": "https://i.ytimg.com/vi_webp/grV8pLFMx3g/oar2.webp",
+"added": "2026-12-23"
+},
+{
+"id": "https://levels.io/agi-robots-price-drops-by-2045",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "AGI and robots should drive big price drops in housing, healthcare and college by 2045",
+"text": "",
+"date": "2026-12-22",
+"url": "https://levels.io/agi-robots-price-drops-by-2045",
+"added": "2026-12-23"
+},
+{
+"id": "https://levels.io/industrial-revolution-employment-prices-crash",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Just like in the Industrial Revolution, employment and prices will crash while living standards rise",
+"text": "",
+"date": "2026-12-22",
+"url": "https://levels.io/industrial-revolution-employment-prices-crash",
+"added": "2026-12-23"
+},
+{
+"id": "https://levels.io/prime-land-irl-events-price-split",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Prime land and IRL events go up in price while most things go down",
+"text": "",
+"date": "2026-12-22",
+"url": "https://levels.io/prime-land-irl-events-price-split",
+"added": "2026-12-23"
 },
 {
 "id": "Z_z-rsegGl0",
@@ -157,6 +272,16 @@
 "url": "https://x.com/claudeai/status/2135097185549070631",
 "added": "2026-12-22",
 "edition": "2026-12-22"
+},
+{
+"id": "x:2135145199773073510",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "Claude Opus 5.5 and Claude Opus 5.6 got the same prompt for a dinosaur in a forest, made in 3D software.",
+"date": "2026-12-21",
+"url": "https://x.com/claudeai/status/2135145199773073510",
+"added": "2026-12-23"
 },
 {
 "id": "Z3VhrZJ2M3Q",
@@ -243,7 +368,8 @@
 "url": "https://www.youtube.com/watch?v=d-M1mV0rUmc",
 "sec": 2643,
 "img": "https://i.ytimg.com/vi/d-M1mV0rUmc/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "ZithiWI0IbM",
@@ -307,6 +433,17 @@
 "date": "2026-12-18",
 "url": "https://x.com/a16z/status/2133993223169380440",
 "added": "2026-12-22"
+},
+{
+"id": "x:2134024457635373324",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "We’ve been shipping lots of updates to Claude Code Projects over the past few weeks!\n\nHere are some of our favorites:",
+"date": "2026-12-18",
+"url": "https://x.com/ClaudeDevs/status/2134024457635373324",
+"added": "2026-12-23",
+"edition": "2026-12-23"
 },
 {
 "id": "3lLpaKWWtYQ",
@@ -403,6 +540,27 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2133613462404436075",
+"kind": "x",
+"who": "Anthropic",
+"handle": "AnthropicAI",
+"text": "Claude’s conjectures are supported by strong evidence—from raw DNA data and the scientific literature—but aren’t confirmed by experiment. Some won’t hold up (and some may already be being studied). But many would be important if confirmed.\n\nRead more:",
+"date": "2026-12-17",
+"url": "https://x.com/AnthropicAI/status/2133613462404436075",
+"added": "2026-12-23"
+},
+{
+"id": "x:2133624759003001014",
+"kind": "x",
+"who": "Alexandr Wang",
+"handle": "alexandr_wang",
+"text": "🚨 MODEL LAUNCH ALERT🚨 \n\n1/ we’re bringing muse realtime voice, the model powering voice in muse, to the api! it’s a conversational speech model on the pareto frontier that delegates to reasoning and agentic text backends, to deliver top-tier performance",
+"date": "2026-12-17",
+"url": "https://x.com/alexandr_wang/status/2133624759003001014",
+"added": "2026-12-23",
+"edition": "2026-12-23"
+},
+{
 "id": "j2OwxOGwadU",
 "kind": "video",
 "who": "3Blue1Brown",
@@ -411,7 +569,8 @@
 "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
 "sec": 1037,
 "img": "https://i.ytimg.com/vi/j2OwxOGwadU/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "QLEO98fUQZY",
@@ -421,7 +580,8 @@
 "date": "2026-12-16",
 "url": "https://www.youtube.com/shorts/QLEO98fUQZY",
 "img": "https://i.ytimg.com/vi_webp/QLEO98fUQZY/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "GYrXuzZLoP4",
@@ -528,7 +688,8 @@
 "text": "*Did I say defies?",
 "date": "2026-12-16",
 "url": "https://3blue1brown.substack.com/p/this-solution-defies-expectations",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "b4smxP8kHJo",
@@ -538,7 +699,8 @@
 "date": "2026-12-15",
 "url": "https://www.youtube.com/shorts/b4smxP8kHJo",
 "img": "https://i.ytimg.com/vi_webp/b4smxP8kHJo/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "cg-hhrSNXtg",
@@ -549,7 +711,8 @@
 "url": "https://www.youtube.com/watch?v=cg-hhrSNXtg",
 "sec": 1762,
 "img": "https://i.ytimg.com/vi/cg-hhrSNXtg/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "2ajG3xHUcoU",
@@ -559,7 +722,8 @@
 "date": "2026-12-15",
 "url": "https://www.youtube.com/shorts/2ajG3xHUcoU",
 "img": "https://i.ytimg.com/vi_webp/2ajG3xHUcoU/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "1VSE7szTivg",
@@ -739,7 +903,8 @@
 "text": "I think the best way to build complex new projects with agents is to:\n\n- write a detailed spec, ask the model to interview you\n- make interactive html mockups that cover the core flows, design, etc (iterate until it feels good)\n- give the agent that context and break down the…",
 "date": "2026-12-13",
 "url": "https://x.com/trq212/status/2132202069406994826",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "x:2132135972896936425",
@@ -811,7 +976,8 @@
 "date": "2026-12-11",
 "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
 "img": "https://i.ytimg.com/vi_webp/FRxrnyYaNuc/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "_3gYwLZ-9Ms",
@@ -821,7 +987,8 @@
 "date": "2026-12-11",
 "url": "https://www.youtube.com/shorts/_3gYwLZ-9Ms",
 "img": "https://i.ytimg.com/vi_webp/_3gYwLZ-9Ms/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "RN0RgOeBXNE",
@@ -864,7 +1031,8 @@
 "date": "2026-12-11",
 "url": "https://www.youtube.com/shorts/qLA1x2ytak8",
 "img": "https://i.ytimg.com/vi_webp/qLA1x2ytak8/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "https://levels.io/cancelled-whoop-subscription-for-noop",
@@ -1080,6 +1248,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2130763921577726006",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "We're launching async tools on the Messages API and Claude Managed Agents.\n\nClaude can now keep working instead of waiting for tools to finish. Use async tools for work that takes minutes, like test suites, data ingestion jobs, and complex searches.",
+"date": "2026-12-09",
+"url": "https://x.com/ClaudeDevs/status/2130763921577726006",
+"added": "2026-12-23"
+},
+{
 "id": "tJM1wvycAXg",
 "kind": "short",
 "who": "3Blue1Brown",
@@ -1213,6 +1391,16 @@
 "date": "2026-12-04",
 "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
 "added": "2026-12-22"
+},
+{
+"id": "x:2128996104624832709",
+"kind": "x",
+"who": "Garry Tan",
+"handle": "garrytan",
+"text": "Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents\n\nA new era of scale through agentmaxxing is now here",
+"date": "2026-12-04",
+"url": "https://x.com/garrytan/status/2128996104624832709",
+"added": "2026-12-23"
 },
 {
 "id": "78uR65ljtUU",
@@ -1555,7 +1743,8 @@
 "text": "Instead of YouTube, watch HackerTube!",
 "date": "2026-10-31",
 "url": "https://karpathy.bearblog.dev/hacker-tube/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "https://www.ycombinator.com/blog/how-harsh-vardhan-goenka-became-founding-engineer-1-at-kalpa-labs/",
@@ -1667,7 +1856,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=-YMMRQ1qscI",
 "img": "https://i.ytimg.com/vi/-YMMRQ1qscI/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "x:2113721373482987970",
@@ -2737,7 +2927,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=sXCKgEl9hBo",
 "img": "https://i.ytimg.com/vi/sXCKgEl9hBo/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "x:2024574133011673516",
@@ -6342,7 +6533,8 @@
 "text": "Claude starts every task by reading your code, and current models are very good at this. They'll find your file layout, your conventions, your test framework, and how existing components are built, usually faster than you could explain…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#tell-claude-what-it-cant-see",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-23"
 },
 {
 "id": "guide:write-a-specific-prompt",
