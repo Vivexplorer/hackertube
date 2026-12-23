@@ -86,7 +86,8 @@ section > h2 { margin-bottom: var(--s3); }
 .player { background: var(--color-ink); border-radius: var(--r1); overflow: hidden; aspect-ratio: 16/9; }
 .player iframe { height: 100%; }
 .stage h1 { font-size: var(--t-section); line-height: 1.12; margin: var(--s5) 0 var(--s2); }
-.stage .foot { margin-top: var(--s2); flex-wrap: wrap; }
+.stage .foot { margin-top: var(--s2); flex-wrap: wrap; column-gap: var(--s4); }
+.stage .foot .text-link { margin-left: 0; }
 .stage .who { font-size: var(--t-base); }
 .back { min-height: 44px; display: inline-flex; align-items: center; color: var(--color-quiet); margin-top: calc(-1 * var(--s3)); }
 .stage.short .player { aspect-ratio: 9/16; height: min(68svh, 760px); margin: 0 auto; max-width: 100%; }
