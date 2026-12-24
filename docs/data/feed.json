@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-23T12:07+00:00",
+"updated": "2026-12-24T12:10+00:00",
 "editions": [
+{
+"date": "2026-12-24",
+"lead": "UWYktifEeEc",
+"shorts": [
+"iiG-SIcPJEA",
+"JGVexP-jaDY",
+"SPEqYSJbp8s",
+"grV8pLFMx3g",
+"PjoqI7yKpec",
+"tJM1wvycAXg",
+"wWvvTEZN1SU",
+"IK9YQrcP9K8"
+],
+"read": [
+"x:2134031580272238781",
+"https://steipete.me/posts/2026/openclaw/",
+"x:2132154382817112368",
+"https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
+"x:2100249689321033731",
+"guide:write-a-specific-prompt"
+],
+"watch": [
+"YacP2xlzrlY",
+"TBuAG_EuwH4",
+"eog15BLdmh4",
+"kVrbqGu1NQM",
+"tpZOU1ugODQ",
+"EWvNQjAaOHw"
+]
+},
 {
 "date": "2026-12-23",
 "lead": "6XL5RtYNyTc",
@@ -73,6 +103,80 @@
 "img": "https://i.ytimg.com/vi_webp/AoGPb2Ofdrw/oar2.webp",
 "added": "2026-12-23",
 "edition": "2026-12-23"
+},
+{
+"id": "x:2135821781680509089",
+"kind": "x",
+"who": "Boris Cherny",
+"handle": "bcherny",
+"text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes.…",
+"date": "2026-12-23",
+"url": "https://x.com/bcherny/status/2135821781680509089",
+"added": "2026-12-24"
+},
+{
+"id": "iiG-SIcPJEA",
+"kind": "short",
+"who": "a16z",
+"title": "Stripe's early support team",
+"date": "2026-12-23",
+"url": "https://www.youtube.com/shorts/iiG-SIcPJEA",
+"img": "https://i.ytimg.com/vi_webp/iiG-SIcPJEA/oar2.webp",
+"added": "2026-12-24",
+"edition": "2026-12-24"
+},
+{
+"id": "JGVexP-jaDY",
+"kind": "short",
+"who": "a16z",
+"title": "Dylan Field's advice on how to choose what to build",
+"date": "2026-12-23",
+"url": "https://www.youtube.com/shorts/JGVexP-jaDY",
+"img": "https://i.ytimg.com/vi_webp/JGVexP-jaDY/oar2.webp",
+"added": "2026-12-24",
+"edition": "2026-12-24"
+},
+{
+"id": "UWYktifEeEc",
+"kind": "video",
+"who": "Greg Isenberg",
+"title": "Get dangerously good at AI Agents in 2027 (Claude, Codex, Gemini)",
+"date": "2026-12-23",
+"url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/UWYktifEeEc/maxres2.jpg",
+"added": "2026-12-24",
+"edition": "2026-12-24"
+},
+{
+"id": "https://levels.io/amsterdam-trash-bins-bottle-deposits",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Amsterdam wants to remove trash bins because homeless people break them open for bottle deposits",
+"text": "",
+"date": "2026-12-23",
+"url": "https://levels.io/amsterdam-trash-bins-bottle-deposits",
+"added": "2026-12-24"
+},
+{
+"id": "https://levels.io/attention-is-agi-proof-currency",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Attention is an AGI-proof currency",
+"text": "",
+"date": "2026-12-23",
+"url": "https://levels.io/attention-is-agi-proof-currency",
+"added": "2026-12-24"
+},
+{
+"id": "https://levels.io/vibecoded-games-nobody-really-plays",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Everyone vibecodes their own games but nobody really plays them",
+"text": "",
+"date": "2026-12-23",
+"url": "https://levels.io/vibecoded-games-nobody-really-plays",
+"added": "2026-12-24"
 },
 {
 "id": "pApih-JI1hE",
@@ -152,7 +256,8 @@
 "date": "2026-12-22",
 "url": "https://www.youtube.com/shorts/SPEqYSJbp8s",
 "img": "https://i.ytimg.com/vi_webp/SPEqYSJbp8s/oar2.webp",
-"added": "2026-12-23"
+"added": "2026-12-23",
+"edition": "2026-12-24"
 },
 {
 "id": "grV8pLFMx3g",
@@ -162,7 +267,8 @@
 "date": "2026-12-22",
 "url": "https://www.youtube.com/shorts/grV8pLFMx3g",
 "img": "https://i.ytimg.com/vi_webp/grV8pLFMx3g/oar2.webp",
-"added": "2026-12-23"
+"added": "2026-12-23",
+"edition": "2026-12-24"
 },
 {
 "id": "https://levels.io/agi-robots-price-drops-by-2045",
@@ -226,7 +332,8 @@
 "url": "https://www.youtube.com/watch?v=YacP2xlzrlY",
 "sec": 1467,
 "img": "https://i.ytimg.com/vi/YacP2xlzrlY/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "hSEQpCT99fA",
@@ -316,6 +423,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2134324809840373869",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "a16z's Santiago Rodriguez and Moses Sternstein break down the Charts of the Week:\n\nPaid AI adoption reaccelerates, economic forecasts keep missing, SF heads back to the office, and nostalgia fuels a toy boom\n\n- 6% of US households now pay for AI, at about $30/month per paying…",
+"date": "2026-12-19",
+"url": "https://x.com/a16z/status/2134324809840373869",
+"added": "2026-12-24"
+},
+{
 "id": "_ZH7srJVw20",
 "kind": "short",
 "who": "Y Combinator",
@@ -346,7 +463,8 @@
 "url": "https://www.youtube.com/watch?v=TBuAG_EuwH4",
 "sec": 2984,
 "img": "https://i.ytimg.com/vi/TBuAG_EuwH4/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "H7RaHot-U7s",
@@ -446,6 +564,27 @@
 "edition": "2026-12-23"
 },
 {
+"id": "x:2134024460596638018",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "You can now talk to your projects!\n\nStart a call and ask for anything you’d type. Claude does the work while you keep talking and tells you what came back.",
+"date": "2026-12-18",
+"url": "https://x.com/ClaudeDevs/status/2134024460596638018",
+"added": "2026-12-24"
+},
+{
+"id": "x:2134031580272238781",
+"kind": "x",
+"who": "Greg Isenberg",
+"handle": "gregisenberg",
+"text": "How to build a 1 person $80M iOS app company with AI agents (Claude, Gemini, ChatGPT etc)",
+"date": "2026-12-18",
+"url": "https://x.com/gregisenberg/status/2134031580272238781",
+"added": "2026-12-24",
+"edition": "2026-12-24"
+},
+{
 "id": "3lLpaKWWtYQ",
 "kind": "video",
 "who": "a16z",
@@ -517,7 +656,8 @@
 "text": "What people still misunderstand about Stripe",
 "date": "2026-12-17",
 "url": "https://www.a16z.news/p/stripe-and-the-apis-of-the-future",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "x:2133656801111679125",
@@ -690,6 +830,16 @@
 "url": "https://3blue1brown.substack.com/p/this-solution-defies-expectations",
 "added": "2026-12-22",
 "edition": "2026-12-23"
+},
+{
+"id": "x:2133321672648524212",
+"kind": "x",
+"who": "Alexandr Wang",
+"handle": "alexandr_wang",
+"text": "🚨 MODEL LAUNCH 🚨 \n\n1/ muse video 2 & muse image 2 are here!\n\nthe model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories.\n\ncheck out this video that @henrydaubrez made:",
+"date": "2026-12-16",
+"url": "https://x.com/alexandr_wang/status/2133321672648524212",
+"added": "2026-12-24"
 },
 {
 "id": "b4smxP8kHJo",
@@ -924,7 +1074,8 @@
 "text": "The labs are creating general intelligence which is awesome and an incredible gift. \n\nGBrain is free open source AI retrieval designed for you to accumulate specific intelligence. Yours. Just for you. is the hosted option",
 "date": "2026-12-13",
 "url": "https://x.com/garrytan/status/2132154382817112368",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "GdhaI9s6Unc",
@@ -1010,7 +1161,8 @@
 "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
 "sec": 2165,
 "img": "https://i.ytimg.com/vi/eog15BLdmh4/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "RgXOg5SzkWM",
@@ -1072,7 +1224,8 @@
 "date": "2026-12-10",
 "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
 "img": "https://i.ytimg.com/vi_webp/PjoqI7yKpec/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "qrvfXwGx5n4",
@@ -1265,7 +1418,8 @@
 "date": "2026-12-08",
 "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
 "img": "https://i.ytimg.com/vi_webp/tJM1wvycAXg/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "kVrbqGu1NQM",
@@ -1276,7 +1430,8 @@
 "url": "https://www.youtube.com/watch?v=kVrbqGu1NQM",
 "sec": 1431,
 "img": "https://i.ytimg.com/vi/kVrbqGu1NQM/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "wWvvTEZN1SU",
@@ -1286,7 +1441,8 @@
 "date": "2026-12-08",
 "url": "https://www.youtube.com/shorts/wWvvTEZN1SU",
 "img": "https://i.ytimg.com/vi_webp/wWvvTEZN1SU/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
@@ -1306,7 +1462,8 @@
 "date": "2026-12-07",
 "url": "https://www.youtube.com/shorts/IK9YQrcP9K8",
 "img": "https://i.ytimg.com/vi_webp/IK9YQrcP9K8/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "JPt21ArQ8Ec",
@@ -1879,7 +2036,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=tpZOU1ugODQ",
 "img": "https://i.ytimg.com/vi/tpZOU1ugODQ/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "LKrwhjOI8Nc",
@@ -2014,7 +2172,8 @@
 "text": "The future is more likely AIs fighting AIs (on behalf of humans) than AI fighting humanity.",
 "date": "2026-09-16",
 "url": "https://x.com/naval/status/2100249689321033731",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "IJn8cagMW18",
@@ -2968,7 +3127,8 @@
 "text": "I'm joining OpenAI to work on bringing agents to everyone. OpenClaw will move to a foundation and stay open and independent.",
 "date": "2026-02-15",
 "url": "https://steipete.me/posts/2026/openclaw/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "x:2023154018714100102",
@@ -3881,7 +4041,8 @@
 "sec": 7872,
 "best": true,
 "img": "https://i.ytimg.com/vi/EWvNQjAaOHw/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "YP1mMXRCnaI",
@@ -6544,7 +6705,8 @@
 "text": "A specific prompt helps for the same reason, because it gives Claude information it doesn't already have. If you name the file, describe the symptom, and say what \"fixed\" looks like up front, you usually save yourself a round of…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#write-a-specific-prompt",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-24"
 },
 {
 "id": "guide:brainstorm-with-claude-first",
