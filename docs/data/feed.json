@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-24T12:10+00:00",
+"updated": "2026-12-25T12:09+00:00",
 "editions": [
+{
+"date": "2026-12-25",
+"lead": "H7RaHot-U7s",
+"shorts": [
+"v4Ze_BUV9xw",
+"J5f6LL-drc0",
+"UD5QSH03xqE",
+"xkNcpnwD8zE",
+"FZcj_5EorEU",
+"7t-cUDouVkw",
+"jDa0PE8k-5o",
+"0IZcjWtWmDA"
+],
+"read": [
+"x:2083654998404268188",
+"https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
+"x:2075647324790112304",
+"https://www.anthropic.com/engineering/migrating-api-to-rust",
+"x:2135821781680509089",
+"guide:brainstorm-with-claude-first"
+],
+"watch": [
+"3lLpaKWWtYQ",
+"14dHmsTnBpk",
+"RgXOg5SzkWM",
+"JPt21ArQ8Ec",
+"7xTGNNLPyMI",
+"LPZh9BOjkQs"
+]
+},
 {
 "date": "2026-12-24",
 "lead": "UWYktifEeEc",
@@ -94,6 +124,26 @@
 ],
 "items": [
 {
+"id": "https://levels.io/human-meaning-agi-cannot-give",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "We have to find human meaning that AGI will never be able to give",
+"text": "",
+"date": "2026-12-24",
+"url": "https://levels.io/human-meaning-agi-cannot-give",
+"added": "2026-12-25"
+},
+{
+"id": "https://levels.io/moving-investments-into-ai-stocks",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "I have been moving more of my investments into AI stocks because AI labs will eat everything",
+"text": "",
+"date": "2026-12-24",
+"url": "https://levels.io/moving-investments-into-ai-stocks",
+"added": "2026-12-25"
+},
+{
 "id": "AoGPb2Ofdrw",
 "kind": "short",
 "who": "Greg Isenberg",
@@ -112,7 +162,8 @@
 "text": "I created Claude Code in 2024. Since then, the team has shipped so many new features, and the model has become way more capable.\n\nA lot has changed since the last time I shared how I use Claude Code. The way I use it now is different than how I used it a year ago.\n\nSo here goes.…",
 "date": "2026-12-23",
 "url": "https://x.com/bcherny/status/2135821781680509089",
-"added": "2026-12-24"
+"added": "2026-12-24",
+"edition": "2026-12-25"
 },
 {
 "id": "iiG-SIcPJEA",
@@ -177,6 +228,16 @@
 "date": "2026-12-23",
 "url": "https://levels.io/vibecoded-games-nobody-really-plays",
 "added": "2026-12-24"
+},
+{
+"id": "x:2135821783450460597",
+"kind": "x",
+"who": "Boris Cherny",
+"handle": "bcherny",
+"text": "1/ I do 95% of my work in Projects, and 5% in Tag\n\nIn the past, I used a bunch of terminal tabs with many checkouts of the same repo, cycling between them to keep my Claudes unblocked. But those of us used to working like that know it can become tedious: it fragments your…",
+"date": "2026-12-23",
+"url": "https://x.com/bcherny/status/2135821783450460597",
+"added": "2026-12-25"
 },
 {
 "id": "pApih-JI1hE",
@@ -299,6 +360,16 @@
 "date": "2026-12-22",
 "url": "https://levels.io/prime-land-irl-events-price-split",
 "added": "2026-12-23"
+},
+{
+"id": "x:2135407515081064800",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "You can now save logins for the sites you use with Claude.\n\nWhen a task needs one, Claude can sign in and keep going. By default, you approve each sign-in.\n\nRolling out in beta on Pro, Max, and Ultra plans in the US. Works on Mac and iOS, in Claude and Claude Duet.",
+"date": "2026-12-22",
+"url": "https://x.com/claudeai/status/2135407515081064800",
+"added": "2026-12-25"
 },
 {
 "id": "Z_z-rsegGl0",
@@ -475,7 +546,8 @@
 "url": "https://www.youtube.com/watch?v=H7RaHot-U7s",
 "sec": 707,
 "img": "https://i.ytimg.com/vi/H7RaHot-U7s/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "d-M1mV0rUmc",
@@ -519,7 +591,8 @@
 "date": "2026-12-18",
 "url": "https://www.youtube.com/shorts/v4Ze_BUV9xw",
 "img": "https://i.ytimg.com/vi_webp/v4Ze_BUV9xw/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "J5f6LL-drc0",
@@ -529,7 +602,8 @@
 "date": "2026-12-18",
 "url": "https://www.youtube.com/shorts/J5f6LL-drc0",
 "img": "https://i.ytimg.com/vi_webp/J5f6LL-drc0/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "https://www.a16z.news/p/charts-of-the-break-peering-into",
@@ -593,7 +667,8 @@
 "url": "https://www.youtube.com/watch?v=3lLpaKWWtYQ",
 "sec": 3141,
 "img": "https://i.ytimg.com/vi/3lLpaKWWtYQ/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "mY9lemOtqmU",
@@ -776,7 +851,8 @@
 "url": "https://www.youtube.com/watch?v=14dHmsTnBpk",
 "sec": 1977,
 "img": "https://i.ytimg.com/vi/14dHmsTnBpk/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "7H-_TUMqiQA",
@@ -957,7 +1033,8 @@
 "date": "2026-12-14",
 "url": "https://www.youtube.com/shorts/UD5QSH03xqE",
 "img": "https://i.ytimg.com/vi_webp/UD5QSH03xqE/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "xkNcpnwD8zE",
@@ -967,7 +1044,8 @@
 "date": "2026-12-14",
 "url": "https://www.youtube.com/shorts/xkNcpnwD8zE",
 "img": "https://i.ytimg.com/vi_webp/xkNcpnwD8zE/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "-UcrbIE1Mu0",
@@ -1044,6 +1122,16 @@
 "url": "https://www.youtube.com/shorts/q8YutiAs964",
 "img": "https://i.ytimg.com/vi_webp/q8YutiAs964/oar2.webp",
 "added": "2026-12-22"
+},
+{
+"id": "x:2132534213522149429",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android.",
+"date": "2026-12-14",
+"url": "https://x.com/claudeai/status/2132534213522149429",
+"added": "2026-12-25"
 },
 {
 "id": "x:2132202069406994826",
@@ -1173,7 +1261,8 @@
 "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
 "sec": 525,
 "img": "https://i.ytimg.com/vi/RgXOg5SzkWM/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "qLA1x2ytak8",
@@ -1452,7 +1541,8 @@
 "text": "We’re excited to share our 2027 dates so founders, investors, and our broader community can plan ahead.",
 "date": "2026-12-08",
 "url": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "IK9YQrcP9K8",
@@ -1474,7 +1564,8 @@
 "url": "https://www.youtube.com/watch?v=JPt21ArQ8Ec",
 "sec": 3831,
 "img": "https://i.ytimg.com/vi/JPt21ArQ8Ec/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "https://levels.io/cannot-skip-generational-cycles",
@@ -1526,7 +1617,8 @@
 "date": "2026-12-04",
 "url": "https://www.youtube.com/shorts/FZcj_5EorEU",
 "img": "https://i.ytimg.com/vi_webp/FZcj_5EorEU/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "O2NZbIlHUB4",
@@ -1578,7 +1670,8 @@
 "date": "2026-12-01",
 "url": "https://www.youtube.com/shorts/7t-cUDouVkw",
 "img": "https://i.ytimg.com/vi_webp/7t-cUDouVkw/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "WPWZ8tqrd3Y",
@@ -1600,7 +1693,8 @@
 "date": "2026-11-30",
 "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
 "img": "https://i.ytimg.com/vi_webp/jDa0PE8k-5o/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "B73FE9Pypt0",
@@ -1672,7 +1766,8 @@
 "date": "2026-11-25",
 "url": "https://www.anthropic.com/engineering/migrating-api-to-rust",
 "text": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "-ieJwYq4j-o",
@@ -1794,7 +1889,8 @@
 "date": "2026-11-17",
 "url": "https://www.youtube.com/shorts/0IZcjWtWmDA",
 "img": "https://i.ytimg.com/vi_webp/0IZcjWtWmDA/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "https://3blue1brown.substack.com/p/how-to-compress-text-to-1-bit-per",
@@ -2337,7 +2433,8 @@
 "text": "All this talk about AGI destroying moats and everything made me want to ship again\n\nOne of the conclusions from all of you was, if you can use AI to ship faster and better, you should just ship way more complex things, like things you could not imagine making before\n\nFor me…",
 "date": "2026-08-01",
 "url": "https://x.com/levelsio/status/2083654998404268188",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "sJ4VJWycX9M",
@@ -2412,7 +2509,8 @@
 "text": "Claude Code can now open any website inside the desktop app.\n\nClaude can use your production app, open the links it sends you, check Twitter, and even watch the FIFA World Cup!",
 "date": "2026-07-10",
 "url": "https://x.com/_catwu/status/2075647324790112304",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "6m-ZZBCiiEE",
@@ -4126,7 +4224,8 @@
 "sec": 12684,
 "best": true,
 "img": "https://i.ytimg.com/vi/7xTGNNLPyMI/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "x:1886192184808149383",
@@ -4239,7 +4338,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=LPZh9BOjkQs",
 "img": "https://i.ytimg.com/vi/LPZh9BOjkQs/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "qSn8dVI9V5I",
@@ -6716,7 +6816,8 @@
 "text": "When you don't know exactly what you want yet, you don't have to work it all out before you prompt. Ask Claude to interview you instead:",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#brainstorm-with-claude-first",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-25"
 },
 {
 "id": "guide:keep-claude-md-short",
