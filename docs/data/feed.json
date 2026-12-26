@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-25T12:09+00:00",
+"updated": "2026-12-26T12:09+00:00",
 "editions": [
+{
+"date": "2026-12-26",
+"lead": "GYrXuzZLoP4",
+"shorts": [
+"0uwWzdWdaWg",
+"sQtye43eyTs",
+"qrvfXwGx5n4",
+"8gOkTwEHTP8",
+"V_uq3v6xK-4",
+"ausLKMojXaY",
+"uVS88gnaxcg",
+"djVUCj5i4sw"
+],
+"read": [
+"x:2135407515081064800",
+"https://3blue1brown.substack.com/p/podcast-puzzles-and-whats-coming",
+"x:2135116572239057194",
+"https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+"x:2134042561472049573",
+"guide:keep-claude-md-short"
+],
+"watch": [
+"fTWF6Z_CdyA",
+"7H-_TUMqiQA",
+"O2NZbIlHUB4",
+"zqzk43bSdDI",
+"IJn8cagMW18",
+"5KTHvKCrQ00"
+]
+},
 {
 "date": "2026-12-25",
 "lead": "H7RaHot-U7s",
@@ -123,6 +153,16 @@
 }
 ],
 "items": [
+{
+"id": "x:2136325718305042594",
+"kind": "x",
+"who": "Garry Tan",
+"handle": "garrytan",
+"text": "Yes. We've been doing this for agent harnesses: same model, same tasks, swap the harness. Nearly 100,000 runs, now one download, including the ones where our own tools lost.",
+"date": "2026-12-25",
+"url": "https://x.com/garrytan/status/2136325718305042594",
+"added": "2026-12-26"
+},
 {
 "id": "https://levels.io/human-meaning-agi-cannot-give",
 "kind": "post",
@@ -369,7 +409,8 @@
 "text": "You can now save logins for the sites you use with Claude.\n\nWhen a task needs one, Claude can sign in and keep going. By default, you approve each sign-in.\n\nRolling out in beta on Pro, Max, and Ultra plans in the US. Works on Mac and iOS, in Claude and Claude Duet.",
 "date": "2026-12-22",
 "url": "https://x.com/claudeai/status/2135407515081064800",
-"added": "2026-12-25"
+"added": "2026-12-25",
+"edition": "2026-12-26"
 },
 {
 "id": "Z_z-rsegGl0",
@@ -460,6 +501,17 @@
 "date": "2026-12-21",
 "url": "https://x.com/claudeai/status/2135145199773073510",
 "added": "2026-12-23"
+},
+{
+"id": "x:2135116572239057194",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "We also updated \"/doctor prompt-audit\" in the latest version of Claude Code! Run it on Opus 5.6 or Sonnet 5.6 to find instructions in your CLAUDE.md and skills that the new models don't need anymore.\n\nIf you're building on the API, you can run:\n\n• /claude-api migrate to update…",
+"date": "2026-12-21",
+"url": "https://x.com/ClaudeDevs/status/2135116572239057194",
+"added": "2026-12-26",
+"edition": "2026-12-26"
 },
 {
 "id": "Z3VhrZJ2M3Q",
@@ -659,6 +711,17 @@
 "edition": "2026-12-24"
 },
 {
+"id": "x:2134042561472049573",
+"kind": "x",
+"who": "Alexandr Wang",
+"handle": "alexandr_wang",
+"text": "muse glimmer 1.5. heavy lifting. light footprint.",
+"date": "2026-12-18",
+"url": "https://x.com/alexandr_wang/status/2134042561472049573",
+"added": "2026-12-26",
+"edition": "2026-12-26"
+},
+{
 "id": "3lLpaKWWtYQ",
 "kind": "video",
 "who": "a16z",
@@ -701,7 +764,8 @@
 "date": "2026-12-17",
 "url": "https://www.youtube.com/shorts/0uwWzdWdaWg",
 "img": "https://i.ytimg.com/vi_webp/0uwWzdWdaWg/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "sQtye43eyTs",
@@ -711,7 +775,8 @@
 "date": "2026-12-17",
 "url": "https://www.youtube.com/shorts/sQtye43eyTs",
 "img": "https://i.ytimg.com/vi_webp/sQtye43eyTs/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "https://levels.io/ai-says-europe-never-turns-around",
@@ -776,6 +841,16 @@
 "edition": "2026-12-23"
 },
 {
+"id": "x:2133613472479064284",
+"kind": "x",
+"who": "Anthropic",
+"handle": "AnthropicAI",
+"text": "We’ve begun testing some of these conjectures in our own lab—for example, one on a new family of enzymes that cut DNA, and one on possible “self-splicing” proteins in animals.\n\nRead more in our technical paper:",
+"date": "2026-12-17",
+"url": "https://x.com/AnthropicAI/status/2133613472479064284",
+"added": "2026-12-26"
+},
+{
 "id": "j2OwxOGwadU",
 "kind": "video",
 "who": "3Blue1Brown",
@@ -807,7 +882,8 @@
 "url": "https://www.youtube.com/watch?v=GYrXuzZLoP4",
 "sec": 1450,
 "img": "https://i.ytimg.com/vi/GYrXuzZLoP4/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "1I5ty4lQl2c",
@@ -829,7 +905,8 @@
 "url": "https://www.youtube.com/watch?v=fTWF6Z_CdyA",
 "sec": 840,
 "img": "https://i.ytimg.com/vi/fTWF6Z_CdyA/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "0vH2F5fSEbI",
@@ -863,7 +940,8 @@
 "url": "https://www.youtube.com/watch?v=7H-_TUMqiQA",
 "sec": 1080,
 "img": "https://i.ytimg.com/vi/7H-_TUMqiQA/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "https://www.a16z.news/p/big-ideas-2027-part-2",
@@ -1208,6 +1286,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2131791947857846670",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "Agents went from paying more per token than humans to paying less than a third as much\n\nBlended price per million paid tokens, Jan to Nov:\n- Agents: $1.00 → $0.12\n- Humans: $0.82 → $0.41\n\nWhat drove the drop, agents vs humans:\n- Caching: -32% vs -9%\n- Open-weight models: -34%…",
+"date": "2026-12-12",
+"url": "https://x.com/a16z/status/2131791947857846670",
+"added": "2026-12-26"
+},
+{
 "id": "FRxrnyYaNuc",
 "kind": "short",
 "who": "3Blue1Brown",
@@ -1306,6 +1394,26 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2131425756920304017",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on",
+"date": "2026-12-11",
+"url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+"added": "2026-12-26"
+},
+{
+"id": "x:2131457241001902146",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "Agents surpassed humans as AI's biggest users in February, and now burn close to 10x more tokens\n\nWeekly tokens on OpenRouter:\n- Agents: 203T\n- Humans: 24T\n- Mixed: 23T\n\nCharts of the Week:",
+"date": "2026-12-11",
+"url": "https://x.com/a16z/status/2131457241001902146",
+"added": "2026-12-26"
+},
+{
 "id": "PjoqI7yKpec",
 "kind": "short",
 "who": "3Blue1Brown",
@@ -1324,7 +1432,8 @@
 "date": "2026-12-10",
 "url": "https://www.youtube.com/shorts/qrvfXwGx5n4",
 "img": "https://i.ytimg.com/vi_webp/qrvfXwGx5n4/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "MlasZDbo5YQ",
@@ -1405,7 +1514,8 @@
 "text": "A few things we’ve been posting lately",
 "date": "2026-12-10",
 "url": "https://3blue1brown.substack.com/p/podcast-puzzles-and-whats-coming",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "ghg9q7ptPtg",
@@ -1498,6 +1608,16 @@
 "date": "2026-12-09",
 "url": "https://x.com/ClaudeDevs/status/2130763921577726006",
 "added": "2026-12-23"
+},
+{
+"id": "x:2130738235211129256",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "Introducing Explore, a new page in Claude for finding artifacts people share and making your own version.\n\nCompanies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one.\n\nIn beta on web and desktop.",
+"date": "2026-12-09",
+"url": "https://x.com/claudeai/status/2130738235211129256",
+"added": "2026-12-26"
 },
 {
 "id": "tJM1wvycAXg",
@@ -1629,7 +1749,8 @@
 "url": "https://www.youtube.com/watch?v=O2NZbIlHUB4",
 "sec": 1340,
 "img": "https://i.ytimg.com/vi/O2NZbIlHUB4/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "x:2128934718662172914",
@@ -1652,6 +1773,16 @@
 "added": "2026-12-23"
 },
 {
+"id": "x:2128621163396088106",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "The Anthropic Terraform provider is now in public beta.\n\nDefine Claude Managed Agents, workspaces, and members as code, version them with the rest of your infrastructure, and review each change with terraform plan.\n\nSet `anthropics/anthropic` as a provider to try it.",
+"date": "2026-12-03",
+"url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+"added": "2026-12-26"
+},
+{
 "id": "78uR65ljtUU",
 "kind": "video",
 "who": "Y Combinator",
@@ -1661,6 +1792,16 @@
 "sec": 2917,
 "img": "https://i.ytimg.com/vi/78uR65ljtUU/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "x:2128197322295431449",
+"kind": "x",
+"who": "Garry Tan",
+"handle": "garrytan",
+"text": "River AI went from 0 to $100M rev in the blink of an eye\n\nFine tune and post-train your own open weight models so you can own your own destiny\n\nNot your weights not your intelligence",
+"date": "2026-12-02",
+"url": "https://x.com/garrytan/status/2128197322295431449",
+"added": "2026-12-26"
 },
 {
 "id": "7t-cUDouVkw",
@@ -1736,7 +1877,8 @@
 "date": "2026-11-25",
 "url": "https://www.youtube.com/shorts/8gOkTwEHTP8",
 "img": "https://i.ytimg.com/vi_webp/8gOkTwEHTP8/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer/",
@@ -1812,7 +1954,8 @@
 "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
 "sec": 818,
 "img": "https://i.ytimg.com/vi/zqzk43bSdDI/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "https://3blue1brown.substack.com/p/weve-been-asking-what-if-ai-solved",
@@ -2087,7 +2230,8 @@
 "date": "2026-10-25",
 "url": "https://www.youtube.com/shorts/V_uq3v6xK-4",
 "img": "https://i.ytimg.com/vi_webp/V_uq3v6xK-4/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "https://3blue1brown.substack.com/p/an-artists-take-on-ai-in-math",
@@ -2184,7 +2328,8 @@
 "date": "2026-09-25",
 "url": "https://www.youtube.com/shorts/ausLKMojXaY",
 "img": "https://i.ytimg.com/vi_webp/ausLKMojXaY/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "x:2103551714536439951",
@@ -2281,7 +2426,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=IJn8cagMW18",
 "img": "https://i.ytimg.com/vi/IJn8cagMW18/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "UtFo1ZNC2ns",
@@ -2325,7 +2471,8 @@
 "date": "2026-09-01",
 "url": "https://www.youtube.com/shorts/uVS88gnaxcg",
 "img": "https://i.ytimg.com/vi_webp/uVS88gnaxcg/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "ROF2Nv_KjOM",
@@ -2369,7 +2516,8 @@
 "date": "2026-08-27",
 "url": "https://www.youtube.com/shorts/djVUCj5i4sw",
 "img": "https://i.ytimg.com/vi_webp/djVUCj5i4sw/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "P1zBiAQU1IA",
@@ -2925,7 +3073,8 @@
 "text": "Summary of my talk at Sequoia Ascent",
 "date": "2026-04-30",
 "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "https://nav.al/code",
@@ -3400,7 +3549,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=5KTHvKCrQ00",
 "img": "https://i.ytimg.com/vi/5KTHvKCrQ00/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "https://karpathy.bearblog.dev/auto-grade-hn/",
@@ -3557,6 +3707,16 @@
 "url": "https://www.youtube.com/shorts/bnjKwiUg-kw",
 "img": "https://i.ytimg.com/vi_webp/bnjKwiUg-kw/oar2.webp",
 "added": "2025-10-12"
+},
+{
+"id": "https://www.anthropic.com/engineering/small-samples-poison",
+"kind": "post",
+"who": "Anthropic",
+"title": "A small number of samples can poison LLMs",
+"date": "2025-10-09",
+"url": "https://www.anthropic.com/engineering/small-samples-poison",
+"text": "Anthropic research on data poisoning attacks shows a few hundred malicious documents can \"backdoor\" large language models of any size.",
+"added": "2026-12-26"
 },
 {
 "id": "-j8PzkZ70Lg",
@@ -6827,7 +6987,8 @@
 "text": "Claude Code loads CLAUDE.md into every session, which means every line in it takes a little of Claude's attention on every task, whether it's relevant or not. That's why the file works best when it only holds what Claude couldn't work out…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#keep-claude-md-short",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-26"
 },
 {
 "id": "guide:scope-rules-to-one-part-of-the-codebase",
