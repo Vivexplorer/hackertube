@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-26T12:09+00:00",
+"updated": "2026-12-27T12:09+00:00",
 "editions": [
+{
+"date": "2026-12-27",
+"lead": "78uR65ljtUU",
+"shorts": [
+"WQMj9XC1LAI",
+"q8YutiAs964",
+"pndtetTCyR0",
+"bRQEWPA832A",
+"rYyJm1tD3d0",
+"oeQNcZoRL4Y",
+"x-P119dx8xM",
+"XpvW6nX3kOc"
+],
+"read": [
+"x:2061907337154367865",
+"https://nav.al/future",
+"x:2136325718305042594",
+"https://steipete.me/posts/2025/shipping-at-inference-speed/",
+"x:2134324809840373869",
+"guide:scope-rules-to-one-part-of-the-codebase"
+],
+"watch": [
+"1VSE7szTivg",
+"rjI-Xieb9v8",
+"-TKvXpmISKE",
+"sof3vW4mHTs",
+"n9xKblqyQ28",
+"wjZofJX0v4M"
+]
+},
 {
 "date": "2026-12-26",
 "lead": "GYrXuzZLoP4",
@@ -154,6 +184,27 @@
 ],
 "items": [
 {
+"id": "WQMj9XC1LAI",
+"kind": "short",
+"who": "Claude",
+"title": "Can a robot be gentle?",
+"date": "2026-12-26",
+"url": "https://www.youtube.com/shorts/WQMj9XC1LAI",
+"img": "https://i.ytimg.com/vi_webp/WQMj9XC1LAI/oar2.webp",
+"added": "2026-12-27",
+"edition": "2026-12-27"
+},
+{
+"id": "https://levels.io/brazilian-cafe-larps-as-tokyo",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "One of my favorite coffee places is a Brazilian cafe called The Coffee that LARPs as Tokyo",
+"text": "",
+"date": "2026-12-26",
+"url": "https://levels.io/brazilian-cafe-larps-as-tokyo",
+"added": "2026-12-27"
+},
+{
 "id": "x:2136325718305042594",
 "kind": "x",
 "who": "Garry Tan",
@@ -161,7 +212,8 @@
 "text": "Yes. We've been doing this for agent harnesses: same model, same tasks, swap the harness. Nearly 100,000 runs, now one download, including the ones where our own tools lost.",
 "date": "2026-12-25",
 "url": "https://x.com/garrytan/status/2136325718305042594",
-"added": "2026-12-26"
+"added": "2026-12-26",
+"edition": "2026-12-27"
 },
 {
 "id": "https://levels.io/human-meaning-agi-cannot-give",
@@ -553,7 +605,8 @@
 "text": "a16z's Santiago Rodriguez and Moses Sternstein break down the Charts of the Week:\n\nPaid AI adoption reaccelerates, economic forecasts keep missing, SF heads back to the office, and nostalgia fuels a toy boom\n\n- 6% of US households now pay for AI, at about $30/month per paying…",
 "date": "2026-12-19",
 "url": "https://x.com/a16z/status/2134324809840373869",
-"added": "2026-12-24"
+"added": "2026-12-24",
+"edition": "2026-12-27"
 },
 {
 "id": "_ZH7srJVw20",
@@ -1038,7 +1091,8 @@
 "url": "https://www.youtube.com/watch?v=1VSE7szTivg",
 "sec": 3157,
 "img": "https://i.ytimg.com/vi/1VSE7szTivg/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "rjI-Xieb9v8",
@@ -1050,7 +1104,8 @@
 "sec": 358,
 "best": true,
 "img": "https://i.ytimg.com/vi/rjI-Xieb9v8/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "Aq1eIkQQNfk",
@@ -1189,7 +1244,8 @@
 "url": "https://www.youtube.com/watch?v=-TKvXpmISKE",
 "sec": 4216,
 "img": "https://i.ytimg.com/vi/-TKvXpmISKE/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "q8YutiAs964",
@@ -1199,7 +1255,8 @@
 "date": "2026-12-14",
 "url": "https://www.youtube.com/shorts/q8YutiAs964",
 "img": "https://i.ytimg.com/vi_webp/q8YutiAs964/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "x:2132534213522149429",
@@ -1262,7 +1319,8 @@
 "date": "2026-12-12",
 "url": "https://www.youtube.com/shorts/pndtetTCyR0",
 "img": "https://i.ytimg.com/vi_webp/pndtetTCyR0/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "XJZS1CBMNjE",
@@ -1412,6 +1470,16 @@
 "date": "2026-12-11",
 "url": "https://x.com/a16z/status/2131457241001902146",
 "added": "2026-12-26"
+},
+{
+"id": "x:2131448634575376877",
+"kind": "x",
+"who": "Alexandr Wang",
+"handle": "alexandr_wang",
+"text": "1/ we're sharing PSIVal, a new benchmark for personal AI agents.\n\nwe want people to be able to hand off work and get time back. to make that possible, an agent needs strong memory, adaptivity, and discretion. PSIVal tests how well agents do that over simulated weeks and months.",
+"date": "2026-12-11",
+"url": "https://x.com/alexandr_wang/status/2131448634575376877",
+"added": "2026-12-27"
 },
 {
 "id": "PjoqI7yKpec",
@@ -1791,7 +1859,8 @@
 "url": "https://www.youtube.com/watch?v=78uR65ljtUU",
 "sec": 2917,
 "img": "https://i.ytimg.com/vi/78uR65ljtUU/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "x:2128197322295431449",
@@ -1988,7 +2057,8 @@
 "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
 "sec": 881,
 "img": "https://i.ytimg.com/vi/sof3vW4mHTs/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "JDsFHmq9hlA",
@@ -2370,7 +2440,8 @@
 "date": "2026-09-18",
 "url": "https://www.youtube.com/shorts/bRQEWPA832A",
 "img": "https://i.ytimg.com/vi_webp/bRQEWPA832A/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "Nbwv5wHQoj0",
@@ -2451,7 +2522,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=n9xKblqyQ28",
 "img": "https://i.ytimg.com/vi/n9xKblqyQ28/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "x:2095590515765060076",
@@ -2548,7 +2620,8 @@
 "date": "2026-08-18",
 "url": "https://www.youtube.com/shorts/rYyJm1tD3d0",
 "img": "https://i.ytimg.com/vi_webp/rYyJm1tD3d0/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "iF5IWjOWcA4",
@@ -2679,7 +2752,8 @@
 "text": "Naval with three founders who are living in the future: Garry Tan ( Y Combinator ), Daniel Francis ( Abel Police ), and Farbood Nivi ( A-LIST ). More",
 "date": "2026-07-03",
 "url": "https://nav.al/future",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "x:2072294470142566658",
@@ -2709,7 +2783,8 @@
 "date": "2026-06-17",
 "url": "https://www.youtube.com/shorts/oeQNcZoRL4Y",
 "img": "https://i.ytimg.com/vi_webp/oeQNcZoRL4Y/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "https://3blue1brown.substack.com/p/on-monthly-puzzles",
@@ -2759,7 +2834,8 @@
 "date": "2026-06-09",
 "url": "https://www.youtube.com/shorts/x-P119dx8xM",
 "img": "https://i.ytimg.com/vi_webp/x-P119dx8xM/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "AVjg01q_1Ds",
@@ -2811,7 +2887,8 @@
 "text": "A harness for every task: dynamic workflows in Claude Code",
 "date": "2026-06-02",
 "url": "https://x.com/trq212/status/2061907337154367865",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "v6MWNrVbM4E",
@@ -3507,7 +3584,8 @@
 "text": "Why I stopped reading code and started watching it stream by.",
 "date": "2025-12-28",
 "url": "https://steipete.me/posts/2025/shipping-at-inference-speed/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "https://karpathy.bearblog.dev/year-in-review-2025/",
@@ -3999,7 +4077,8 @@
 "date": "2025-07-13",
 "url": "https://www.youtube.com/shorts/XpvW6nX3kOc",
 "img": "https://i.ytimg.com/vi_webp/XpvW6nX3kOc/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "mVUaSCoJRWk",
@@ -4739,7 +4818,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
 "img": "https://i.ytimg.com/vi/wjZofJX0v4M/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "zduSFxRajkE",
@@ -6998,7 +7078,8 @@
 "text": "If a rule only matters in one part of the codebase, put it in .claude/rules/ with a paths: filter so it only loads when Claude is actually working there. For example, this .claude/rules/api.md loads for TypeScript files under src/api/:",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#scope-rules-to-one-part-of-the-codebase",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-27"
 },
 {
 "id": "guide:put-team-procedures-in-skills",
