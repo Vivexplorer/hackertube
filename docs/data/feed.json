@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-27T12:09+00:00",
+"updated": "2026-12-28T12:10+00:00",
 "editions": [
+{
+"date": "2026-12-28",
+"lead": "Y3W1Es5xiMo",
+"shorts": [
+"mx0oTbSDXE8",
+"XJZS1CBMNjE",
+"6XPlmCDNLNc",
+"wGffBCfrAsE",
+"RvdjkZeYIKg",
+"jf-xA0zprZs",
+"v9xozD5rKpI",
+"HT0Sb33kaoA"
+],
+"read": [
+"x:2123906584531304944",
+"https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer/",
+"x:2135821783450460597",
+"https://3blue1brown.substack.com/p/weve-been-asking-what-if-ai-solved",
+"x:2133613462404436075",
+"guide:put-team-procedures-in-skills"
+],
+"watch": [
+"Aq1eIkQQNfk",
+"-UcrbIE1Mu0",
+"B73FE9Pypt0",
+"qbsb9DpdZ6s",
+"4mTLpuQpB80",
+"0vZ_UVLhSQQ"
+]
+},
 {
 "date": "2026-12-27",
 "lead": "78uR65ljtUU",
@@ -184,6 +214,49 @@
 ],
 "items": [
 {
+"id": "mx0oTbSDXE8",
+"kind": "short",
+"who": "Claude",
+"title": "A place where the little wins add up",
+"date": "2026-12-27",
+"url": "https://www.youtube.com/shorts/mx0oTbSDXE8",
+"img": "https://i.ytimg.com/vi_webp/mx0oTbSDXE8/oar2.webp",
+"added": "2026-12-28",
+"edition": "2026-12-28"
+},
+{
+"id": "Y3W1Es5xiMo",
+"kind": "video",
+"who": "Greg Isenberg",
+"title": "Claude 3D Builds Will Create 1,000 Millionaires",
+"date": "2026-12-27",
+"url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/Y3W1Es5xiMo/maxres2.jpg",
+"added": "2026-12-28",
+"edition": "2026-12-28"
+},
+{
+"id": "https://levels.io/claude-code-friend-try-my-game",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Your friend with a Claude code subscription wants you to try their game",
+"text": "",
+"date": "2026-12-27",
+"url": "https://levels.io/claude-code-friend-try-my-game",
+"added": "2026-12-28"
+},
+{
+"id": "https://levels.io/software-becoming-ephemeral-and-personal",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Software is becoming fully ephemeral, instantly generated, and used only by whoever asked for it",
+"text": "",
+"date": "2026-12-27",
+"url": "https://levels.io/software-becoming-ephemeral-and-personal",
+"added": "2026-12-28"
+},
+{
 "id": "WQMj9XC1LAI",
 "kind": "short",
 "who": "Claude",
@@ -329,7 +402,8 @@
 "text": "1/ I do 95% of my work in Projects, and 5% in Tag\n\nIn the past, I used a bunch of terminal tabs with many checkouts of the same repo, cycling between them to keep my Claudes unblocked. But those of us used to working like that know it can become tedious: it fragments your…",
 "date": "2026-12-23",
 "url": "https://x.com/bcherny/status/2135821783450460597",
-"added": "2026-12-25"
+"added": "2026-12-25",
+"edition": "2026-12-28"
 },
 {
 "id": "pApih-JI1hE",
@@ -564,6 +638,16 @@
 "url": "https://x.com/ClaudeDevs/status/2135116572239057194",
 "added": "2026-12-26",
 "edition": "2026-12-26"
+},
+{
+"id": "x:2135081159122170180",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "Former Roblox CPO Manuel Bronstein on product judgement becoming more valuable as AI-powered teams gain the ability to ship hundreds of features:\n\n\"The fact that we can build a lot, and faster, doesn't mean that a lot needs to be built or a lot is needed or everything that you're…",
+"date": "2026-12-21",
+"url": "https://x.com/a16z/status/2135081159122170180",
+"added": "2026-12-28"
 },
 {
 "id": "Z3VhrZJ2M3Q",
@@ -880,7 +964,8 @@
 "text": "Claude’s conjectures are supported by strong evidence—from raw DNA data and the scientific literature—but aren’t confirmed by experiment. Some won’t hold up (and some may already be being studied). But many would be important if confirmed.\n\nRead more:",
 "date": "2026-12-17",
 "url": "https://x.com/AnthropicAI/status/2133613462404436075",
-"added": "2026-12-23"
+"added": "2026-12-23",
+"edition": "2026-12-28"
 },
 {
 "id": "x:2133624759003001014",
@@ -1116,7 +1201,8 @@
 "url": "https://www.youtube.com/watch?v=Aq1eIkQQNfk",
 "sec": 292,
 "img": "https://i.ytimg.com/vi/Aq1eIkQQNfk/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "https://levels.io/pump-money-into-big-tech-stock",
@@ -1189,7 +1275,8 @@
 "url": "https://www.youtube.com/watch?v=-UcrbIE1Mu0",
 "sec": 3589,
 "img": "https://i.ytimg.com/vi/-UcrbIE1Mu0/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "AODgOqW4DGw",
@@ -1330,7 +1417,8 @@
 "date": "2026-12-12",
 "url": "https://www.youtube.com/shorts/XJZS1CBMNjE",
 "img": "https://i.ytimg.com/vi_webp/XJZS1CBMNjE/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "Y5j_E1g_5r8",
@@ -1733,6 +1821,16 @@
 "edition": "2026-12-25"
 },
 {
+"id": "x:2130359349377986909",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.\n\nWAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity.",
+"date": "2026-12-08",
+"url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+"added": "2026-12-28"
+},
+{
 "id": "IK9YQrcP9K8",
 "kind": "short",
 "who": "Y Combinator",
@@ -1915,7 +2013,8 @@
 "url": "https://www.youtube.com/watch?v=B73FE9Pypt0",
 "sec": 3241,
 "img": "https://i.ytimg.com/vi/B73FE9Pypt0/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "x:2127487260300079139",
@@ -1957,7 +2056,8 @@
 "text": "From dropping out of a YC batch to building an internal programming language at a healthcare startup, Steven does whatever it takes.",
 "date": "2026-11-25",
 "url": "https://www.ycombinator.com/blog/how-steven-basart-forced-his-way-into-beacon-health-and-became-its-first-engineer/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "https://www.ycombinator.com/blog/how-daniel-zeltser-cold-emailed-his-way-to-employee-2-at-beacon-health/",
@@ -2034,7 +2134,8 @@
 "text": "A collection of interviews over the last year and a half",
 "date": "2026-11-22",
 "url": "https://3blue1brown.substack.com/p/weve-been-asking-what-if-ai-solved",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "TtOoLanFzGw",
@@ -2047,6 +2148,17 @@
 "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
 "img": "https://i.ytimg.com/vi/TtOoLanFzGw/maxres2.jpg",
 "added": "2026-12-22"
+},
+{
+"id": "x:2123906584531304944",
+"kind": "x",
+"who": "Greg Isenberg",
+"handle": "gregisenberg",
+"text": "The biggest opportunities right now:\n\n1. build for solving loneliness (the more AI floods everything, the more people crave real human connection, IRL and small social) \n\n2. build for places with no cameras and no recording (being offline and unseen is turning into the new status…",
+"date": "2026-11-20",
+"url": "https://x.com/gregisenberg/status/2123906584531304944",
+"added": "2026-12-28",
+"edition": "2026-12-28"
 },
 {
 "id": "sof3vW4mHTs",
@@ -2092,7 +2204,8 @@
 "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
 "sec": 2245,
 "img": "https://i.ytimg.com/vi/qbsb9DpdZ6s/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "0IZcjWtWmDA",
@@ -2146,6 +2259,16 @@
 "url": "https://www.anthropic.com/engineering/building-strong-safety-evaluations",
 "text": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
 "added": "2026-12-22"
+},
+{
+"id": "x:2121058770767982997",
+"kind": "x",
+"who": "Peter Steinberger",
+"handle": "steipete",
+"text": "My team wrote about how we run persistent agents inside OpenAI.",
+"date": "2026-11-13",
+"url": "https://x.com/steipete/status/2121058770767982997",
+"added": "2026-12-28"
 },
 {
 "id": "_vz5OrXoVgw",
@@ -2474,7 +2597,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=4mTLpuQpB80",
 "img": "https://i.ytimg.com/vi/4mTLpuQpB80/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "x:2100249689321033731",
@@ -2689,7 +2813,8 @@
 "date": "2026-07-24",
 "url": "https://www.youtube.com/shorts/6XPlmCDNLNc",
 "img": "https://i.ytimg.com/vi_webp/6XPlmCDNLNc/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "https://3blue1brown.substack.com/p/but-what-is-cross-entropy",
@@ -2804,7 +2929,8 @@
 "date": "2026-06-16",
 "url": "https://www.youtube.com/shorts/wGffBCfrAsE",
 "img": "https://i.ytimg.com/vi_webp/wGffBCfrAsE/oar2.webp",
-"added": "2026-06-16"
+"added": "2026-06-16",
+"edition": "2026-12-28"
 },
 {
 "id": "-7etvZSBxlk",
@@ -2856,7 +2982,8 @@
 "date": "2026-06-07",
 "url": "https://www.youtube.com/shorts/RvdjkZeYIKg",
 "img": "https://i.ytimg.com/vi_webp/RvdjkZeYIKg/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "https://3blue1brown.substack.com/p/reinventing-entropy",
@@ -2979,7 +3106,8 @@
 "date": "2026-05-21",
 "url": "https://www.youtube.com/shorts/jf-xA0zprZs",
 "img": "https://i.ytimg.com/vi_webp/jf-xA0zprZs/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "ZHXt0-_gSj4",
@@ -3650,7 +3778,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=0vZ_UVLhSQQ",
 "img": "https://i.ytimg.com/vi/0vZ_UVLhSQQ/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "GJ5jTgcbRHA",
@@ -4119,7 +4248,8 @@
 "date": "2025-06-25",
 "url": "https://www.youtube.com/shorts/v9xozD5rKpI",
 "img": "https://i.ytimg.com/vi_webp/v9xozD5rKpI/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "HT0Sb33kaoA",
@@ -4129,7 +4259,8 @@
 "date": "2025-06-24",
 "url": "https://www.youtube.com/shorts/HT0Sb33kaoA",
 "img": "https://i.ytimg.com/vi_webp/HT0Sb33kaoA/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "z2X225qNp9g",
@@ -7089,7 +7220,8 @@
 "text": "A more capable model knows more about engineering, but not how your team does a release, what your incident runbook says, or how you want API docs written. That kind of knowledge goes in a skill: a procedure or a piece of team knowledge…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#put-team-procedures-in-skills",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-28"
 },
 {
 "id": "guide:connect-the-tools-claude-needs",
