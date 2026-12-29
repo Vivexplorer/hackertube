@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-28T12:10+00:00",
+"updated": "2026-12-29T12:09+00:00",
 "editions": [
+{
+"date": "2026-12-29",
+"lead": "ITJs0RaRNEc",
+"shorts": [
+"G-b0y9UmtNA",
+"FsuogNBZxPk",
+"vRQ1ejsllKA",
+"-7etvZSBxlk",
+"7L_eTem1SQ4",
+"WOx6n0PCs1A",
+"1dcNbqrr-zA",
+"vHMZImnBQBw"
+],
+"read": [
+"x:2067674836726694200",
+"https://karpathy.bearblog.dev/year-in-review-2025/",
+"x:2037703173251408243",
+"https://www.a16z.news/p/big-ideas-2027-part-2",
+"x:2135828725987987575",
+"guide:connect-the-tools-claude-needs"
+],
+"watch": [
+"RN0RgOeBXNE",
+"ghg9q7ptPtg",
+"2e0fJekCBxk",
+"mY9lemOtqmU",
+"UtFo1ZNC2ns",
+"zjkBMFhNj_g"
+]
+},
 {
 "date": "2026-12-28",
 "lead": "Y3W1Es5xiMo",
@@ -214,6 +244,71 @@
 ],
 "items": [
 {
+"id": "G-b0y9UmtNA",
+"kind": "short",
+"who": "Y Combinator",
+"title": "A Robot Designed to Care for Your Loved Ones",
+"date": "2026-12-28",
+"url": "https://www.youtube.com/shorts/G-b0y9UmtNA",
+"img": "https://i.ytimg.com/vi_webp/G-b0y9UmtNA/oar2.webp",
+"added": "2026-12-29",
+"edition": "2026-12-29"
+},
+{
+"id": "FsuogNBZxPk",
+"kind": "short",
+"who": "a16z",
+"title": "Kevin Systrom on starting a company",
+"date": "2026-12-28",
+"url": "https://www.youtube.com/shorts/FsuogNBZxPk",
+"img": "https://i.ytimg.com/vi_webp/FsuogNBZxPk/oar2.webp",
+"added": "2026-12-29",
+"edition": "2026-12-29"
+},
+{
+"id": "vRQ1ejsllKA",
+"kind": "short",
+"who": "Claude",
+"title": "Finding a new dwarf planet with Claude",
+"date": "2026-12-28",
+"url": "https://www.youtube.com/shorts/vRQ1ejsllKA",
+"img": "https://i.ytimg.com/vi_webp/vRQ1ejsllKA/oar2.webp",
+"added": "2026-12-29",
+"edition": "2026-12-29"
+},
+{
+"id": "ITJs0RaRNEc",
+"kind": "video",
+"who": "Greg Isenberg",
+"title": "AI Agents for Marketing FULL COURSE (2027)",
+"date": "2026-12-28",
+"url": "https://www.youtube.com/watch?v=ITJs0RaRNEc",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/ITJs0RaRNEc/maxres2.jpg",
+"added": "2026-12-29",
+"edition": "2026-12-29"
+},
+{
+"id": "https://levels.io/bending-spoons-buy-moats-run-lean",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "I'm starting to understand the Bending Spoons thesis of buying products with moats and running them lean",
+"text": "",
+"date": "2026-12-28",
+"url": "https://levels.io/bending-spoons-buy-moats-run-lean",
+"added": "2026-12-29"
+},
+{
+"id": "https://levels.io/open-models-only-option-freedom",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Open models are our only option for true freedom",
+"text": "",
+"date": "2026-12-28",
+"url": "https://levels.io/open-models-only-option-freedom",
+"added": "2026-12-29"
+},
+{
 "id": "mx0oTbSDXE8",
 "kind": "short",
 "who": "Claude",
@@ -404,6 +499,27 @@
 "url": "https://x.com/bcherny/status/2135821783450460597",
 "added": "2026-12-25",
 "edition": "2026-12-28"
+},
+{
+"id": "x:2135821795576156378",
+"kind": "x",
+"who": "Boris Cherny",
+"handle": "bcherny",
+"text": "7/ I give Claude my tools and MCPs\n\nOften when Claude makes the wrong call or isn't looking at the big picture, it's because it doesn't have enough context. In each case, I ask: what is the context Claude would have needed to do this better?\n\nOver time, I've ended up with a few…",
+"date": "2026-12-23",
+"url": "https://x.com/bcherny/status/2135821795576156378",
+"added": "2026-12-29"
+},
+{
+"id": "x:2135828725987987575",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them.",
+"date": "2026-12-23",
+"url": "https://x.com/claudeai/status/2135828725987987575",
+"added": "2026-12-29",
+"edition": "2026-12-29"
 },
 {
 "id": "pApih-JI1hE",
@@ -880,7 +996,7 @@
 "sec": 580,
 "img": "https://i.ytimg.com/vi/mY9lemOtqmU/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2026-12-29"
 },
 {
 "id": "1tyywaRhWck",
@@ -1089,7 +1205,8 @@
 "text": "The biggest problems builders will tackle in 2027, according to our partners",
 "date": "2026-12-16",
 "url": "https://www.a16z.news/p/big-ideas-2027-part-2",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "https://www.a16z.news/p/big-ideas-2027-part-1",
@@ -1472,7 +1589,8 @@
 "url": "https://www.youtube.com/watch?v=RN0RgOeBXNE",
 "sec": 3341,
 "img": "https://i.ytimg.com/vi/RN0RgOeBXNE/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "eog15BLdmh4",
@@ -1683,7 +1801,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=ghg9q7ptPtg",
 "img": "https://i.ytimg.com/vi/ghg9q7ptPtg/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "x:2131105499487887415",
@@ -1949,6 +2068,26 @@
 "added": "2026-12-26"
 },
 {
+"id": "x:2128280613883162826",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure.",
+"date": "2026-12-03",
+"url": "https://x.com/claudeai/status/2128280613883162826",
+"added": "2026-12-29"
+},
+{
+"id": "x:2128513411751498116",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becomes human input.@Pangram is the foundational layer that makes that human input verifiable, which is why we at a16z are excited to lead their $50 million Series A.…",
+"date": "2026-12-03",
+"url": "https://x.com/a16z/status/2128513411751498116",
+"added": "2026-12-29"
+},
+{
 "id": "78uR65ljtUU",
 "kind": "video",
 "who": "Y Combinator",
@@ -2035,7 +2174,8 @@
 "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
 "sec": 810,
 "img": "https://i.ytimg.com/vi/2e0fJekCBxk/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "8gOkTwEHTP8",
@@ -2113,6 +2253,16 @@
 "date": "2026-11-23",
 "url": "https://x.com/alexandr_wang/status/2124719968499777546",
 "added": "2026-12-22"
+},
+{
+"id": "x:2124875521720713531",
+"kind": "x",
+"who": "Greg Isenberg",
+"handle": "gregisenberg",
+"text": "Things are insane right now:\n\n1. jensen is back\n\n2. google neon is low key elite\n\n3. have fable build a 4K blender film from one prompt and render it on rented GPUs for about $6\n\n4. let your agent rent its own GPUs from inside the chat\n\n5. point REA at any app you pay for and…",
+"date": "2026-11-23",
+"url": "https://x.com/gregisenberg/status/2124875521720713531",
+"added": "2026-12-29"
 },
 {
 "id": "zqzk43bSdDI",
@@ -2310,6 +2460,16 @@
 "date": "2026-11-03",
 "url": "https://x.com/ClaudeDevs/status/2117670658113155075",
 "added": "2026-12-22"
+},
+{
+"id": "x:2117734977312047537",
+"kind": "x",
+"who": "Greg Isenberg",
+"handle": "gregisenberg",
+"text": "running a company nowadays feels kinda dystopian\n\nmy team is 50+ people in 12 countries, but i talk to my agents more than my human teammates\n\n- voice note to grokbot\n- mattpocock/skills /grill-me so the agent interrogates the idea before anything gets built\n- spec drops into…",
+"date": "2026-11-03",
+"url": "https://x.com/gregisenberg/status/2117734977312047537",
+"added": "2026-12-29"
 },
 {
 "id": "B6FxojoTHCc",
@@ -2634,7 +2794,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=UtFo1ZNC2ns",
 "img": "https://i.ytimg.com/vi/UtFo1ZNC2ns/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "n9xKblqyQ28",
@@ -2898,7 +3059,8 @@
 "text": "On Claude Team and Claude Enterprise, you can now use Claude Code to deploy HTML sites and share these with your teammates! \n\nThis has changed how we work internally. Artifacts is great format for communicating architecture changes, data analyses, and new prototypes.",
 "date": "2026-06-18",
 "url": "https://x.com/_catwu/status/2067674836726694200",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "oeQNcZoRL4Y",
@@ -2940,7 +3102,8 @@
 "date": "2026-06-12",
 "url": "https://www.youtube.com/shorts/-7etvZSBxlk",
 "img": "https://i.ytimg.com/vi_webp/-7etvZSBxlk/oar2.webp",
-"added": "2026-06-12"
+"added": "2026-06-12",
+"edition": "2026-12-29"
 },
 {
 "id": "7L_eTem1SQ4",
@@ -2950,7 +3113,8 @@
 "date": "2026-06-10",
 "url": "https://www.youtube.com/shorts/7L_eTem1SQ4",
 "img": "https://i.ytimg.com/vi_webp/7L_eTem1SQ4/oar2.webp",
-"added": "2026-06-10"
+"added": "2026-06-10",
+"edition": "2026-12-29"
 },
 {
 "id": "x-P119dx8xM",
@@ -3127,7 +3291,8 @@
 "date": "2026-05-19",
 "url": "https://www.youtube.com/shorts/WOx6n0PCs1A",
 "img": "https://i.ytimg.com/vi_webp/WOx6n0PCs1A/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "1dcNbqrr-zA",
@@ -3137,7 +3302,8 @@
 "date": "2026-05-18",
 "url": "https://www.youtube.com/shorts/1dcNbqrr-zA",
 "img": "https://i.ytimg.com/vi_webp/1dcNbqrr-zA/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "gNwgVw2COaA",
@@ -3374,7 +3540,8 @@
 "text": "This took 24 minutes\n\nBack when I did 12 startups in 12 months in 2014, it took me at least a month to make a new startup and I didn't even finish it\n\nAnd they were in fact as basic as this kind of, because they were MVPs too!\n\nIf 'd ship every day and I sleep 8 hours I have…",
 "date": "2026-03-28",
 "url": "https://x.com/levelsio/status/2037703173251408243",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "x:2037905955535396991",
@@ -3723,7 +3890,8 @@
 "text": "2025 Year in Review of LLM paradigm changes",
 "date": "2025-12-19",
 "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "https://karpathy.bearblog.dev/chemical-hygiene/",
@@ -4281,7 +4449,8 @@
 "date": "2025-06-22",
 "url": "https://www.youtube.com/shorts/vHMZImnBQBw",
 "img": "https://i.ytimg.com/vi_webp/vHMZImnBQBw/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "Ett0F-Wiz7U",
@@ -5356,7 +5525,8 @@
 "sec": 3588,
 "best": true,
 "img": "https://i.ytimg.com/vi/zjkBMFhNj_g/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "6a1fLEToyvU",
@@ -7231,7 +7401,8 @@
 "text": "Some of what Claude can't see lives in another system entirely, like your issue tracker or your error dashboard. If that system has a CLI, that's usually the easiest way in. With gh installed and signed in, for example, Claude will open…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#connect-the-tools-claude-needs",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-29"
 },
 {
 "id": "guide:give-claude-a-check-to-run",
