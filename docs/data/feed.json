@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-29T12:09+00:00",
+"updated": "2026-12-30T12:09+00:00",
 "editions": [
+{
+"date": "2026-12-30",
+"lead": "I0FtrWmzwQg",
+"shorts": [
+"EuJ8WNFwaXE",
+"eX_L63VC_-M",
+"ZHXt0-_gSj4",
+"gNwgVw2COaA",
+"lQ400Hksfu0",
+"QLu_ZsRc_G0",
+"Ett0F-Wiz7U",
+"C3bz01c1eNA"
+],
+"read": [
+"x:2134024460596638018",
+"https://nav.al/industrial",
+"x:2133321672648524212",
+"https://steipete.me/posts/2025/signature-flicker/",
+"x:2128996104624832709",
+"guide:give-claude-a-check-to-run"
+],
+"watch": [
+"Y5j_E1g_5r8",
+"MlasZDbo5YQ",
+"WPWZ8tqrd3Y",
+"j2OwxOGwadU",
+"nM86DBOqgPM",
+"GJ5jTgcbRHA"
+]
+},
 {
 "date": "2026-12-29",
 "lead": "ITJs0RaRNEc",
@@ -243,6 +273,90 @@
 }
 ],
 "items": [
+{
+"id": "EuJ8WNFwaXE",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Best thing we've done is adding our agent to slack",
+"date": "2026-12-30",
+"url": "https://www.youtube.com/shorts/EuJ8WNFwaXE",
+"img": "https://i.ytimg.com/vi_webp/EuJ8WNFwaXE/oar2.webp",
+"added": "2026-12-30",
+"edition": "2026-12-30"
+},
+{
+"id": "eX_L63VC_-M",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "My AI Agent runs my Google Search Ads",
+"date": "2026-12-30",
+"url": "https://www.youtube.com/shorts/eX_L63VC_-M",
+"img": "https://i.ytimg.com/vi_webp/eX_L63VC_-M/oar2.webp",
+"added": "2026-12-30",
+"edition": "2026-12-30"
+},
+{
+"id": "BVEaHSNR7eE",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Use AI Agents to scale your UGC marketing",
+"date": "2026-12-30",
+"url": "https://www.youtube.com/shorts/BVEaHSNR7eE",
+"img": "https://i.ytimg.com/vi_webp/BVEaHSNR7eE/oar2.webp",
+"added": "2026-12-30"
+},
+{
+"id": "I0FtrWmzwQg",
+"kind": "video",
+"who": "Y Combinator",
+"title": "3 Founder Journeys From Taipei To Silicon Valley",
+"date": "2026-12-29",
+"url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/I0FtrWmzwQg/maxres2.jpg",
+"added": "2026-12-30",
+"edition": "2026-12-30"
+},
+{
+"id": "9bsJENyY1uk",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Marketing Engineering is the most in demand marketing job",
+"date": "2026-12-29",
+"url": "https://www.youtube.com/shorts/9bsJENyY1uk",
+"img": "https://i.ytimg.com/vi_webp/9bsJENyY1uk/oar2.webp",
+"added": "2026-12-30"
+},
+{
+"id": "WT8ZdDHtS_8",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Start this agency in 2027",
+"date": "2026-12-29",
+"url": "https://www.youtube.com/shorts/WT8ZdDHtS_8",
+"img": "https://i.ytimg.com/vi_webp/WT8ZdDHtS_8/oar2.webp",
+"added": "2026-12-30"
+},
+{
+"id": "https://levels.io/sticking-with-projects-is-a-moat",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Sticking with a project when everyone else quits after 30 days is a real moat",
+"text": "",
+"date": "2026-12-29",
+"url": "https://levels.io/sticking-with-projects-is-a-moat",
+"added": "2026-12-30"
+},
+{
+"id": "https://levels.io/thailand-only-gotten-better",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Being back in Thailand after 4 years, it has only gotten better",
+"text": "",
+"date": "2026-12-29",
+"url": "https://levels.io/thailand-only-gotten-better",
+"added": "2026-12-30"
+},
 {
 "id": "G-b0y9UmtNA",
 "kind": "short",
@@ -950,7 +1064,8 @@
 "text": "You can now talk to your projects!\n\nStart a call and ask for anything you’d type. Claude does the work while you keep talking and tells you what came back.",
 "date": "2026-12-18",
 "url": "https://x.com/ClaudeDevs/status/2134024460596638018",
-"added": "2026-12-24"
+"added": "2026-12-24",
+"edition": "2026-12-30"
 },
 {
 "id": "x:2134031580272238781",
@@ -1114,7 +1229,7 @@
 "sec": 1037,
 "img": "https://i.ytimg.com/vi/j2OwxOGwadU/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-23"
+"edition": "2026-12-30"
 },
 {
 "id": "QLEO98fUQZY",
@@ -1248,7 +1363,18 @@
 "text": "🚨 MODEL LAUNCH 🚨 \n\n1/ muse video 2 & muse image 2 are here!\n\nthe model now generates, extends & edits, with audio made alongside the picture. taking video generation from single clips to whole stories.\n\ncheck out this video that @henrydaubrez made:",
 "date": "2026-12-16",
 "url": "https://x.com/alexandr_wang/status/2133321672648524212",
-"added": "2026-12-24"
+"added": "2026-12-24",
+"edition": "2026-12-30"
+},
+{
+"id": "x:2133242571098869865",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "Plugins can now offer Claude as a sign up option.\n\nIf you're building plugins, add support to turn more in-chat suggestions into new users.",
+"date": "2026-12-16",
+"url": "https://x.com/ClaudeDevs/status/2133242571098869865",
+"added": "2026-12-30"
 },
 {
 "id": "b4smxP8kHJo",
@@ -1546,7 +1672,8 @@
 "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
 "sec": 1467,
 "img": "https://i.ytimg.com/vi/Y5j_E1g_5r8/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "x:2131791947857846670",
@@ -1718,7 +1845,8 @@
 "url": "https://www.youtube.com/watch?v=MlasZDbo5YQ",
 "sec": 2941,
 "img": "https://i.ytimg.com/vi/MlasZDbo5YQ/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "https://levels.io/google-models-mog-startups",
@@ -2055,7 +2183,8 @@
 "text": "Zero to $80M annualized run rate in 7 months, 3 cofounders, fleet of agents\n\nA new era of scale through agentmaxxing is now here",
 "date": "2026-12-04",
 "url": "https://x.com/garrytan/status/2128996104624832709",
-"added": "2026-12-23"
+"added": "2026-12-23",
+"edition": "2026-12-30"
 },
 {
 "id": "x:2128621163396088106",
@@ -2130,7 +2259,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=WPWZ8tqrd3Y",
 "img": "https://i.ytimg.com/vi/WPWZ8tqrd3Y/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "jDa0PE8k-5o",
@@ -2674,6 +2804,36 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2108228391404966005",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "Monthly API credits are now available on Max and Team plans: $100 on Max 5x, $200 on Max 20x, and up to $500 pooled on Team. Use them on any Claude model.\n\nHow it works and full terms:",
+"date": "2026-10-08",
+"url": "https://x.com/ClaudeDevs/status/2108228391404966005",
+"added": "2026-12-30"
+},
+{
+"id": "x:2107229477877293388",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "\"The top 1% user is spending $903 per month on AI... The median is spending $25.\"\n\na16z's Olivia Moore breaks down who actually pays for AI, under 5% of US consumers, with the top 10% of them driving half the revenue:\n\n\"About half of Americans report using AI, and about 25% think…",
+"date": "2026-10-05",
+"url": "https://x.com/a16z/status/2107229477877293388",
+"added": "2026-12-30"
+},
+{
+"id": "x:2105312339595755596",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "a16z's David George, Sarah Wang, Alex Immerman, and Santiago Rodriguez on the State of Markets, from AI and infrastructure to the next investment cycles:\n\n1. Tech is the everything cycle.\n\nHigh-tech equipment, software, and R&D are now about 55% of US capital spending, and the AI…",
+"date": "2026-09-30",
+"url": "https://x.com/a16z/status/2105312339595755596",
+"added": "2026-12-30"
+},
+{
 "id": "ausLKMojXaY",
 "kind": "short",
 "who": "3Blue1Brown",
@@ -2759,6 +2919,16 @@
 "img": "https://i.ytimg.com/vi/4mTLpuQpB80/maxres2.jpg",
 "added": "2026-12-22",
 "edition": "2026-12-28"
+},
+{
+"id": "x:2101009392611278961",
+"kind": "x",
+"who": "Thariq",
+"handle": "trq212",
+"text": "We're adding support for AGENTS.md to Claude Code. \n\nStarting today in version 2.1.277, if there is no CLAUDE.md in a folder, Claude will check for and use AGENTS.md.\n\nYou can toggle this behavior in /config.",
+"date": "2026-09-18",
+"url": "https://x.com/trq212/status/2101009392611278961",
+"added": "2026-12-30"
 },
 {
 "id": "x:2100249689321033731",
@@ -2852,7 +3022,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=nM86DBOqgPM",
 "img": "https://i.ytimg.com/vi/nM86DBOqgPM/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "UxJZrCFzTHY",
@@ -3200,7 +3371,8 @@
 "text": "Full episode with 20 minutes of new material at the end. With Guillermo Rauch (Vercel), Blake Scholl (Boom Supersonic), and Max Hodak (Science). Nivi : Welcome. You’re listening to Naval Podcast , your authoritative source for new…",
 "date": "2026-06-01",
 "url": "https://nav.al/industrial",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "https://nav.al/regulatory",
@@ -3281,7 +3453,8 @@
 "date": "2026-05-21",
 "url": "https://www.youtube.com/shorts/ZHXt0-_gSj4",
 "img": "https://i.ytimg.com/vi_webp/ZHXt0-_gSj4/oar2.webp",
-"added": "2026-05-21"
+"added": "2026-05-21",
+"edition": "2026-12-30"
 },
 {
 "id": "WOx6n0PCs1A",
@@ -3313,7 +3486,8 @@
 "date": "2026-05-18",
 "url": "https://www.youtube.com/shorts/gNwgVw2COaA",
 "img": "https://i.ytimg.com/vi_webp/gNwgVw2COaA/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "lQ400Hksfu0",
@@ -3323,7 +3497,8 @@
 "date": "2026-05-15",
 "url": "https://www.youtube.com/shorts/lQ400Hksfu0",
 "img": "https://i.ytimg.com/vi_webp/lQ400Hksfu0/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "ch95B3LGFr8",
@@ -3498,7 +3673,8 @@
 "date": "2026-04-16",
 "url": "https://www.youtube.com/shorts/QLu_ZsRc_G0",
 "img": "https://i.ytimg.com/vi_webp/QLu_ZsRc_G0/oar2.webp",
-"added": "2026-04-16"
+"added": "2026-04-16",
+"edition": "2026-12-30"
 },
 {
 "id": "S_oN3vlzpMw",
@@ -3911,7 +4087,8 @@
 "text": "Hell froze over. Anthropic fixed Claude Code's signature flicker in their latest update (2.0.72)",
 "date": "2025-12-18",
 "url": "https://steipete.me/posts/2025/signature-flicker/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "5KTHvKCrQ00",
@@ -3959,7 +4136,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=GJ5jTgcbRHA",
 "img": "https://i.ytimg.com/vi/GJ5jTgcbRHA/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "https://karpathy.bearblog.dev/the-space-of-minds/",
@@ -4460,7 +4638,8 @@
 "date": "2025-06-21",
 "url": "https://www.youtube.com/shorts/Ett0F-Wiz7U",
 "img": "https://i.ytimg.com/vi_webp/Ett0F-Wiz7U/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "C3bz01c1eNA",
@@ -4470,7 +4649,8 @@
 "date": "2025-06-21",
 "url": "https://www.youtube.com/shorts/C3bz01c1eNA",
 "img": "https://i.ytimg.com/vi_webp/C3bz01c1eNA/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "https://www.anthropic.com/engineering/confidential-inference-trusted-vms",
@@ -7412,7 +7592,8 @@
 "text": "Claude stops when the work looks done. If it has nothing to run that tells it whether the work actually is done, \"looks done\" is all it has to go on. In practice that makes you the test suite, and every mistake sits there until you happen…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#give-claude-a-check-to-run",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-30"
 },
 {
 "id": "guide:review-against-your-spec",
