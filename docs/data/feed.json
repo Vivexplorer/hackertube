@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-30T12:09+00:00",
+"updated": "2026-12-31T12:10+00:00",
 "editions": [
+{
+"date": "2026-12-31",
+"lead": "HXrD7kddf9A",
+"shorts": [
+"BVEaHSNR7eE",
+"9bsJENyY1uk",
+"ch95B3LGFr8",
+"ik-IERXxPV8",
+"Y7ImxZ_YhJk",
+"4h5BEALuh44",
+"0eJSO5CiCzE",
+"gca7IzlkQa0"
+],
+"read": [
+"x:2101009392611278961",
+"https://www.ycombinator.com/blog/how-daniel-zeltser-cold-emailed-his-way-to-employee-2-at-beacon-health/",
+"x:2135821795576156378",
+"https://3blue1brown.substack.com/p/how-to-compress-text-to-1-bit-per",
+"x:2133613472479064284",
+"guide:review-against-your-spec"
+],
+"watch": [
+"zr6kxzhLTU0",
+"eog15BLdmh4",
+"oXqDllZfe5g",
+"-ieJwYq4j-o",
+"MNNfat_QP0E",
+"YyxepLfH1ZU"
+]
+},
 {
 "date": "2026-12-30",
 "lead": "I0FtrWmzwQg",
@@ -274,6 +304,16 @@
 ],
 "items": [
 {
+"id": "https://levels.io/french-founders-prefer-not-spending",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "French founders are rich on paper but prefer not to spend their money because of taxes",
+"text": "",
+"date": "2026-12-31",
+"url": "https://levels.io/french-founders-prefer-not-spending",
+"added": "2026-12-31"
+},
+{
 "id": "EuJ8WNFwaXE",
 "kind": "short",
 "who": "Greg Isenberg",
@@ -303,7 +343,32 @@
 "date": "2026-12-30",
 "url": "https://www.youtube.com/shorts/BVEaHSNR7eE",
 "img": "https://i.ytimg.com/vi_webp/BVEaHSNR7eE/oar2.webp",
-"added": "2026-12-30"
+"added": "2026-12-30",
+"edition": "2026-12-31"
+},
+{
+"id": "zr6kxzhLTU0",
+"kind": "video",
+"who": "Claude",
+"title": "Preserving Japanese woodworking with Claude",
+"date": "2026-12-30",
+"url": "https://www.youtube.com/watch?v=zr6kxzhLTU0",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/zr6kxzhLTU0/maxres2.jpg",
+"added": "2026-12-31",
+"edition": "2026-12-31"
+},
+{
+"id": "HXrD7kddf9A",
+"kind": "video",
+"who": "Greg Isenberg",
+"title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+"date": "2026-12-30",
+"url": "https://www.youtube.com/watch?v=HXrD7kddf9A",
+"sec": 0,
+"img": "https://i.ytimg.com/vi/HXrD7kddf9A/maxres2.jpg",
+"added": "2026-12-31",
+"edition": "2026-12-31"
 },
 {
 "id": "I0FtrWmzwQg",
@@ -325,7 +390,8 @@
 "date": "2026-12-29",
 "url": "https://www.youtube.com/shorts/9bsJENyY1uk",
 "img": "https://i.ytimg.com/vi_webp/9bsJENyY1uk/oar2.webp",
-"added": "2026-12-30"
+"added": "2026-12-30",
+"edition": "2026-12-31"
 },
 {
 "id": "WT8ZdDHtS_8",
@@ -498,6 +564,16 @@
 "edition": "2026-12-27"
 },
 {
+"id": "x:2136294647265947691",
+"kind": "x",
+"who": "Naval",
+"handle": "naval",
+"text": "As far as AI is concerned, Apple is not really a hardware company. It is a fabless and factory-less design and software company, eventually swallowed by the digital singularity.",
+"date": "2026-12-25",
+"url": "https://x.com/naval/status/2136294647265947691",
+"added": "2026-12-31"
+},
+{
 "id": "https://levels.io/human-meaning-agi-cannot-give",
 "kind": "post",
 "who": "Pieter Levels",
@@ -622,7 +698,8 @@
 "text": "7/ I give Claude my tools and MCPs\n\nOften when Claude makes the wrong call or isn't looking at the big picture, it's because it doesn't have enough context. In each case, I ask: what is the context Claude would have needed to do this better?\n\nOver time, I've ended up with a few…",
 "date": "2026-12-23",
 "url": "https://x.com/bcherny/status/2135821795576156378",
-"added": "2026-12-29"
+"added": "2026-12-29",
+"edition": "2026-12-31"
 },
 {
 "id": "x:2135828725987987575",
@@ -878,6 +955,16 @@
 "date": "2026-12-21",
 "url": "https://x.com/a16z/status/2135081159122170180",
 "added": "2026-12-28"
+},
+{
+"id": "x:2135133028045173113",
+"kind": "x",
+"who": "ClaudeDevs",
+"handle": "ClaudeDevs",
+"text": "If you're building on the API with Opus 5.6 or Sonnet 5.6, thinking summaries now arrive when each thinking block finishes instead of streaming. Response text still streams.\n\nYou can show titles or token counts (beta) so users see that Claude is working.",
+"date": "2026-12-21",
+"url": "https://x.com/ClaudeDevs/status/2135133028045173113",
+"added": "2026-12-31"
 },
 {
 "id": "Z3VhrZJ2M3Q",
@@ -1217,7 +1304,18 @@
 "text": "We’ve begun testing some of these conjectures in our own lab—for example, one on a new family of enzymes that cut DNA, and one on possible “self-splicing” proteins in animals.\n\nRead more in our technical paper:",
 "date": "2026-12-17",
 "url": "https://x.com/AnthropicAI/status/2133613472479064284",
-"added": "2026-12-26"
+"added": "2026-12-26",
+"edition": "2026-12-31"
+},
+{
+"id": "x:2133624242889687348",
+"kind": "x",
+"who": "Claude",
+"handle": "claudeai",
+"text": "Claude can now translate out loud between you and someone who speaks another language when you share your phone.\n\nLive translation is in beta on iPhone and Android, for Pro, Max, and Ultra plans.",
+"date": "2026-12-17",
+"url": "https://x.com/claudeai/status/2133624242889687348",
+"added": "2026-12-31"
 },
 {
 "id": "j2OwxOGwadU",
@@ -1488,6 +1586,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2132907661876142081",
+"kind": "x",
+"who": "Anthropic",
+"handle": "AnthropicAI",
+"text": "New from the Anthropic Institute: How teams of agents are changing the nature of research at Anthropic.\n\nSince late 2025, the number of hours worked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents…",
+"date": "2026-12-15",
+"url": "https://x.com/AnthropicAI/status/2132907661876142081",
+"added": "2026-12-31"
+},
+{
 "id": "UD5QSH03xqE",
 "kind": "short",
 "who": "a16z",
@@ -1729,7 +1837,7 @@
 "sec": 2165,
 "img": "https://i.ytimg.com/vi/eog15BLdmh4/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-24"
+"edition": "2026-12-31"
 },
 {
 "id": "RgXOg5SzkWM",
@@ -2130,7 +2238,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
 "img": "https://i.ytimg.com/vi/oXqDllZfe5g/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "https://levels.io/adhd-just-different-type-of-brain",
@@ -2337,7 +2446,8 @@
 "text": "Daniel Zeltser left Duke to join Beacon Health as its first engineer hire, building AI agents that keep patient care from falling through the cracks.",
 "date": "2026-11-25",
 "url": "https://www.ycombinator.com/blog/how-daniel-zeltser-cold-emailed-his-way-to-employee-2-at-beacon-health/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "https://www.anthropic.com/engineering/migrating-api-to-rust",
@@ -2360,7 +2470,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
 "img": "https://i.ytimg.com/vi/-ieJwYq4j-o/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "EuOg5f_Egns",
@@ -2506,7 +2617,8 @@
 "text": "Compression is Intelligence Part 3",
 "date": "2026-11-17",
 "url": "https://3blue1brown.substack.com/p/how-to-compress-text-to-1-bit-per",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "h_aA1-R70E8",
@@ -2928,7 +3040,8 @@
 "text": "We're adding support for AGENTS.md to Claude Code. \n\nStarting today in version 2.1.277, if there is no CLAUDE.md in a folder, Claude will check for and use AGENTS.md.\n\nYou can toggle this behavior in /config.",
 "date": "2026-09-18",
 "url": "https://x.com/trq212/status/2101009392611278961",
-"added": "2026-12-30"
+"added": "2026-12-30",
+"edition": "2026-12-31"
 },
 {
 "id": "x:2100249689321033731",
@@ -3100,7 +3213,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=MNNfat_QP0E",
 "img": "https://i.ytimg.com/vi/MNNfat_QP0E/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "x:2083654998404268188",
@@ -3508,7 +3622,8 @@
 "date": "2026-05-13",
 "url": "https://www.youtube.com/shorts/ch95B3LGFr8",
 "img": "https://i.ytimg.com/vi_webp/ch95B3LGFr8/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "ik-IERXxPV8",
@@ -3518,7 +3633,8 @@
 "date": "2026-05-13",
 "url": "https://www.youtube.com/shorts/ik-IERXxPV8",
 "img": "https://i.ytimg.com/vi_webp/ik-IERXxPV8/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "x:2054584280848769413",
@@ -3737,7 +3853,8 @@
 "date": "2026-03-27",
 "url": "https://www.youtube.com/shorts/Y7ImxZ_YhJk",
 "img": "https://i.ytimg.com/vi_webp/Y7ImxZ_YhJk/oar2.webp",
-"added": "2026-03-27"
+"added": "2026-03-27",
+"edition": "2026-12-31"
 },
 {
 "id": "https://www.anthropic.com/engineering/claude-code-auto-mode",
@@ -3757,7 +3874,8 @@
 "date": "2026-03-25",
 "url": "https://www.youtube.com/shorts/4h5BEALuh44",
 "img": "https://i.ytimg.com/vi_webp/4h5BEALuh44/oar2.webp",
-"added": "2026-03-25"
+"added": "2026-03-25",
+"edition": "2026-12-31"
 },
 {
 "id": "https://www.anthropic.com/engineering/harness-design-long-running-apps",
@@ -5201,7 +5319,8 @@
 "date": "2024-09-17",
 "url": "https://www.youtube.com/shorts/0eJSO5CiCzE",
 "img": "https://i.ytimg.com/vi_webp/0eJSO5CiCzE/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "9-Jl0dxWQs8",
@@ -5682,7 +5801,8 @@
 "date": "2023-11-26",
 "url": "https://www.youtube.com/shorts/gca7IzlkQa0",
 "img": "https://i.ytimg.com/vi_webp/gca7IzlkQa0/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "RX68Gyyzw_A",
@@ -5817,7 +5937,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=YyxepLfH1ZU",
 "img": "https://i.ytimg.com/vi/YyxepLfH1ZU/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "kCc8FmEb1nY",
@@ -7603,7 +7724,8 @@
 "text": "If you'd rather have the review check the work against your plan than hunt for bugs in general, write the review prompt yourself:",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#review-against-your-spec",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2026-12-31"
 },
 {
 "id": "guide:enforce-the-check-with-a-stop-hook",
