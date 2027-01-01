@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-31T12:10+00:00",
+"updated": "2027-01-01T12:10+00:00",
 "editions": [
+{
+"date": "2027-01-01",
+"lead": "EgWnOHcr_XQ",
+"shorts": [
+"LMwuGYBamsE",
+"RvuCK8t9o7Y",
+"Z_z-rsegGl0",
+"hSEQpCT99fA",
+"BU4r-nwYHas",
+"9neWJgxMN0M",
+"Qoes9bTJtn0",
+"d0ai33oqqDE"
+],
+"read": [
+"x:2132553556263887351",
+"https://karpathy.bearblog.dev/chemical-hygiene/",
+"x:2135145199773073510",
+"https://nav.al/regulatory",
+"x:2135081159122170180",
+"guide:enforce-the-check-with-a-stop-hook"
+],
+"watch": [
+"JUw0z5xuh14",
+"EuOg5f_Egns",
+"TtOoLanFzGw",
+"RgXOg5SzkWM",
+"sJ4VJWycX9M",
+"kCc8FmEb1nY"
+]
+},
 {
 "date": "2026-12-31",
 "lead": "HXrD7kddf9A",
@@ -312,6 +342,48 @@
 "date": "2026-12-31",
 "url": "https://levels.io/french-founders-prefer-not-spending",
 "added": "2026-12-31"
+},
+{
+"id": "LMwuGYBamsE",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Sell local AI to businesses",
+"date": "2026-12-31",
+"url": "https://www.youtube.com/shorts/LMwuGYBamsE",
+"img": "https://i.ytimg.com/vi_webp/LMwuGYBamsE/oar2.webp",
+"added": "2027-01-01",
+"edition": "2027-01-01"
+},
+{
+"id": "RvuCK8t9o7Y",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Start a data brokering businesses",
+"date": "2026-12-31",
+"url": "https://www.youtube.com/shorts/RvuCK8t9o7Y",
+"img": "https://i.ytimg.com/vi_webp/RvuCK8t9o7Y/oar2.webp",
+"added": "2027-01-01",
+"edition": "2027-01-01"
+},
+{
+"id": "FmCkfcsKK74",
+"kind": "short",
+"who": "Greg Isenberg",
+"title": "Build apps for normal people",
+"date": "2026-12-31",
+"url": "https://www.youtube.com/shorts/FmCkfcsKK74",
+"img": "https://i.ytimg.com/vi_webp/FmCkfcsKK74/oar2.webp",
+"added": "2027-01-01"
+},
+{
+"id": "https://levels.io/luxury-goods-market-20x-markup",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "The bottom is falling out of the luxury goods market because most of it is cheap goods sold at a 20x markup",
+"text": "",
+"date": "2026-12-31",
+"url": "https://levels.io/luxury-goods-market-20x-markup",
+"added": "2027-01-01"
 },
 {
 "id": "EuJ8WNFwaXE",
@@ -734,7 +806,7 @@
 "sec": 1750,
 "img": "https://i.ytimg.com/vi/EgWnOHcr_XQ/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-01"
 },
 {
 "id": "x:2135163825662177436",
@@ -854,7 +926,7 @@
 "url": "https://www.youtube.com/shorts/Z_z-rsegGl0",
 "img": "https://i.ytimg.com/vi_webp/Z_z-rsegGl0/oar2.webp",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-01"
 },
 {
 "id": "8KrSnQMZtqY",
@@ -889,7 +961,7 @@
 "url": "https://www.youtube.com/shorts/hSEQpCT99fA",
 "img": "https://i.ytimg.com/vi_webp/hSEQpCT99fA/oar2.webp",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-01"
 },
 {
 "id": "JUw0z5xuh14",
@@ -901,7 +973,7 @@
 "sec": 2159,
 "img": "https://i.ytimg.com/vi/JUw0z5xuh14/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-01"
 },
 {
 "id": "x:2135104183485501802",
@@ -933,7 +1005,8 @@
 "text": "Claude Opus 5.5 and Claude Opus 5.6 got the same prompt for a dinosaur in a forest, made in 3D software.",
 "date": "2026-12-21",
 "url": "https://x.com/claudeai/status/2135145199773073510",
-"added": "2026-12-23"
+"added": "2026-12-23",
+"edition": "2027-01-01"
 },
 {
 "id": "x:2135116572239057194",
@@ -954,7 +1027,8 @@
 "text": "Former Roblox CPO Manuel Bronstein on product judgement becoming more valuable as AI-powered teams gain the ability to ship hundreds of features:\n\n\"The fact that we can build a lot, and faster, doesn't mean that a lot needs to be built or a lot is needed or everything that you're…",
 "date": "2026-12-21",
 "url": "https://x.com/a16z/status/2135081159122170180",
-"added": "2026-12-28"
+"added": "2026-12-28",
+"edition": "2027-01-01"
 },
 {
 "id": "x:2135133028045173113",
@@ -1316,6 +1390,16 @@
 "date": "2026-12-17",
 "url": "https://x.com/claudeai/status/2133624242889687348",
 "added": "2026-12-31"
+},
+{
+"id": "x:2133695534070480973",
+"kind": "x",
+"who": "Garry Tan",
+"handle": "garrytan",
+"text": "Yes machines will recursively self improve\n\nBut the bigger, more important question is: \n\nHow can humans use the machines to recursively improve their own lives?",
+"date": "2026-12-17",
+"url": "https://x.com/garrytan/status/2133695534070480973",
+"added": "2027-01-01"
 },
 {
 "id": "j2OwxOGwadU",
@@ -1707,6 +1791,17 @@
 "added": "2026-12-25"
 },
 {
+"id": "x:2132553556263887351",
+"kind": "x",
+"who": "Greg Isenberg",
+"handle": "gregisenberg",
+"text": "Free crash course on AI powered agencies in 1h10 minutes \n\nI think it's probably one of the best businesses to build in 2027, so we went through why it works, how to set one up, and how to get customers:",
+"date": "2026-12-14",
+"url": "https://x.com/gregisenberg/status/2132553556263887351",
+"added": "2027-01-01",
+"edition": "2027-01-01"
+},
+{
 "id": "x:2132202069406994826",
 "kind": "x",
 "who": "Thariq",
@@ -1849,7 +1944,7 @@
 "sec": 525,
 "img": "https://i.ytimg.com/vi/RgXOg5SzkWM/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-25"
+"edition": "2027-01-01"
 },
 {
 "id": "qLA1x2ytak8",
@@ -2219,6 +2314,16 @@
 "added": "2026-12-22"
 },
 {
+"id": "x:2130052279026004397",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "Sam Altman on AI's next frontier after math, where the only real limit might be the laws of physics:\n\n\"I would expect big progress [in biology, medicine, and science].\"\n\n\"It's amazing what's happening to AI and startups in general, but particularly what's happening for startups…",
+"date": "2026-12-07",
+"url": "https://x.com/a16z/status/2130052279026004397",
+"added": "2027-01-01"
+},
+{
 "id": "https://levels.io/my-review-of-dubai",
 "kind": "post",
 "who": "Pieter Levels",
@@ -2483,7 +2588,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=EuOg5f_Egns",
 "img": "https://i.ytimg.com/vi/EuOg5f_Egns/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "x:2124719968499777546",
@@ -2538,7 +2644,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=TtOoLanFzGw",
 "img": "https://i.ytimg.com/vi/TtOoLanFzGw/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "x:2123906584531304944",
@@ -3237,7 +3344,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=sJ4VJWycX9M",
 "img": "https://i.ytimg.com/vi/sJ4VJWycX9M/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "qyPCVqFUyDo",
@@ -3496,7 +3604,8 @@
 "text": "Part 3 of our four-part discussion with three frontier founders: Guillermo Rauch (Vercel), Blake Scholl (Boom Supersonic), and Max Hodak (Science Corp). Also see Part 1: Waste Tokens, Save Time , Part 2: Vibe Coding Hardware , and Part 4…",
 "date": "2026-05-30",
 "url": "https://nav.al/regulatory",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "https://nav.al/hardware",
@@ -3705,7 +3814,8 @@
 "date": "2026-05-08",
 "url": "https://www.youtube.com/shorts/BU4r-nwYHas",
 "img": "https://i.ytimg.com/vi_webp/BU4r-nwYHas/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "9neWJgxMN0M",
@@ -3715,7 +3825,8 @@
 "date": "2026-05-08",
 "url": "https://www.youtube.com/shorts/9neWJgxMN0M",
 "img": "https://i.ytimg.com/vi_webp/9neWJgxMN0M/oar2.webp",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "https://nav.al/over",
@@ -3916,7 +4027,8 @@
 "date": "2026-03-21",
 "url": "https://www.youtube.com/shorts/Qoes9bTJtn0",
 "img": "https://i.ytimg.com/vi_webp/Qoes9bTJtn0/oar2.webp",
-"added": "2026-03-21"
+"added": "2026-03-21",
+"edition": "2027-01-01"
 },
 {
 "id": "x:2031702075307176248",
@@ -4020,7 +4132,8 @@
 "date": "2026-02-17",
 "url": "https://www.youtube.com/shorts/d0ai33oqqDE",
 "img": "https://i.ytimg.com/vi_webp/d0ai33oqqDE/oar2.webp",
-"added": "2026-02-17"
+"added": "2026-02-17",
+"edition": "2027-01-01"
 },
 {
 "id": "7gG91SZwBoE",
@@ -4195,7 +4308,8 @@
 "text": "An evolving guide of protecting your health from a pricemaxxing industry.",
 "date": "2025-12-18",
 "url": "https://karpathy.bearblog.dev/chemical-hygiene/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "https://steipete.me/posts/2025/signature-flicker/",
@@ -5950,7 +6064,8 @@
 "sec": 6980,
 "best": true,
 "img": "https://i.ytimg.com/vi/kCc8FmEb1nY/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "t3YJ5hKiMQ0",
@@ -7735,7 +7850,8 @@
 "text": "The Stop hook version of the typecheck rule is a few lines in .claude/settings.json. Exit code 2 is what blocks the stop. Whatever the command prints to stderr goes back to Claude as the reason it can't finish yet, which is why the…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#enforce-the-check-with-a-stop-hook",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-01"
 },
 {
 "id": "guide:enforce-the-rules-that-cant-have-exceptions",
