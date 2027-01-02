@@ -1,6 +1,36 @@
 {
-"updated": "2027-01-01T12:10+00:00",
+"updated": "2027-01-02T12:10+00:00",
 "editions": [
+{
+"date": "2027-01-02",
+"lead": "_vz5OrXoVgw",
+"shorts": [
+"FmCkfcsKK74",
+"WT8ZdDHtS_8",
+"7gG91SZwBoE",
+"t3jZ2xGOvYg",
+"_ZH7srJVw20",
+"QxgbH4tW0-Q",
+"1I5ty4lQl2c",
+"0vH2F5fSEbI"
+],
+"read": [
+"x:2060054180379689074",
+"https://steipete.me/posts/just-talk-to-it/",
+"x:2037905955535396991",
+"https://www.anthropic.com/engineering/building-strong-safety-evaluations",
+"x:2135133028045173113",
+"guide:enforce-the-rules-that-cant-have-exceptions"
+],
+"watch": [
+"t2Zo3YAJdj4",
+"8KrSnQMZtqY",
+"d-M1mV0rUmc",
+"cg-hhrSNXtg",
+"ysPbXH0LpIE",
+"LioyyxLgfXQ"
+]
+},
 {
 "date": "2027-01-01",
 "lead": "EgWnOHcr_XQ",
@@ -334,6 +364,16 @@
 ],
 "items": [
 {
+"id": "https://levels.io/europe-exit-taxes-stop-migration",
+"kind": "post",
+"who": "Pieter Levels",
+"title": "Exit taxes will soon stop people from leaving Europe while everyone wants to migrate to the US",
+"text": "",
+"date": "2027-01-01",
+"url": "https://levels.io/europe-exit-taxes-stop-migration",
+"added": "2027-01-02"
+},
+{
 "id": "https://levels.io/french-founders-prefer-not-spending",
 "kind": "post",
 "who": "Pieter Levels",
@@ -373,7 +413,8 @@
 "date": "2026-12-31",
 "url": "https://www.youtube.com/shorts/FmCkfcsKK74",
 "img": "https://i.ytimg.com/vi_webp/FmCkfcsKK74/oar2.webp",
-"added": "2027-01-01"
+"added": "2027-01-01",
+"edition": "2027-01-02"
 },
 {
 "id": "https://levels.io/luxury-goods-market-20x-markup",
@@ -473,7 +514,8 @@
 "date": "2026-12-29",
 "url": "https://www.youtube.com/shorts/WT8ZdDHtS_8",
 "img": "https://i.ytimg.com/vi_webp/WT8ZdDHtS_8/oar2.webp",
-"added": "2026-12-30"
+"added": "2026-12-30",
+"edition": "2027-01-02"
 },
 {
 "id": "https://levels.io/sticking-with-projects-is-a-moat",
@@ -938,7 +980,7 @@
 "sec": 2805,
 "img": "https://i.ytimg.com/vi/8KrSnQMZtqY/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-02"
 },
 {
 "id": "YacP2xlzrlY",
@@ -1038,7 +1080,8 @@
 "text": "If you're building on the API with Opus 5.6 or Sonnet 5.6, thinking summaries now arrive when each thinking block finishes instead of streaming. Response text still streams.\n\nYou can show titles or token counts (beta) so users see that Claude is working.",
 "date": "2026-12-21",
 "url": "https://x.com/ClaudeDevs/status/2135133028045173113",
-"added": "2026-12-31"
+"added": "2026-12-31",
+"edition": "2027-01-02"
 },
 {
 "id": "Z3VhrZJ2M3Q",
@@ -1092,7 +1135,7 @@
 "url": "https://www.youtube.com/shorts/_ZH7srJVw20",
 "img": "https://i.ytimg.com/vi_webp/_ZH7srJVw20/oar2.webp",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-02"
 },
 {
 "id": "QxgbH4tW0-Q",
@@ -1103,7 +1146,7 @@
 "url": "https://www.youtube.com/shorts/QxgbH4tW0-Q",
 "img": "https://i.ytimg.com/vi_webp/QxgbH4tW0-Q/oar2.webp",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-02"
 },
 {
 "id": "TBuAG_EuwH4",
@@ -1139,7 +1182,7 @@
 "sec": 2643,
 "img": "https://i.ytimg.com/vi/d-M1mV0rUmc/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-23"
+"edition": "2027-01-02"
 },
 {
 "id": "ZithiWI0IbM",
@@ -1445,7 +1488,7 @@
 "url": "https://www.youtube.com/shorts/1I5ty4lQl2c",
 "img": "https://i.ytimg.com/vi_webp/1I5ty4lQl2c/oar2.webp",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-02"
 },
 {
 "id": "fTWF6Z_CdyA",
@@ -1468,7 +1511,7 @@
 "url": "https://www.youtube.com/shorts/0vH2F5fSEbI",
 "img": "https://i.ytimg.com/vi_webp/0vH2F5fSEbI/oar2.webp",
 "added": "2026-12-22",
-"edition": "2026-12-22"
+"edition": "2027-01-02"
 },
 {
 "id": "14dHmsTnBpk",
@@ -1559,6 +1602,16 @@
 "added": "2026-12-30"
 },
 {
+"id": "x:2133260945208332551",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "$4 million interceptors are getting fired at drones that cost tens of thousands, and the same cost problem shows up across American hardware. a16z's Jess Leão's big idea for 2027: apply the lessons SpaceX taught us with Starlink, and cost down everything.\n\n\"To me, SpaceX is the…",
+"date": "2026-12-16",
+"url": "https://x.com/a16z/status/2133260945208332551",
+"added": "2027-01-02"
+},
+{
 "id": "b4smxP8kHJo",
 "kind": "short",
 "who": "Y Combinator",
@@ -1579,7 +1632,7 @@
 "sec": 1762,
 "img": "https://i.ytimg.com/vi/cg-hhrSNXtg/maxres2.jpg",
 "added": "2026-12-22",
-"edition": "2026-12-23"
+"edition": "2027-01-02"
 },
 {
 "id": "2ajG3xHUcoU",
@@ -2324,6 +2377,16 @@
 "added": "2027-01-01"
 },
 {
+"id": "x:2130082481416401035",
+"kind": "x",
+"who": "a16z",
+"handle": "a16z",
+"text": "a16z's Anish Acharya on the gap between how fast models are improving and how slowly companies are changing:\n\n\"I do think that model progress is happening faster than ever before. But if you look at something like economic diffusion. I grew up in a small town. I went back home…",
+"date": "2026-12-07",
+"url": "https://x.com/a16z/status/2130082481416401035",
+"added": "2027-01-02"
+},
+{
 "id": "https://levels.io/my-review-of-dubai",
 "kind": "post",
 "who": "Pieter Levels",
@@ -2691,7 +2754,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=t2Zo3YAJdj4",
 "img": "https://i.ytimg.com/vi/t2Zo3YAJdj4/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "qbsb9DpdZ6s",
@@ -2757,7 +2821,8 @@
 "date": "2026-11-13",
 "url": "https://www.anthropic.com/engineering/building-strong-safety-evaluations",
 "text": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "x:2121058770767982997",
@@ -2778,7 +2843,8 @@
 "url": "https://www.youtube.com/watch?v=_vz5OrXoVgw",
 "sec": 281,
 "img": "https://i.ytimg.com/vi/_vz5OrXoVgw/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "x:2118776727912755478",
@@ -3625,7 +3691,8 @@
 "text": "Excited to share our most powerful new Claude Code feature: dynamic workflows!\n\nMention \"workflow\" in a prompt and Claude will dynamically create an orchestration plan that it strictly follows, allowing you to confidently trust that every stage happens in the right order even…",
 "date": "2026-05-28",
 "url": "https://x.com/_catwu/status/2060054180379689074",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "https://nav.al/tokens",
@@ -3954,7 +4021,8 @@
 "text": "✨ To inspire more people to go build something now that we have AI to help us (especially non-tech people, cause I still know so many who are scared of building something):\n\nI added a [ BUILD IT ] button to\n\nIt's like a mini-Lovable/Replit/v0:\n\nAny idea…",
 "date": "2026-03-28",
 "url": "https://x.com/levelsio/status/2037905955535396991",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "Y7ImxZ_YhJk",
@@ -4143,7 +4211,8 @@
 "date": "2026-02-16",
 "url": "https://www.youtube.com/shorts/7gG91SZwBoE",
 "img": "https://i.ytimg.com/vi_webp/7gG91SZwBoE/oar2.webp",
-"added": "2026-02-16"
+"added": "2026-02-16",
+"edition": "2027-01-02"
 },
 {
 "id": "https://steipete.me/posts/2026/openclaw/",
@@ -4236,7 +4305,8 @@
 "date": "2026-01-16",
 "url": "https://www.youtube.com/shorts/t3jZ2xGOvYg",
 "img": "https://i.ytimg.com/vi_webp/t3jZ2xGOvYg/oar2.webp",
-"added": "2026-01-16"
+"added": "2026-01-16",
+"edition": "2027-01-02"
 },
 {
 "id": "https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents",
@@ -4470,7 +4540,8 @@
 "text": "A practical guide to working with AI coding agents without the hype.",
 "date": "2025-10-14",
 "url": "https://steipete.me/posts/just-talk-to-it/",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "j0wJBEZdwLs",
@@ -4740,7 +4811,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=ysPbXH0LpIE",
 "img": "https://i.ytimg.com/vi/ysPbXH0LpIE/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "gv0WHhKelSE",
@@ -6110,7 +6182,8 @@
 "best": true,
 "url": "https://www.youtube.com/watch?v=LioyyxLgfXQ",
 "img": "https://i.ytimg.com/vi/LioyyxLgfXQ/maxres2.jpg",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "q8SA3rM6ckI",
@@ -7861,7 +7934,8 @@
 "text": "Take three rules you might have in CLAUDE.md today: Never read .env, Always run the formatter after editing, Don't touch the migrations folder. Claude will follow these almost every time. For the few where \"almost\" isn't good enough, move…",
 "date": "",
 "url": "https://code.claude.com/docs/en/best-practices#enforce-the-rules-that-cant-have-exceptions",
-"added": "2026-12-22"
+"added": "2026-12-22",
+"edition": "2027-01-02"
 },
 {
 "id": "guide:enforce-steps-with-hooks",
